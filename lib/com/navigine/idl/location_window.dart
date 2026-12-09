@@ -30,6 +30,7 @@ import 'package:navigine_sdk/com/navigine/idl/pick_listener.dart';
 import 'package:navigine_sdk/com/navigine/idl/point_batch.dart';
 import 'package:navigine_sdk/com/navigine/idl/polygon_map_object.dart';
 import 'package:navigine_sdk/com/navigine/idl/polyline_map_object.dart';
+import 'package:navigine_sdk/com/navigine/idl/scale_bar_alignment.dart';
 import 'package:navigine_sdk/com/navigine/idl/screen_rect.dart';
 import 'package:navigine_sdk/com/navigine/idl/sublocation_change_listener.dart';
 import 'package:navigine_sdk/com/navigine/idl/tile_provider.dart';
@@ -684,6 +685,24 @@ abstract class LocationWindow implements Finalizable {
     /// ```
     AttributionAlignment get attributionAlignment;
     void set attributionAlignment(AttributionAlignment attributionAlignment);
+    /// Metric scale bar. Off by default. The label is a 1-2-5 step
+    /// (50 m, 100 m, 1 km, …); between steps the bar width changes.
+    ///
+    /// Example:
+    /// ```dart
+    /// _locationWindow!.setScaleBarEnabled(true);
+    /// ```
+    bool get scaleBarEnabled;
+    void set scaleBarEnabled(bool scaleBarEnabled);
+    /// Screen corner of the scale bar [ScaleBarAlignment].
+    /// Default: left + bottom.
+    ///
+    /// Example:
+    /// ```dart
+    /// _locationWindow!.setScaleBarAlignment(scaleAlignment);
+    /// ```
+    ScaleBarAlignment get scaleBarAlignment;
+    void set scaleBarAlignment(ScaleBarAlignment scaleBarAlignment);
     /// Specifies the zoom level of the location view, in pixels per meter.
     /// Default: approximately 100 meters across the screen width.
     ///

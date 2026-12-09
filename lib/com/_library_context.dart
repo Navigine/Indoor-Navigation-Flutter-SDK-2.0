@@ -57,7 +57,14 @@ final _libraryDartDlInit = catchArgumentError(() => nativeLibrary.lookupFunction
     void Function(Pointer<Void>)
   >('library_dart_init'));
 
+final _libraryDartAttachIsolate = catchArgumentError(() => nativeLibrary.lookupFunction<
+    Void Function(Int32, Int64),
+    void Function(int, int)
+  >('library_dart_attach_isolate'));
+
 final _isolateReceivePort = ReceivePort()..listen(_notifyHandler);
+
+final _checkIsolateAlivePort = ReceivePort()..listen((_) {});
 
 void _notifyHandler(dynamic data) {
   final event = Pointer<Void>.fromAddress(data as int);
@@ -74,10 +81,19 @@ int createPortWithCallback(void Function(dynamic) callback) {
 }
 
 Future<void> initNavigineSdk() async {
-  if (_libraryDartDlIsInit()) return;
+  final alreadyInitialized = _libraryDartDlIsInit();
+  if (!alreadyInitialized) {
+    _libraryDartDlInit(NativeApi.initializeApiDLData);
+  }
 
-  _libraryDartDlInit(NativeApi.initializeApiDLData);
-  await SdkMethodChannel('navigine_sdk').invokeMethod('init');
+  // A new isolate must attach even when the native library is already loaded.
+  // The engine id is what onDetachedFromEngine uses to drop this isolate.
+  final engineId = await SdkMethodChannel('navigine_sdk').invokeMethod<int>('onDartVMCreated');
+  _libraryDartAttachIsolate(engineId!, _checkIsolateAlivePort.sendPort.nativePort);
+
+  if (!alreadyInitialized) {
+    await SdkMethodChannel('navigine_sdk').invokeMethod('init');
+  }
 }
 
 final class AsyncCallbackData extends Struct {
