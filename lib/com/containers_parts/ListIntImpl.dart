@@ -8,11 +8,11 @@ final class ListIntImpl {
   ListIntImpl._();
 
   static List<int> fromNativePtr(Pointer<Void> handle) =>
-    fromPlatformList(handle, (element) => element);
+    fromPlatformList(handle, (element) => toPlatformFromPointerInt32(element, needFree: false)!);
 
   static List<int>? fromOptionalPtr(Pointer<Void> handle) =>
-    fromPlatformListNullable(handle, (element) => element);
+    fromPlatformListNullable(handle, (element) => toPlatformFromPointerInt32(element, needFree: false)!);
 
   static Pointer<Void> getNativePtr(List<int>? value) =>
-    toNativeListNullable(value, (element) => element);
+    toNativeListNullable(value, (element) => toNativePtrInt32(element));
 }
