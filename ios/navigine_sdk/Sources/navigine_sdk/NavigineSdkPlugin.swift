@@ -2,8 +2,15 @@ import Flutter
 import UIKit
 import Navigine
 
+@_silgen_name("library_dart_on_vm_created")
+private func libraryDartOnVmCreated() -> Int32
+
+@_silgen_name("library_dart_detach_engine")
+private func libraryDartDetachEngine(_ engineId: Int32)
+
 public class NavigineSdkPlugin: NSObject, FlutterPlugin {
   private var _viewFactory: NativeViewFactory
+  private var engineId: Int32?
 
   init(registrar: FlutterPluginRegistrar) {
         _viewFactory = NativeViewFactory(messenger: registrar.messenger())
@@ -28,12 +35,26 @@ public class NavigineSdkPlugin: NSObject, FlutterPlugin {
           result(self._viewFactory.getViewPtr(id: id))
       } else if (call.method == "init") {
           result(nil)
+      } else if (call.method == "onDartVMCreated") {
+          if let existing = engineId {
+              libraryDartDetachEngine(existing)
+          }
+          let id = libraryDartOnVmCreated()
+          engineId = id
+          result(Int(id))
       } else if (call.method == "startView") {
           let args = call.arguments as! Dictionary<String, Any>
           let id = args["id"] as! Int64
 
           self._viewFactory.startView(id: id)
           result(nil)
+      }
+  }
+
+  public func detachFromEngine(for _: FlutterPluginRegistrar) {
+      if let existing = engineId {
+          libraryDartDetachEngine(existing)
+          engineId = nil
       }
   }
 }

@@ -16,6 +16,15 @@ import java.util.List;
 public class NavigineSdkPlugin implements FlutterPlugin, ActivityAware {
     private final List<BaseMethodHandler> handlers = new ArrayList<>();
     private final ActivityLifecycleWrapper lifecycle = new ActivityLifecycleWrapper();
+    private Integer engineId;
+
+    public int onDartVmCreated() {
+        if (engineId != null) {
+            nativeDetachEngine(engineId);
+        }
+        engineId = nativeOnDartVmCreated();
+        return engineId;
+    }
 
     @Override
     public void onAttachedToEngine(@NonNull FlutterPlugin.FlutterPluginBinding flutterPluginBinding) {
@@ -25,17 +34,25 @@ public class NavigineSdkPlugin implements FlutterPlugin, ActivityAware {
                 viewFactory
         );
 
-        handlers.add(new SdkHandler(flutterPluginBinding));
+        handlers.add(new SdkHandler(flutterPluginBinding, this));
         handlers.add(new ViewMethodHandler(flutterPluginBinding, viewFactory));
     }
 
     @Override
     public void onDetachedFromEngine(@NonNull FlutterPlugin.FlutterPluginBinding binding) {
+        if (engineId != null) {
+            nativeDetachEngine(engineId);
+            engineId = null;
+        }
         for (BaseMethodHandler handler : handlers) {
             handler.dispose();
         }
         handlers.clear();
     }
+
+    private static native int nativeOnDartVmCreated();
+
+    private static native void nativeDetachEngine(int engineId);
 
     @Override
     public void onAttachedToActivity(ActivityPluginBinding binding) {

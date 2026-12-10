@@ -623,6 +623,48 @@ class LocationWindow$Impl implements LocationWindow, Finalizable {
         exception.checkCallResult();
     }
 
+    bool get scaleBarEnabled {
+        final _getFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
+            Uint8 Function(Pointer<Void>),
+            int Function(Pointer<Void>)
+          >('navigine_sdk_flutter_LocationWindow_scaleBarEnabled_get'));
+
+        final _scaleBarEnabledHandle = _getFfi(this.ptr);
+        final _result = (_scaleBarEnabledHandle != 0);
+        exception.checkCallResult();
+        return _result;
+    }
+
+    set scaleBarEnabled(bool scaleBarEnabled) {
+        final _setFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
+            Void Function(Pointer<Void>, Uint8),
+            void Function(Pointer<Void>, int)
+          >('navigine_sdk_flutter_LocationWindow_scaleBarEnabled_set'));
+        _setFfi(this.ptr, (scaleBarEnabled ? 1 : 0));
+        exception.checkCallResult();
+    }
+
+    ScaleBarAlignment get scaleBarAlignment {
+        final _getFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
+            ScaleBarAlignmentNative Function(Pointer<Void>),
+            ScaleBarAlignmentNative Function(Pointer<Void>)
+          >('navigine_sdk_flutter_LocationWindow_scaleBarAlignment_get'));
+
+        final _scaleBarAlignmentHandle = _getFfi(this.ptr);
+        final _result = ScaleBarAlignmentImpl.fromNative(_scaleBarAlignmentHandle);
+        exception.checkCallResult();
+        return _result;
+    }
+
+    set scaleBarAlignment(ScaleBarAlignment scaleBarAlignment) {
+        final _setFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
+            Void Function(Pointer<Void>, ScaleBarAlignmentNative),
+            void Function(Pointer<Void>, ScaleBarAlignmentNative)
+          >('navigine_sdk_flutter_LocationWindow_scaleBarAlignment_set'));
+        _setFfi(this.ptr, ScaleBarAlignmentImpl.toNative(scaleBarAlignment));
+        exception.checkCallResult();
+    }
+
     double get zoomFactor {
         final _getFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
             Float Function(Pointer<Void>),

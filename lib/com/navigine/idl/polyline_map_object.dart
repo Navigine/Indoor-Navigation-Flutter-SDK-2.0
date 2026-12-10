@@ -22,21 +22,28 @@ part 'polyline_map_object.impl.dart';
 abstract class PolylineMapObject implements MapObject, Finalizable {
 
     /// Method is used to specify the source polyline of the object.
+    /// A longer polyline on the same floor that starts with the current vertices
+    /// keeps the existing mesh and appends the tail. Any other change replaces the line.
     /// [polyline] Metrics coordinates of the polyline [LocationPolyline].
     /// Returns true if the operation is successful, false otherwise.
     ///
     /// Example:
     /// ```dart
-    /// // Set polyline geometry
+    /// // Set polyline geometry. A longer line with the same prefix extends it.
     /// List<GlobalPoint> polylinePoints = [
     ///  GlobalPoint(0.0, 0.0),
     ///  GlobalPoint(50.0, 50.0),
     ///  GlobalPoint(100.0, 0.0),
     ///  GlobalPoint(150.0, 50.0),
     /// ];
-    ///      LocationPolyline locationPolyline = LocationPolyline(polylinePoints, 0);
+    /// LocationPolyline locationPolyline = LocationPolyline(polylinePoints, 0);
     /// bool success = _polylineMapObject!.setPolyLine(locationPolyline);
     /// print("Set polyline geometry: $success");
+    /// polylinePoints.add(GlobalPoint(200.0, 50.0));
+    /// polylinePoints.add(GlobalPoint(250.0, 50.0));
+    /// polylinePoints.add(GlobalPoint(250.0, 100.0));
+    /// bool extended = _polylineMapObject!.setPolyLine(LocationPolyline(polylinePoints, 0));
+    /// print("Extended polyline: $extended");
     /// ```
     bool setPolyLine(LocationPolyline polyline);
 
