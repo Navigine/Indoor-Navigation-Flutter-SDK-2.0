@@ -16,19 +16,18 @@ final _navigine_sdk_flutter_InputListener_SetPorts = __lib.catchArgumentError(()
     Pointer<Void> Function(Pointer<Void>, int, int)
   >('navigine_sdk_flutter_InputListener_set_ports'));
 
+
 int _navigine_sdk_flutter_InputListener_onViewTapStatic(Pointer<Void> _obj, ScreenPointNative screenPoint) {
-    
     final listener = InputListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onViewTap(
           ScreenPointImpl.fromNative(screenPoint),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -36,18 +35,16 @@ int _navigine_sdk_flutter_InputListener_onViewTapStatic(Pointer<Void> _obj, Scre
 }
 
 int _navigine_sdk_flutter_InputListener_onViewDoubleTapStatic(Pointer<Void> _obj, ScreenPointNative screenPoint) {
-    
     final listener = InputListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onViewDoubleTap(
           ScreenPointImpl.fromNative(screenPoint),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -55,18 +52,16 @@ int _navigine_sdk_flutter_InputListener_onViewDoubleTapStatic(Pointer<Void> _obj
 }
 
 int _navigine_sdk_flutter_InputListener_onViewLongTapStatic(Pointer<Void> _obj, ScreenPointNative screenPoint) {
-    
     final listener = InputListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onViewLongTap(
           ScreenPointImpl.fromNative(screenPoint),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -83,7 +78,7 @@ final class _navigine_sdk_flutter_InputListenerNativeWrapper implements Finaliza
     final Pointer<Void> ptr;
 }
 
-extension InputListenerImpl on InputListener  {
+extension InputListenerImpl on InputListener {
     static final _pointerToListener = <Pointer<Void>, WeakReference<InputListener>>{};
     static final _listenerToPointer = weak_map.WeakMap<InputListener, _navigine_sdk_flutter_InputListenerNativeWrapper?>();
 

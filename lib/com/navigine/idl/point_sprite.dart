@@ -16,4 +16,15 @@ class PointSprite {
     Color color;
     /// Arrow length in pixels.
     double size;
+
+    @override
+    int get hashCode => Object.hashAll([position, heading, color, size]);
+
+    @override
+    bool operator==(covariant PointSprite other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return position == other.position && heading == other.heading && color == other.color && size == other.size;
+    }
 }

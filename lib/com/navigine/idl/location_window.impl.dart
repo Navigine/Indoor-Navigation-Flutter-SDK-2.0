@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_LocationWindow_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_LocationWindow_free');
 
 
+
 class LocationWindow$Impl implements LocationWindow, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class LocationWindow$Impl implements LocationWindow, Finalizable {
     @internal
     factory LocationWindow$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_LocationWindow_check(ptr);
@@ -550,6 +552,7 @@ class LocationWindow$Impl implements LocationWindow, Finalizable {
           >('navigine_sdk_flutter_LocationWindow_setDebugFlag__Flag_On'));
         _setDebugFlagFfi(DebugFlagImpl.toInt(flag), (on ? 1 : 0));
     }
+
     bool getDebugFlag(DebugFlag flag) {
         final _getDebugFlagFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
             Uint8 Function(Uint32),
@@ -559,6 +562,7 @@ class LocationWindow$Impl implements LocationWindow, Finalizable {
         final _result = (__resultHandle != 0);
         return _result;
     }
+
 
     MapTheme get mapTheme {
         final _getFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
@@ -933,7 +937,6 @@ class LocationWindow$Impl implements LocationWindow, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

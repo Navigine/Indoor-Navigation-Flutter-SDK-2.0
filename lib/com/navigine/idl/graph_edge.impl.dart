@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_GraphEdge_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_GraphEdge_free');
 
 
+
 class GraphEdge$Impl implements GraphEdge, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class GraphEdge$Impl implements GraphEdge, Finalizable {
     @internal
     factory GraphEdge$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_GraphEdge_check(ptr);
@@ -92,7 +94,6 @@ class GraphEdge$Impl implements GraphEdge, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

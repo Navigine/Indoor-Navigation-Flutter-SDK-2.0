@@ -28,7 +28,6 @@ abstract class MqttSession implements Finalizable {
     /// _mqttSession!.connect("mqtt.example.com", 1883, "username", "password");
     /// ```
     void connect(String server, int port, String username, String password);
-
     /// Method is used to set MQTT sub-topic for publishing position data.
     /// The final topic will be "navigine/mobile/positions/" + subTopic + "/" + deviceId.
     /// [subTopic] MQTT sub-topic for publishing position data. Must match pattern [0-9a-zA-Z_-]+ and cannot be empty.
@@ -40,7 +39,6 @@ abstract class MqttSession implements Finalizable {
     /// _mqttSession!.setSubTopic("location1");
     /// ```
     void setSubTopic(String subTopic);
-
     /// Method is used to add [MqttSessionListener] class element
     /// which will notify about MQTT session connection state changes.
     /// **Note:** Do not forget to remove listener if it is no longer needed!
@@ -52,7 +50,6 @@ abstract class MqttSession implements Finalizable {
     /// _mqttSession!.addListener(_mqttSessionListener!);
     /// ```
     void addListener(MqttSessionListener listener);
-
     /// Method is used for removing previously added [MqttSessionListener] class element.
     /// [listener] Corresponding [MqttSessionListener] class to remove.
     ///
@@ -62,7 +59,6 @@ abstract class MqttSession implements Finalizable {
     /// _mqttSession!.removeListener(listener1);
     /// ```
     void removeListener(MqttSessionListener listener);
-
     /// Method is used to disconnect from MQTT broker and stop publishing position data.
     ///
     /// Example:
@@ -71,7 +67,6 @@ abstract class MqttSession implements Finalizable {
     /// _mqttSession!.disconnect();
     /// ```
     void disconnect();
-
     /// Method is used to publish a custom message to a specified MQTT topic.
     /// The message will be sent asynchronously and the result will be notified through
     /// **Note:** The MQTT session must be connected before calling this method. Use [connect] method first.
@@ -88,7 +83,6 @@ abstract class MqttSession implements Finalizable {
     /// _mqttSession!.publish(customTopic, customMessage);
     /// ```
     void publish(String topic, String message);
-
 
 
 }

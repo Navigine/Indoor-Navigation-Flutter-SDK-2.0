@@ -46,7 +46,6 @@ abstract class PolylineMapObject implements MapObject, Finalizable {
     /// print("Extended polyline: $extended");
     /// ```
     bool setPolyLine(LocationPolyline polyline);
-
     /// Fraction of the polyline drawn from its start, in [0, 1].
     /// 0 keeps only the first point. 1 draws the whole line. Default: 1.
     /// Animated with the same easing and timing as a point move. The mesh is
@@ -58,7 +57,6 @@ abstract class PolylineMapObject implements MapObject, Finalizable {
     /// _polylineMapObject!.setDrawnFraction(0);
     /// ```
     bool setDrawnFraction(double fraction);
-
     /// Returns the drawn fraction.
     ///
     /// Example:
@@ -66,7 +64,6 @@ abstract class PolylineMapObject implements MapObject, Finalizable {
     /// print("Drawn fraction: ${_polylineMapObject!.drawnFraction()}");
     /// ```
     double drawnFraction();
-
     /// Grows or shrinks the drawn fraction.
     /// [fraction] Target fraction in [0, 1].
     /// [duration] Duration in seconds. 0 snaps.
@@ -79,7 +76,6 @@ abstract class PolylineMapObject implements MapObject, Finalizable {
     /// print("Polyline grow started: $grew");
     /// ```
     bool setDrawnFractionAnimated(double fraction, double duration, AnimationType type);
-
     /// Method is used to specify the width of the polyline.
     /// [width] Width of the polyline in pixels.
     /// Returns true if the operation is successful, false otherwise.
@@ -91,7 +87,6 @@ abstract class PolylineMapObject implements MapObject, Finalizable {
     /// print("Set polyline width to 3.0 pixels: $widthSuccess");
     /// ```
     bool setWidth(double width);
-
     /// Method is used to specify the fill color of the polyline.
     /// [color] Fill color.
     /// Returns true if the operation is successful, false otherwise.
@@ -103,7 +98,6 @@ abstract class PolylineMapObject implements MapObject, Finalizable {
     /// print("Set polyline color to orange with 90% opacity: $colorSuccess");
     /// ```
     bool setColor(Color color);
-
     /// Method is used to specify dash segment length.
     /// [dashLength] Dash segment length in line texture units. Default: 0 (dashing is disabled).
     /// Returns true if the operation is successful, false otherwise.
@@ -115,7 +109,6 @@ abstract class PolylineMapObject implements MapObject, Finalizable {
     /// print("Set polyline dash length: $dashSuccess");
     /// ```
     bool setDashLength(double dashLength);
-
     /// Returns dash segment length.
     ///
     /// Example:
@@ -125,7 +118,6 @@ abstract class PolylineMapObject implements MapObject, Finalizable {
     /// print("Polyline dash length: $dashLength");
     /// ```
     double dashLength();
-
     /// Method is used to specify gap length between two dashes.
     /// [gapLength] Gap length in line texture units. Default: 0 (dashing is disabled).
     /// Returns true if the operation is successful, false otherwise.
@@ -137,7 +129,6 @@ abstract class PolylineMapObject implements MapObject, Finalizable {
     /// print("Set polyline gap length: $gapSuccess");
     /// ```
     bool setGapLength(double gapLength);
-
     /// Returns gap length between two dashes.
     ///
     /// Example:
@@ -147,7 +138,6 @@ abstract class PolylineMapObject implements MapObject, Finalizable {
     /// print("Polyline gap length: $gapLength");
     /// ```
     double gapLength();
-
     /// Method is used to specify the rendering order of the polyline.
     /// [order] The rendering order value. Default: 0.
     /// Returns true if the operation is successful, false otherwise.
@@ -159,7 +149,6 @@ abstract class PolylineMapObject implements MapObject, Finalizable {
     /// print("Set rendering order to 2: $orderSuccess");
     /// ```
     bool setOrder(int order);
-
     /// Method is used to specify the cap style for the polyline ends.
     /// [cap] The cap type [CapType]. Default: BUTT.
     /// Returns true if the operation is successful, false otherwise.
@@ -171,7 +160,6 @@ abstract class PolylineMapObject implements MapObject, Finalizable {
     /// print("Set cap type to ROUND: $capSuccess");
     /// ```
     bool setCapType(CapType cap);
-
     /// Method is used to specify the join style for polyline segments.
     /// [join] The join type [JoinType]. Default: MITER.
     /// Returns true if the operation is successful, false otherwise.
@@ -183,7 +171,6 @@ abstract class PolylineMapObject implements MapObject, Finalizable {
     /// print("Set join type to ROUND: $joinSuccess");
     /// ```
     bool setJoinType(JoinType join);
-
     /// Method is used to specify the miter limit for miter joins.
     /// [miterLimit] The miter limit value for miter joins. Default: 3.
     /// Returns true if the operation is successful, false otherwise.
@@ -195,7 +182,6 @@ abstract class PolylineMapObject implements MapObject, Finalizable {
     /// print("Set miter limit to 5.0: $miterSuccess");
     /// ```
     bool setMiterLimit(double miterLimit);
-
     /// Method is used to specify the color of the polyline’s outline.
     /// [color] Outline color.
     /// Returns true if the operation is successful, false otherwise.
@@ -207,7 +193,6 @@ abstract class PolylineMapObject implements MapObject, Finalizable {
     /// print("Set polyline outline color to black: $outlineColorSuccess");
     /// ```
     bool setOutlineColor(Color color);
-
     /// Method is used to specify the width of the polyline’s outline.
     /// [radius] Width of the outline in pixels.
     /// Returns true if the operation is successful, false otherwise.
@@ -219,7 +204,6 @@ abstract class PolylineMapObject implements MapObject, Finalizable {
     /// print("Set polyline outline width to 1.0: $outlineWidthSuccess");
     /// ```
     bool setOutlineWidth(double radius);
-
     /// Method is used to specify the opacity of the polyline’s outline.
     /// [alpha] Opacity multiplier (0 to 1). Values below 0 are set to 0. Default: 1.
     /// Returns true if the operation is successful, false otherwise.
@@ -231,7 +215,6 @@ abstract class PolylineMapObject implements MapObject, Finalizable {
     /// print("Set polyline outline alpha to 0.8: $outlineAlphaSuccess");
     /// ```
     bool setOutlineAlpha(double alpha);
-
     /// Method is used to specify the cap style for the polyline’s outline ends.
     /// [cap] The cap type [CapType]. Default: BUTT.
     /// Returns true if the operation is successful, false otherwise.
@@ -245,7 +228,6 @@ abstract class PolylineMapObject implements MapObject, Finalizable {
     /// print("Set polyline outline cap type to ROUND: $outlineCapSuccess");
     /// ```
     bool setOutlineCapType(CapType cap);
-
     /// Method is used to specify the join style for the polyline’s outline segments.
     /// [join] The join type [JoinType]. Default: MITER.
     /// Returns true if the operation is successful, false otherwise.
@@ -259,7 +241,6 @@ abstract class PolylineMapObject implements MapObject, Finalizable {
     /// print("Set polyline outline join type to ROUND: $outlineJoinSuccess");
     /// ```
     bool setOutlineJoinType(JoinType join);
-
     /// Method is used to specify the miter limit for the polyline’s outline miter joins.
     /// [miterLimit] The miter limit value for outline miter joins. Default: 3.
     /// Returns true if the operation is successful, false otherwise.
@@ -271,7 +252,6 @@ abstract class PolylineMapObject implements MapObject, Finalizable {
     /// print("Set polyline outline miter limit to 3.0: $outlineMiterSuccess");
     /// ```
     bool setOutlineMiterLimit(double miterLimit);
-
     /// Method is used to specify the rendering order of the polyline’s outline.
     /// [order] The rendering order value for the outline. Default: 0.
     /// Returns true if the operation is successful, false otherwise.
@@ -285,7 +265,6 @@ abstract class PolylineMapObject implements MapObject, Finalizable {
     bool setOutlineOrder(int order);
 
     bool isValid();
-
 
 
 }

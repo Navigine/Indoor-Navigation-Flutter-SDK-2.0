@@ -26,12 +26,10 @@ abstract class PointBatch implements MapObject, Finalizable {
     /// Replaces every arrow. `sublocationId` null draws on the outdoor map.
     /// Returns false when the object has been removed.
     bool setPoints(List<PointSprite> points, int? sublocationId);
-
     /// Index of the nearest arrow inside `radius` pixels, or null.
     int? hitTest(math.Point<double> point, double radius);
 
     bool isValid();
-
 
 
 }

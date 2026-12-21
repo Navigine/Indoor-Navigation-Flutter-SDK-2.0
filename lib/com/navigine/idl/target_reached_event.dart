@@ -25,4 +25,15 @@ class TargetReachedEvent {
     /// _demonstrateLocationPointUsage(point);
     /// ```
     LocationPoint point;
+
+    @override
+    int get hashCode => Object.hashAll([index, point]);
+
+    @override
+    bool operator==(covariant TargetReachedEvent other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return index == other.index && point == other.point;
+    }
 }

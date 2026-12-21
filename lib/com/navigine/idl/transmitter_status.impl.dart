@@ -2,17 +2,17 @@ part of 'transmitter_status.dart';
 
 // TransmitterStatus "private" section, not exported.
 
-extension TransmitterStatusImpl on TransmitterStatus  {
+extension TransmitterStatusImpl on TransmitterStatus {
     static int toInt(TransmitterStatus e) => e.index;
 
-    static TransmitterStatus fromInt(int val)  {
+    static TransmitterStatus fromInt(int val) {
         if (val < 0 || val >= TransmitterStatus.values.length) {
           throw StateError('Invalid numeric value $val for TransmitterStatus enum.');
         }
         return TransmitterStatus.values[val];
     }
 
-    static TransmitterStatus? fromPointer(Pointer<Void> ptr, {bool needFree = true})  {
+    static TransmitterStatus? fromPointer(Pointer<Void> ptr, {bool needFree = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -23,7 +23,7 @@ extension TransmitterStatusImpl on TransmitterStatus  {
         return result;
     }
 
-    static Pointer<Void> toPointer(TransmitterStatus? val)  {
+    static Pointer<Void> toPointer(TransmitterStatus? val) {
         if (val == null) {
           return nullptr;
         }

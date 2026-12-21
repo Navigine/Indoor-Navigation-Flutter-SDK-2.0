@@ -18,4 +18,15 @@ class RouteSimulatorSample {
     int? sublocationId;
     double advance;
     double heading;
+
+    @override
+    int get hashCode => Object.hashAll([point, sublocationId, advance, heading]);
+
+    @override
+    bool operator==(covariant RouteSimulatorSample other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return point == other.point && sublocationId == other.sublocationId && advance == other.advance && heading == other.heading;
+    }
 }

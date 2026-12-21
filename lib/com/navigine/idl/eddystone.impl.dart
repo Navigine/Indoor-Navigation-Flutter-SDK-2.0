@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_Eddystone_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_Eddystone_free');
 
 
+
 class Eddystone$Impl implements Eddystone, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class Eddystone$Impl implements Eddystone, Finalizable {
     @internal
     factory Eddystone$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_Eddystone_check(ptr);
@@ -144,7 +146,6 @@ class Eddystone$Impl implements Eddystone, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

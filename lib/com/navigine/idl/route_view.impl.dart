@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_RouteView_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_RouteView_free');
 
 
+
 class RouteView$Impl implements RouteView, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class RouteView$Impl implements RouteView, Finalizable {
     @internal
     factory RouteView$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_RouteView_check(ptr);
@@ -88,7 +90,6 @@ class RouteView$Impl implements RouteView, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

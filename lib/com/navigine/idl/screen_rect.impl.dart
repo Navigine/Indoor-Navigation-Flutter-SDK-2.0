@@ -11,22 +11,22 @@ final ScreenRectNative Function(ScreenPointNative, ScreenPointNative) _ScreenRec
   .lookup<NativeFunction<ScreenRectNative Function(ScreenPointNative, ScreenPointNative)>>('navigine_sdk_flutter_ScreenRect_init')
   .asFunction<ScreenRectNative Function(ScreenPointNative, ScreenPointNative)>(isLeaf: true));
 
-extension ScreenRectImpl on ScreenRect  {
-    static ScreenRect fromNative(ScreenRectNative native, {bool takeOwnership = true})  {
+extension ScreenRectImpl on ScreenRect {
+    static ScreenRect fromNative(ScreenRectNative native, {bool takeOwnership = true}) {
         return ScreenRect(
           ScreenPointImpl.fromNative(native.topLeft),
           ScreenPointImpl.fromNative(native.bottomRight),
         );
     }
 
-    static ScreenRectNative toNative(ScreenRect obj)  {
+    static ScreenRectNative toNative(ScreenRect obj) {
         return _ScreenRectNativeInit(
           ScreenPointImpl.toNative(obj.topLeft),
           ScreenPointImpl.toNative(obj.bottomRight),
         );
     }
 
-    static ScreenRect? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static ScreenRect? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -37,7 +37,7 @@ extension ScreenRectImpl on ScreenRect  {
         return result;
     }
 
-    static Pointer<Void> toPointer(ScreenRect? val)  {
+    static Pointer<Void> toPointer(ScreenRect? val) {
         if (val == null) {
           return nullptr;
         }

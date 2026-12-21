@@ -16,4 +16,15 @@ class RouteAnnotation {
     int? sublocationId;
     double advance;
     String? title;
+
+    @override
+    int get hashCode => Object.hashAll([type, point, sublocationId, advance, title]);
+
+    @override
+    bool operator==(covariant RouteAnnotation other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return type == other.type && point == other.point && sublocationId == other.sublocationId && advance == other.advance && title == other.title;
+    }
 }

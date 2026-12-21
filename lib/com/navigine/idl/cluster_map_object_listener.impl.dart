@@ -16,19 +16,18 @@ final _navigine_sdk_flutter_ClusterMapObjectListener_SetPorts = __lib.catchArgum
     Pointer<Void> Function(Pointer<Void>, int, int)
   >('navigine_sdk_flutter_ClusterMapObjectListener_set_ports'));
 
+
 int _navigine_sdk_flutter_ClusterMapObjectListener_onClusterChangedStatic(Pointer<Void> _obj, Pointer<Void> cluster) {
-    
     final listener = ClusterMapObjectListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onClusterChanged(
           ClusterMapObject$Impl.fromNativePtr(cluster),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -45,7 +44,7 @@ final class _navigine_sdk_flutter_ClusterMapObjectListenerNativeWrapper implemen
     final Pointer<Void> ptr;
 }
 
-extension ClusterMapObjectListenerImpl on ClusterMapObjectListener  {
+extension ClusterMapObjectListenerImpl on ClusterMapObjectListener {
     static final _pointerToListener = <Pointer<Void>, WeakReference<ClusterMapObjectListener>>{};
     static final _listenerToPointer = weak_map.WeakMap<ClusterMapObjectListener, _navigine_sdk_flutter_ClusterMapObjectListenerNativeWrapper?>();
 

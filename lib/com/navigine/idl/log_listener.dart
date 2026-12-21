@@ -10,5 +10,4 @@ abstract class LogListener {
     void onMessageRecieved(LogMessage message);
 
 
-
 }

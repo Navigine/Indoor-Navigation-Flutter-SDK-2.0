@@ -24,7 +24,6 @@ abstract class MeasurementManager implements Finalizable {
     /// print("Added measurement listener");
     /// ```
     void addMeasurementListener(MeasurementListener listener);
-
     /// Method is used for removing previously added [MeasurementListener] class element.
     /// [listener] Corresponding [MeasurementListener] class to remove.
     ///
@@ -35,7 +34,6 @@ abstract class MeasurementManager implements Finalizable {
     /// print("Removed measurement listener");
     /// ```
     void removeMeasurementListener(MeasurementListener listener);
-
     /// Sets the interval in milliseconds between measurement batches delivered to [MeasurementListener]. Default is 1000 ms. Values less than or equal to zero are treated as the default.
     /// [intervalMs] wait time in milliseconds before the next publish cycle
     ///
@@ -45,7 +43,6 @@ abstract class MeasurementManager implements Finalizable {
     /// _measurementManager?.setPublishIntervalMs(1000);
     /// ```
     void setPublishIntervalMs(int intervalMs);
-
     /// Method adds a beacon generator for simulating BLE beacon signals.
     /// [uuid] UUID of the beacon.
     /// [major] Major value of the beacon.
@@ -71,7 +68,6 @@ abstract class MeasurementManager implements Finalizable {
     /// print("Added beacon generator with ID: $beaconId");
     /// ```
     String addBeaconGenerator(String uuid, int major, int minor, int power, int timeout, int rssiMin, int rssiMax);
-
     /// Method adds an Eddystone generator for simulating Eddystone beacon signals.
     /// [namespaceId] Namespace ID of the Eddystone beacon.
     /// [instanceId] Instance ID of the Eddystone beacon.
@@ -95,7 +91,6 @@ abstract class MeasurementManager implements Finalizable {
     /// print("Added Eddystone generator with ID: $eddystoneId");
     /// ```
     String addEddystoneGenerator(String namespaceId, String instanceId, int power, int timeout, int rssiMin, int rssiMax);
-
     /// Method removes all BLE beacon generators.
     ///
     /// Example:
@@ -105,7 +100,6 @@ abstract class MeasurementManager implements Finalizable {
     /// print("Removed all BLE generators");
     /// ```
     void removeBleGenerators();
-
     /// Method removes a specific BLE beacon generator by its identifier.
     /// [id] Unique identifier of the BLE generator to remove.
     ///
@@ -116,7 +110,6 @@ abstract class MeasurementManager implements Finalizable {
     /// print("Removed BLE generator: $beaconId");
     /// ```
     void removeBleGenerator(String id);
-
     /// Method adds a Wi-Fi generator for simulating Wi-Fi signals.
     /// [mac] MAC address of the Wi-Fi access point.
     /// [timeout] Duration of the generator in milliseconds.
@@ -136,7 +129,6 @@ abstract class MeasurementManager implements Finalizable {
     /// print("Added Wi-Fi generator with ID: $wifiId");
     /// ```
     String addWifiGenerator(String mac, int timeout, int rssiMin, int rssiMax);
-
     /// Method removes a specific Wi-Fi generator by its identifier.
     /// [id] Unique identifier of the Wi-Fi generator to remove.
     ///
@@ -147,7 +139,6 @@ abstract class MeasurementManager implements Finalizable {
     /// print("Removed Wi-Fi generator: $wifiId");
     /// ```
     void removeWifiGenerator(String id);
-
     /// Method removes all Wi-Fi generators.
     ///
     /// Example:
@@ -157,7 +148,6 @@ abstract class MeasurementManager implements Finalizable {
     /// print("Removed all Wi-Fi generators");
     /// ```
     void removeWifiGenerators();
-
     /// Method adds a Wi-Fi RTT generator for simulating Wi-Fi Round-Trip Time signals.
     /// [mac] MAC address of the Wi-Fi access point.
     /// [timeout] Duration of the generator in milliseconds.
@@ -185,7 +175,6 @@ abstract class MeasurementManager implements Finalizable {
     /// print("Added Wi-Fi RTT generator with ID: $wifiRttId");
     /// ```
     String addWifiRttGenerator(String mac, int timeout, int distMin, int distMax, int stdDevMin, int stdDevMax, int rssiMin, int rssiMax);
-
     /// Method removes a specific Wi-Fi RTT generator by its identifier.
     /// [hash] Unique identifier of the Wi-Fi RTT generator to remove.
     ///
@@ -196,7 +185,6 @@ abstract class MeasurementManager implements Finalizable {
     /// print("Removed Wi-Fi RTT generator: $wifiRttId");
     /// ```
     void removeWifiRttGenerator(String hash);
-
     /// Method removes all Wi-Fi RTT generators.
     ///
     /// Example:
@@ -206,7 +194,6 @@ abstract class MeasurementManager implements Finalizable {
     /// print("Removed all Wi-Fi RTT generators");
     /// ```
     void removeWifiRttGenerators();
-
     /// Method adds a location generator for simulating location measurements.
     /// [latMin] Minimum latitude for the simulated location.
     /// [latMax] Maximum latitude for the simulated location.
@@ -232,7 +219,6 @@ abstract class MeasurementManager implements Finalizable {
     /// print("Added location generator with ID: $locationId");
     /// ```
     String addLocationGenerator(double latMin, double latMax, double lonMin, double lonMax, double accMin, double accMax, int timeout);
-
     /// Method removes a specific location generator by its identifier.
     /// [id] Unique identifier of the location generator to remove.
     ///
@@ -243,7 +229,6 @@ abstract class MeasurementManager implements Finalizable {
     /// print("Removed location generator: $locationId");
     /// ```
     void removeLocationGenerator(String id);
-
     /// Method removes all location generators.
     ///
     /// Example:
@@ -253,7 +238,6 @@ abstract class MeasurementManager implements Finalizable {
     /// print("Removed all location generators");
     /// ```
     void removeLocationGenerators();
-
 
 
 }

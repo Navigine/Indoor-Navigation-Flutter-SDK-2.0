@@ -14,4 +14,15 @@ class Vector3d {
     double y;
     /// Z-coordinate of the 3D vector
     double z;
+
+    @override
+    int get hashCode => Object.hashAll([x, y, z]);
+
+    @override
+    bool operator==(covariant Vector3d other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return x == other.x && y == other.y && z == other.z;
+    }
 }

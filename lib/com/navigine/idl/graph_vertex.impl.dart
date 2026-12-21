@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_GraphVertex_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_GraphVertex_free');
 
 
+
 class GraphVertex$Impl implements GraphVertex, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class GraphVertex$Impl implements GraphVertex, Finalizable {
     @internal
     factory GraphVertex$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_GraphVertex_check(ptr);
@@ -105,7 +107,6 @@ class GraphVertex$Impl implements GraphVertex, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

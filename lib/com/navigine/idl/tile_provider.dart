@@ -55,4 +55,15 @@ class TileProvider {
     String? attribution;
     /// Vector MVT or raster imagery [TileKind]. Default: vector.
     TileKind kind;
+
+    @override
+    int get hashCode => Object.hashAll([schema, http, mbtiles, minZoom, maxZoom, attribution, kind]);
+
+    @override
+    bool operator==(covariant TileProvider other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return schema == other.schema && http == other.http && mbtiles == other.mbtiles && minZoom == other.minZoom && maxZoom == other.maxZoom && attribution == other.attribution && kind == other.kind;
+    }
 }

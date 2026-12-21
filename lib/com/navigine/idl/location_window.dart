@@ -55,7 +55,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Set sublocation ID to 1 (first floor)");
     /// ```
     void setSublocationId(int id);
-
     /// Returns current sublocation ID if set, otherwise null.
     ///
     /// Example:
@@ -68,7 +67,6 @@ abstract class LocationWindow implements Finalizable {
     /// }
     /// ```
     int? getSublocationId();
-
     /// Sets the operating mode of the location view [OperatingMode].
     /// Default: indoor_only.
     ///
@@ -78,7 +76,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Set operating mode to OUTDOOR_INDOOR");
     /// ```
     void setOperatingMode(OperatingMode mode);
-
     /// Returns the current operating mode [OperatingMode].
     ///
     /// Example:
@@ -87,7 +84,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Current operating mode: $currentMode");
     /// ```
     OperatingMode getOperatingMode();
-
     /// Attribution text for the outdoor tiles.
     /// Comes from `tileProvider.attribution` when set. A null vector source uses
     /// the OSM default.
@@ -98,7 +94,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Attribution: $attribution");
     /// ```
     String getAttribution();
-
     /// Camera that fits boundingBox into the current focus rect.
     /// Uses `focusRect` when set, otherwise the full viewport. Keeps the current
     /// azimuth and tilt (tilt fit is approximate).
@@ -112,7 +107,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Camera that fits bounding box: $camera");
     /// ```
     Camera getEnclosingCamera(BoundingBox boundingBox);
-
     /// Camera that fits boundingBox, with optional overrides.
     /// Null `focusRect` / `azimuth` / `tilt` keep the current window values
     /// (`focusRect` property, current camera). Azimuth and tilt are degrees,
@@ -129,7 +123,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Camera that fits bounding box in focus rect: $padded");
     /// ```
     Camera getEnclosingCameraWithFocus(BoundingBox boundingBox, ScreenRect? focusRect, double? azimuth, double? tilt);
-
     /// Converts screen coordinates (pixels) to WGS84 coordinates.
     /// [point] (x,y) coordinates in screen pixels.
     /// Returns WGS84 coordinates [GlobalPoint].
@@ -141,7 +134,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Screen position (${screenPoint.x}, ${screenPoint.y}) converted to WGS84: (${globalPoint.latitude}, ${globalPoint.longitude})");
     /// ```
     GlobalPoint screenPositionToGlobal(math.Point<double> point);
-
     /// Converts WGS84 coordinates to screen coordinates (pixels).
     /// [point] WGS84 coordinates [GlobalPoint].
     /// [clipToViewport] If true, coordinates outside the viewport are clipped to the viewport edge.
@@ -154,7 +146,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("WGS84 (${globalPoint2.latitude}, ${globalPoint2.longitude}) converted to screen with clipping: (${screenPoint2.x}, ${screenPoint2.y})");
     /// ```
     math.Point<double> globalToScreenPosition(GlobalPoint point, bool clipToViewport);
-
     /// Creates and adds a circle map object to the location view.
     /// Returns A CircleMapObject instance [CircleMapObject] if successful, null otherwise.
     ///
@@ -165,7 +156,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Added circle map object");
     /// ```
     CircleMapObject addCircleMapObject();
-
     /// Removes a circle map object from the location view.
     /// [circleMapObject] The circle map object instance [CircleMapObject].
     /// Returns true if the operation is successful, false otherwise.
@@ -180,7 +170,6 @@ abstract class LocationWindow implements Finalizable {
     /// }
     /// ```
     bool removeCircleMapObject(CircleMapObject circleMapObject);
-
     /// Creates and adds an icon map object to the location view.
     /// Returns An IconMapObject instance [IconMapObject] if successful, null otherwise.
     ///
@@ -191,7 +180,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Added icon map object");
     /// ```
     IconMapObject addIconMapObject();
-
     /// Removes an icon map object from the location view.
     /// [iconMapObject] The icon map object instance [IconMapObject].
     /// Returns true if the operation is successful, false otherwise.
@@ -206,7 +194,6 @@ abstract class LocationWindow implements Finalizable {
     /// }
     /// ```
     bool removeIconMapObject(IconMapObject iconMapObject);
-
     /// Creates an icon map object controller for the location view.
     /// Returns Cluster controller instance [ClusterMapObjectController].
     ///
@@ -216,7 +203,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Added cluster map object controller");
     /// ```
     ClusterMapObjectController addClusterMapObjectController();
-
     /// Removes an icon map object controller from the location view.
     /// [controller] The controller instance to remove.
     /// Returns true if the operation is successful, false otherwise.
@@ -228,7 +214,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Removed cluster map object controller: $controllerRemoved");
     /// ```
     bool removeClusterMapObjectController(ClusterMapObjectController controller);
-
     /// Creates and adds a polygon map object to the location view.
     /// Returns A PolygonMapObject instance [PolygonMapObject] if successful, null otherwise.
     ///
@@ -239,7 +224,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Added polygon map object");
     /// ```
     PolygonMapObject addPolygonMapObject();
-
     /// Removes a polygon map object from the location view.
     /// [polygonMapObject] The polygon map object instance [PolygonMapObject].
     /// Returns true if the operation is successful, false otherwise.
@@ -256,7 +240,6 @@ abstract class LocationWindow implements Finalizable {
     /// }
     /// ```
     bool removePolygonMapObject(PolygonMapObject polygonMapObject);
-
     /// Creates and adds a polyline map object to the location view.
     /// Returns A PolylineMapObject instance [PolylineMapObject] if successful, null otherwise.
     ///
@@ -267,7 +250,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Added polyline map object");
     /// ```
     PolylineMapObject addPolylineMapObject();
-
     /// Adds polygons and lines from one GeoJSON document on a floor.
     /// Accepts a FeatureCollection, a Feature, or one geometry, the same inputs
     /// as a GeoJSON source. Polygon holes become
@@ -283,7 +265,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("GeoJSON polygons ${imported.polygons.length}, lines ${imported.polylines.length}");
     /// ```
     GeoJsonImport addGeoJson(String geoJson, int? sublocationId);
-
     /// Creates one arrow cloud. Replace its points each frame.
     /// Returns A PointBatch [PointBatch], or null on failure.
     ///
@@ -298,11 +279,9 @@ abstract class LocationWindow implements Finalizable {
     /// print("PointBatch hit $hit");
     /// ```
     PointBatch addPointBatch();
-
     /// Removes an arrow cloud.
     /// Returns true when the batch was on the map.
     bool removePointBatch(PointBatch pointBatch);
-
     /// Removes a polyline map object from the location view.
     /// [polylineMapObject] The polyline map object instance [PolylineMapObject].
     /// Returns true if the operation is successful, false otherwise.
@@ -319,7 +298,6 @@ abstract class LocationWindow implements Finalizable {
     /// }
     /// ```
     bool removePolylineMapObject(PolylineMapObject polylineMapObject);
-
     /// Creates and adds a polyline points map object to the location view.
     /// Returns A DottedPolylineMapObject instance [DottedPolylineMapObject] if successful, null otherwise.
     ///
@@ -330,7 +308,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Added dotted polyline map object");
     /// ```
     DottedPolylineMapObject addDottedPolylineMapObject();
-
     /// Removes a polyline points map object from the location view.
     /// [dottedPolylineMapObject] The polyline points map object instance [DottedPolylineMapObject].
     /// Returns true if the operation is successful, false otherwise.
@@ -347,7 +324,6 @@ abstract class LocationWindow implements Finalizable {
     /// }
     /// ```
     bool removeDottedPolylineMapObject(DottedPolylineMapObject dottedPolylineMapObject);
-
     /// Creates and adds a 3D model map object (Wavefront OBJ + texture via ModelProvider).
     /// Returns A ModelMapObject instance [ModelMapObject] if successful, null otherwise.
     ///
@@ -357,7 +333,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Added model map object: ${_modelMapObject != null}");
     /// ```
     ModelMapObject addModelMapObject();
-
     /// Removes a model map object from the location view.
     /// [modelMapObject] The model instance to remove [ModelMapObject].
     /// Returns true if the operation is successful, false otherwise.
@@ -369,7 +344,6 @@ abstract class LocationWindow implements Finalizable {
     /// _modelMapObject = null;
     /// ```
     bool removeModelMapObject(ModelMapObject modelMapObject);
-
     /// Removes all map objects from the location view.
     ///
     /// Example:
@@ -379,7 +353,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Removed all map objects");
     /// ```
     void removeAllMapObjects();
-
     /// Selects a visible, interactive map object at the specified screen position.
     /// Results are delivered to the PickListener via onMapObjectPickComplete [PickListener].
     /// [point] Position in screen pixels to pick from.
@@ -392,7 +365,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Picked map object at screen position (${screenPoint.x}, ${screenPoint.y})");
     /// ```
     void pickMapObjectAt(math.Point<double> point);
-
     /// Selects visible map features (e.g., venues) at the specified screen position.
     /// Results are delivered to the PickListener via onMapFeaturePickComplete [PickListener].
     /// [point] Position in screen pixels to pick from.
@@ -405,7 +377,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Picked map feature at screen position (${featurePoint.x}, ${featurePoint.y})");
     /// ```
     void pickMapFeatureAt(math.Point<double> point);
-
     /// Adds a PickListener to receive picking result events.
     /// **Note:** Remove the listener when no longer needed.
     /// [listener] The PickListener instance [PickListener].
@@ -418,7 +389,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Added pick listener");
     /// ```
     void addPickListener(PickListener listener);
-
     /// Removes a previously added PickListener.
     /// [listener] The PickListener instance to remove [PickListener].
     ///
@@ -428,7 +398,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Removed pick listener $i");
     /// ```
     void removePickListener(PickListener listener);
-
     /// Adds an InputListener to receive input events.
     /// **Note:** Remove the listener when no longer needed.
     /// [listener] The InputListener instance [InputListener].
@@ -441,7 +410,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Added input listener");
     /// ```
     void addInputListener(InputListener listener);
-
     /// Removes a previously added InputListener.
     /// [listener] The InputListener instance to remove [InputListener].
     ///
@@ -453,7 +421,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Removed input listener");
     /// ```
     void removeInputListener(InputListener listener);
-
     /// Adds a CameraListener to receive camera movement events.
     /// **Note:** Remove the listener when no longer needed.
     /// [listener] The CameraListener instance [CameraListener].
@@ -466,7 +433,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Added camera listener");
     /// ```
     void addCameraListener(CameraListener listener);
-
     /// Removes a previously added CameraListener.
     /// [listener] The CameraListener instance to remove [CameraListener].
     ///
@@ -478,7 +444,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Removed camera listener");
     /// ```
     void removeCameraListener(CameraListener listener);
-
     /// Adds listener for sublocation change events.
     /// [listener] Sublocation change listener [SublocationChangeListener].
     ///
@@ -488,7 +453,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Added sublocation change listener");
     /// ```
     void addSublocationChangeListener(SublocationChangeListener listener);
-
     /// Removes previously added sublocation change listener.
     /// [listener] Listener instance to remove [SublocationChangeListener].
     ///
@@ -498,7 +462,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Removed sublocation change listener");
     /// ```
     void removeSublocationChangeListener(SublocationChangeListener listener);
-
     /// Adds listener for outdoor scenario: when camera focuses on a building or leaves it.
     /// [listener] Indoor building listener [BuildingListener].
     ///
@@ -508,7 +471,6 @@ abstract class LocationWindow implements Finalizable {
     /// print('Added building listener');
     /// ```
     void addBuildingListener(BuildingListener listener);
-
     /// Removes previously added indoor building listener.
     /// [listener] Listener instance to remove [BuildingListener].
     ///
@@ -518,7 +480,6 @@ abstract class LocationWindow implements Finalizable {
     /// print('Removed building listener');
     /// ```
     void removeBuildingListener(BuildingListener listener);
-
     /// Moves the map camera to a new position with a smooth pan-and-zoom (fly) animation.
     /// [camera] The new camera position [Camera].
     /// [duration] Animation duration in milliseconds (-1 derives it from the distance).
@@ -542,7 +503,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Started fly to animation to point (${targetPoint.latitude}, ${targetPoint.longitude})");
     /// ```
     void flyTo(Camera camera, int duration, CameraCallback callback);
-
     /// Moves the map camera to a new position with an easing animation.
     /// [camera] The new camera position [Camera].
     /// [duration] Animation duration in milliseconds (-1 for default duration).
@@ -563,7 +523,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Started move to with linear animation");
     /// ```
     void moveTo(Camera camera, int duration, AnimationType animationType, CameraCallback callback);
-
     /// Selects a map feature by its feature ID.
     /// [featureId] The feature ID from the mapFeaturePickResult [PickListener].
     /// Returns true if the operation is successful, false otherwise.
@@ -576,7 +535,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Selected map feature $featureId: $selected");
     /// ```
     bool selectMapFeature(String featureId);
-
     /// Deselects a map feature by its feature ID.
     /// [featureId] The feature ID from the mapFeaturePickResult [PickListener].
     /// Returns true if the operation is successful, false otherwise.
@@ -588,7 +546,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Deselected map feature $featureId: $deselected");
     /// ```
     bool deselectMapFeature(String featureId);
-
     /// Deselects all currently selected map features.
     ///
     /// Example:
@@ -598,7 +555,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Deselected all map features");
     /// ```
     void deselectAllMapFeatures();
-
     /// Applies a typed filter to a specific map layer.
     /// [layer] The map layer to apply the filter to.
     /// [conditions] List of conditions (property + allowed values). Empty list resets the filter (show all).
@@ -611,7 +567,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Applied layer filter: show venues with category Toilet or Cafe");
     /// ```
     void applyLayerFilter(String layer, List<MapFilterCondition> conditions);
-
     /// Sets the state of a debug flag.
     /// [flag] The debug flag to set [DebugFlag].
     /// [on] Specifies whether the debug flag is enabled (true) or disabled (false).
@@ -623,7 +578,6 @@ abstract class LocationWindow implements Finalizable {
     /// print("Updated debug flags on LocationWindow");
     /// ```
     static void setDebugFlag(DebugFlag flag, bool on) => $prototype.setDebugFlag(flag, on);
-
     /// Gets the state of a debug flag.
     /// [flag] The debug flag to query [DebugFlag].
     /// Returns true if the debug flag is enabled, false otherwise.
@@ -647,6 +601,7 @@ abstract class LocationWindow implements Finalizable {
     /// ```
     MapTheme get mapTheme;
     void set mapTheme(MapTheme mapTheme);
+
     /// Outdoor tile source [TileProvider].
     /// `kind` `vector` draws MVT (`schema` must match the tiles).
     /// `kind` `raster` draws PNG, JPEG, or WebP imagery and hides outdoor
@@ -676,6 +631,7 @@ abstract class LocationWindow implements Finalizable {
     /// ```
     TileProvider? get tileProvider;
     void set tileProvider(TileProvider? tileProvider);
+
     /// Screen placement of the OSM attribution overlay [AttributionAlignment].
     /// Default: right + bottom. Visible only in outdoor / outdoor_indoor modes.
     ///
@@ -685,6 +641,7 @@ abstract class LocationWindow implements Finalizable {
     /// ```
     AttributionAlignment get attributionAlignment;
     void set attributionAlignment(AttributionAlignment attributionAlignment);
+
     /// Metric scale bar. Off by default. The label is a 1-2-5 step
     /// (50 m, 100 m, 1 km, …); between steps the bar width changes.
     ///
@@ -694,6 +651,7 @@ abstract class LocationWindow implements Finalizable {
     /// ```
     bool get scaleBarEnabled;
     void set scaleBarEnabled(bool scaleBarEnabled);
+
     /// Screen corner of the scale bar [ScaleBarAlignment].
     /// Default: left + bottom.
     ///
@@ -703,6 +661,7 @@ abstract class LocationWindow implements Finalizable {
     /// ```
     ScaleBarAlignment get scaleBarAlignment;
     void set scaleBarAlignment(ScaleBarAlignment scaleBarAlignment);
+
     /// Specifies the zoom level of the location view, in pixels per meter.
     /// Default: approximately 100 meters across the screen width.
     ///
@@ -714,6 +673,7 @@ abstract class LocationWindow implements Finalizable {
     /// ```
     double get zoomFactor;
     void set zoomFactor(double zoomFactor);
+
     /// Minimum zoom level for the location view (pixels per meter).
     ///
     /// Example:
@@ -724,6 +684,7 @@ abstract class LocationWindow implements Finalizable {
     /// ```
     double get minZoomFactor;
     void set minZoomFactor(double minZoomFactor);
+
     /// Maximum zoom level for the location view (pixels per meter).
     ///
     /// Example:
@@ -734,6 +695,7 @@ abstract class LocationWindow implements Finalizable {
     /// ```
     double get maxZoomFactor;
     void set maxZoomFactor(double maxZoomFactor);
+
     /// Specifies whether sublocation content sticks to screen borders.
     /// If true, content sticks to screen bounds; if false, content is centered. Default: true.
     ///
@@ -745,6 +707,7 @@ abstract class LocationWindow implements Finalizable {
     /// ```
     bool get stickToBorder;
     void set stickToBorder(bool stickToBorder);
+
     /// Current camera position (look-at in WGS84).
     /// [Camera].
     ///
@@ -756,6 +719,7 @@ abstract class LocationWindow implements Finalizable {
     /// ```
     Camera get camera;
     void set camera(Camera camera);
+
     /// Area of the viewport used when fitting a bounding box.
     /// Null (default) is the full view. Set this for a floor selector, follow-me
     /// button, or POI card so `getEnclosingCamera` keeps geometry in the remaining
@@ -771,6 +735,7 @@ abstract class LocationWindow implements Finalizable {
     /// ```
     ScreenRect? get focusRect;
     void set focusRect(ScreenRect? focusRect);
+
     /// Four corners of `focusRect` in WGS84, or `visibleRegion` when
     /// `focusRect` is null [VisibleRegion].
     ///
@@ -780,6 +745,7 @@ abstract class LocationWindow implements Finalizable {
     /// print("Focus-rect top-left: ${focusRegion.topLeft}");
     /// ```
     VisibleRegion get focusRegion;
+
     /// Four corners of the current viewport in WGS84
     /// Corners are ray-cast onto the ground plane, same as `screenPositionToGlobal`.
     /// With tilt the shape is a trapezoid.
@@ -791,6 +757,7 @@ abstract class LocationWindow implements Finalizable {
     /// print("Viewport top-left: ${visibleRegion.topLeft}");
     /// ```
     VisibleRegion get visibleRegion;
+
     /// Specifies whether rotation gestures (e.g., two-finger rotation) are enabled.
     ///
     /// Example:
@@ -801,6 +768,7 @@ abstract class LocationWindow implements Finalizable {
     /// ```
     bool get rotateGestureEnabled;
     void set rotateGestureEnabled(bool rotateGestureEnabled);
+
     /// Specifies whether tilt gestures (e.g., two-finger parallel pan) are enabled.
     ///
     /// Example:
@@ -811,6 +779,7 @@ abstract class LocationWindow implements Finalizable {
     /// ```
     bool get tiltGesturesEnabled;
     void set tiltGesturesEnabled(bool tiltGesturesEnabled);
+
     /// Specifies whether scroll gestures (e.g., pan gesture) are enabled.
     ///
     /// Example:
@@ -821,6 +790,7 @@ abstract class LocationWindow implements Finalizable {
     /// ```
     bool get scrollGesturesEnabled;
     void set scrollGesturesEnabled(bool scrollGesturesEnabled);
+
     /// Specifies whether zoom gestures (e.g., two-finger pinch) are enabled.
     ///
     /// Example:
@@ -831,6 +801,7 @@ abstract class LocationWindow implements Finalizable {
     /// ```
     bool get zoomGesturesEnabled;
     void set zoomGesturesEnabled(bool zoomGesturesEnabled);
+
     /// Extra slop around the hit target, in density-independent pixels.
     /// Applied as a screen-pixel radius for points/lines and as a margin around
     /// a label's real AABB. Default: 5 dp.
@@ -843,6 +814,7 @@ abstract class LocationWindow implements Finalizable {
     /// ```
     double get pickRadius;
     void set pickRadius(double pickRadius);
+
     /// List of currently selected map feature IDs.
     ///
     /// Example:
@@ -855,6 +827,7 @@ abstract class LocationWindow implements Finalizable {
     /// }
     /// ```
     List<String> get selectedMapFeatures;
+
 
 
     /// @nodoc

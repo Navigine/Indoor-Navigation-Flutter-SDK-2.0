@@ -7,6 +7,7 @@ final _navigine_sdk_flutter_RouteManager_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_RouteManager_free');
 
 
+
 class RouteManager$Impl implements RouteManager, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -151,7 +152,6 @@ class RouteManager$Impl implements RouteManager, Finalizable {
         _removeRouteListenerFfi(this.ptr, RouteListenerImpl.getNativePtr(listener));
         exception.checkCallResult();
     }
-
 
 
 

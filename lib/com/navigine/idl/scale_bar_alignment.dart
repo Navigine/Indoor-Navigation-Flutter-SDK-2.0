@@ -23,4 +23,15 @@ class ScaleBarAlignment {
     ScaleBarHorizontalAlignment horizontalAlignment;
     /// Vertical edge [ScaleBarVerticalAlignment].
     ScaleBarVerticalAlignment verticalAlignment;
+
+    @override
+    int get hashCode => Object.hashAll([horizontalAlignment, verticalAlignment]);
+
+    @override
+    bool operator==(covariant ScaleBarAlignment other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return horizontalAlignment == other.horizontalAlignment && verticalAlignment == other.verticalAlignment;
+    }
 }

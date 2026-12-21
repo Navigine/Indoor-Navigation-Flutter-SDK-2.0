@@ -19,7 +19,6 @@ abstract class MqttSessionListener {
     /// },
     /// ```
     void onConnected();
-
     /// Called if MQTT session connection failed or was lost.
     /// [error] handled error.
     ///
@@ -30,7 +29,6 @@ abstract class MqttSessionListener {
     /// },
     /// ```
     void onError(Error error);
-
     /// Called when a message has been successfully published to MQTT broker.
     /// This callback is invoked after a message (either position data or custom message)
     /// has been successfully sent to the MQTT broker.
@@ -42,7 +40,6 @@ abstract class MqttSessionListener {
     /// },
     /// ```
     void onMessagePublished();
-
 
 
 }

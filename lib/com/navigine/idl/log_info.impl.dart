@@ -18,8 +18,8 @@ final LogInfoNative Function(NativeString, NativeString, int, int, NativeString,
   .lookup<NativeFunction<LogInfoNative Function(NativeString, NativeString, Int32, Int32, NativeString, Int32)>>('navigine_sdk_flutter_LogInfo_init')
   .asFunction<LogInfoNative Function(NativeString, NativeString, int, int, NativeString, int)>(isLeaf: true));
 
-extension LogInfoImpl on LogInfo  {
-    static LogInfo fromNative(LogInfoNative native, {bool takeOwnership = true})  {
+extension LogInfoImpl on LogInfo {
+    static LogInfo fromNative(LogInfoNative native, {bool takeOwnership = true}) {
         return LogInfo(
           toPlatformString(native.name, takeOwnership: takeOwnership),
           toPlatformString(native.absolutePath, takeOwnership: takeOwnership),
@@ -30,7 +30,7 @@ extension LogInfoImpl on LogInfo  {
         );
     }
 
-    static LogInfoNative toNative(LogInfo obj)  {
+    static LogInfoNative toNative(LogInfo obj) {
         return _LogInfoNativeInit(
           toNativeString(obj.name),
           toNativeString(obj.absolutePath),
@@ -41,7 +41,7 @@ extension LogInfoImpl on LogInfo  {
         );
     }
 
-    static LogInfo? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static LogInfo? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -52,7 +52,7 @@ extension LogInfoImpl on LogInfo  {
         return result;
     }
 
-    static Pointer<Void> toPointer(LogInfo? val)  {
+    static Pointer<Void> toPointer(LogInfo? val) {
         if (val == null) {
           return nullptr;
         }

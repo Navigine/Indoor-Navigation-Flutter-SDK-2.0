@@ -60,7 +60,7 @@ class Position {
     /// }
     /// ```
     double? headingAccuracy;
-    /// position in metrics coordinates at calculated location and sublocation @see LocationPoint
+    /// position in metrics coordinates at calculated location and sublocation [LocationPoint]
     ///
     /// Example:
     /// ```dart
@@ -82,4 +82,15 @@ class Position {
     /// }
     /// ```
     double? locationHeading;
+
+    @override
+    int get hashCode => Object.hashAll([point, accuracy, heading, headingAccuracy, locationPoint, locationHeading]);
+
+    @override
+    bool operator==(covariant Position other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return point == other.point && accuracy == other.accuracy && heading == other.heading && headingAccuracy == other.headingAccuracy && locationPoint == other.locationPoint && locationHeading == other.locationHeading;
+    }
 }

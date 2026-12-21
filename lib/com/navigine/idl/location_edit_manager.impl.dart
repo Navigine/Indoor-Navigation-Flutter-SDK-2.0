@@ -7,6 +7,7 @@ final _navigine_sdk_flutter_LocationEditManager_free = __lib.nativeLibrary.looku
   >('navigine_sdk_flutter_LocationEditManager_free');
 
 
+
 class LocationEditManager$Impl implements LocationEditManager, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -173,7 +174,6 @@ class LocationEditManager$Impl implements LocationEditManager, Finalizable {
         _removeLocationEditListenerFfi(this.ptr, LocationEditListenerImpl.getNativePtr(locationEditListener));
         exception.checkCallResult();
     }
-
 
 
 

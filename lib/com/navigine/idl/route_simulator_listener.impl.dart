@@ -16,19 +16,18 @@ final _navigine_sdk_flutter_RouteSimulatorListener_SetPorts = __lib.catchArgumen
     Pointer<Void> Function(Pointer<Void>, int, int)
   >('navigine_sdk_flutter_RouteSimulatorListener_set_ports'));
 
+
 int _navigine_sdk_flutter_RouteSimulatorListener_onSampleStatic(Pointer<Void> _obj, RouteSimulatorSampleNative sample) {
-    
     final listener = RouteSimulatorListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onSample(
           RouteSimulatorSampleImpl.fromNative(sample),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -36,17 +35,15 @@ int _navigine_sdk_flutter_RouteSimulatorListener_onSampleStatic(Pointer<Void> _o
 }
 
 int _navigine_sdk_flutter_RouteSimulatorListener_onFinishedStatic(Pointer<Void> _obj) {
-    
     final listener = RouteSimulatorListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onFinished(
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -63,7 +60,7 @@ final class _navigine_sdk_flutter_RouteSimulatorListenerNativeWrapper implements
     final Pointer<Void> ptr;
 }
 
-extension RouteSimulatorListenerImpl on RouteSimulatorListener  {
+extension RouteSimulatorListenerImpl on RouteSimulatorListener {
     static final _pointerToListener = <Pointer<Void>, WeakReference<RouteSimulatorListener>>{};
     static final _listenerToPointer = weak_map.WeakMap<RouteSimulatorListener, _navigine_sdk_flutter_RouteSimulatorListenerNativeWrapper?>();
 

@@ -26,7 +26,6 @@ abstract class RoutePath implements Finalizable {
     /// }
     /// ```
     RoutePath head(double advance);
-
     /// Returns the route segment after advance meters.
     /// [advance] distance along route (meters).
     /// Returns route tail segment.
@@ -40,7 +39,6 @@ abstract class RoutePath implements Finalizable {
     /// }
     /// ```
     RoutePath tail(double advance);
-
     /// Returns route nodes with points and events.
     ///
     /// Example:
@@ -63,6 +61,7 @@ abstract class RoutePath implements Finalizable {
     /// print("Route length: $length meters");
     /// ```
     double get length;
+
     /// Total route weight/cost.
     ///
     /// Example:

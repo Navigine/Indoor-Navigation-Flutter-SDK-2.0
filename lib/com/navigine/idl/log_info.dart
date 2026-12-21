@@ -23,4 +23,15 @@ class LogInfo {
     String date;
     /// The number of checkpoints recorded in the log file.
     int numberOfCheckpoints;
+
+    @override
+    int get hashCode => Object.hashAll([name, absolutePath, size, duration, date, numberOfCheckpoints]);
+
+    @override
+    bool operator==(covariant LogInfo other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return name == other.name && absolutePath == other.absolutePath && size == other.size && duration == other.duration && date == other.date && numberOfCheckpoints == other.numberOfCheckpoints;
+    }
 }

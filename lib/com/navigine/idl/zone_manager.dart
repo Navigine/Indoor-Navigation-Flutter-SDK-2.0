@@ -21,7 +21,6 @@ abstract class ZoneManager implements Finalizable {
     /// print("Added zone listener");
     /// ```
     void addZoneListener(ZoneListener listener);
-
     /// Method is used for removing previously added [ZoneListener] class element.
     /// [listener] Corresponding [ZoneListener] class to remove.
     ///
@@ -32,7 +31,6 @@ abstract class ZoneManager implements Finalizable {
     /// print("Removed zone listener");
     /// ```
     void removeZoneListener(ZoneListener listener);
-
 
 
 }

@@ -16,19 +16,18 @@ final _navigine_sdk_flutter_NotificationListener_SetPorts = __lib.catchArgumentE
     Pointer<Void> Function(Pointer<Void>, int, int)
   >('navigine_sdk_flutter_NotificationListener_set_ports'));
 
+
 int _navigine_sdk_flutter_NotificationListener_onNotificationLoadedStatic(Pointer<Void> _obj, Pointer<Void> notification) {
-    
     final listener = NotificationListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onNotificationLoaded(
           Notification$Impl.fromNativePtr(notification),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -36,18 +35,16 @@ int _navigine_sdk_flutter_NotificationListener_onNotificationLoadedStatic(Pointe
 }
 
 int _navigine_sdk_flutter_NotificationListener_onNotificationFailedStatic(Pointer<Void> _obj, ErrorNative error) {
-    
     final listener = NotificationListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onNotificationFailed(
           ErrorImpl.fromNative(error),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -64,7 +61,7 @@ final class _navigine_sdk_flutter_NotificationListenerNativeWrapper implements F
     final Pointer<Void> ptr;
 }
 
-extension NotificationListenerImpl on NotificationListener  {
+extension NotificationListenerImpl on NotificationListener {
     static final _pointerToListener = <Pointer<Void>, WeakReference<NotificationListener>>{};
     static final _listenerToPointer = weak_map.WeakMap<NotificationListener, _navigine_sdk_flutter_NotificationListenerNativeWrapper?>();
 

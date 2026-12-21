@@ -7,6 +7,7 @@ final _navigine_sdk_flutter_ResourceManager_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_ResourceManager_free');
 
 
+
 class ResourceManager$Impl implements ResourceManager, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -75,7 +76,6 @@ class ResourceManager$Impl implements ResourceManager, Finalizable {
         _uploadLogFileFfi(this.ptr, toNativeString(fileName), ResourceUploadListenerImpl.getNativePtr(listener));
         exception.checkCallResult();
     }
-
 
 
 

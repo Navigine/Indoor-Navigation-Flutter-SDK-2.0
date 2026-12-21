@@ -23,7 +23,6 @@ abstract class Location implements Finalizable {
     /// Method returns location elevation graph [ElevationGraph]
     /// for specified tag
     /// [tag] Graph tag in CMS
-    /// Returns Elevation graph instance or `null`.
     /// Returns [ElevationGraph] of the current location with the specified tag, if it exists. If elevation graph with the specified tag doesn't exist, function returns null.
     ///
     /// Example:
@@ -37,7 +36,6 @@ abstract class Location implements Finalizable {
     /// }
     /// ```
     ElevationGraph getElevationGraph(String tag);
-
     /// Method returns list of available graph tags.
     /// Returns Array of existing tags
     ///
@@ -48,7 +46,6 @@ abstract class Location implements Finalizable {
     /// print('Available graph tags: $graphTags');
     /// ```
     List<String> getGraphTags();
-
     /// Method is used for obtaining a sublocation with the specified identifier from the current location.
     /// [id] sublocation identifier.
     /// Returns The [Sublocation] of the current location with the specified identifier, if it exists. If sublocation with the specified identifier doesn't exist, function returns null.
@@ -64,7 +61,6 @@ abstract class Location implements Finalizable {
     /// }
     /// ```
     Sublocation getSublocationById(int id);
-
     /// Method is used for obtaining a category with the specified identifier from the current location.
     /// [id] category identifier.
     /// Returns [Category] of the current location with the specified identifier, if it exists. If category with the specified identifier doesn't exist, function returns null.
@@ -92,6 +88,7 @@ abstract class Location implements Finalizable {
     /// print('Location ID: $locationId');
     /// ```
     int get id;
+
     /// location's version.
     ///
     /// Example:
@@ -101,6 +98,7 @@ abstract class Location implements Finalizable {
     /// print('Location version: $version');
     /// ```
     int get version;
+
     /// location name.
     ///
     /// Example:
@@ -110,6 +108,7 @@ abstract class Location implements Finalizable {
     /// print('Location name: $name');
     /// ```
     String get name;
+
     /// location's description.
     ///
     /// Example:
@@ -119,6 +118,7 @@ abstract class Location implements Finalizable {
     /// print('Location description: $description');
     /// ```
     String get descript;
+
     /// List of venue categories defined for the location [Category].
     ///
     /// Example:
@@ -128,6 +128,7 @@ abstract class Location implements Finalizable {
     /// print('Number of categories: ${categories.length}');
     /// ```
     List<Category> get categories;
+
     /// List of sublocations [Sublocation]
     ///
     /// Example:
@@ -137,6 +138,7 @@ abstract class Location implements Finalizable {
     /// print('Number of sublocations: ${sublocations.length}');
     /// ```
     List<Sublocation> get sublocations;
+
     /// Flag indicates if location has been modified by user or not
     ///
     /// Example:

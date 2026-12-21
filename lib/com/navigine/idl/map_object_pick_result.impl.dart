@@ -7,6 +7,7 @@ final _navigine_sdk_flutter_MapObjectPickResult_free = __lib.nativeLibrary.looku
   >('navigine_sdk_flutter_MapObjectPickResult_free');
 
 
+
 class MapObjectPickResult$Impl implements MapObjectPickResult, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -72,7 +73,6 @@ class MapObjectPickResult$Impl implements MapObjectPickResult, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

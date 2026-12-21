@@ -45,7 +45,6 @@ abstract class NavigineSdk implements Finalizable {
     /// _sdk = NavigineSdk.getInstance();
     /// ```
     static NavigineSdk getInstance() => $prototype.getInstance();
-
     /// Method returns NavigineSdk SDK Version.
     /// Returns version of SDK
     ///
@@ -55,7 +54,6 @@ abstract class NavigineSdk implements Finalizable {
     /// print('Navigine SDK Version: ${NavigineSdk.getVersion()}');
     /// ```
     static String getVersion() => $prototype.getVersion();
-
     /// Method returns persistent device id.
     /// Returns persistent device id
     ///
@@ -65,7 +63,6 @@ abstract class NavigineSdk implements Finalizable {
     /// print('Device ID: ${NavigineSdk.getDeviceId()}');
     /// ```
     static String getDeviceId() => $prototype.getDeviceId();
-
     /// Method returns current User-Agent string.
     /// Returns User-Agent string
     ///
@@ -74,7 +71,6 @@ abstract class NavigineSdk implements Finalizable {
     /// print("User-Agent: ${NavigineSdk.getUserAgent()}");
     /// ```
     static String getUserAgent() => $prototype.getUserAgent();
-
     /// Method returns current timestamp.
     /// Returns internal timestamp
     ///
@@ -84,7 +80,6 @@ abstract class NavigineSdk implements Finalizable {
     /// print('Relative Time: ${NavigineSdk.getRelativeTime()}');
     /// ```
     static int getRelativeTime() => $prototype.getRelativeTime();
-
     /// Method is used to set `USER_HASH` from the user's profile in CMS
     /// [userHash] auth token in format XXXX-XXXX-XXXX-XXXX
     ///
@@ -94,7 +89,6 @@ abstract class NavigineSdk implements Finalizable {
     /// _sdk?.setUserHash('XXXX-XXXX-XXXX-XXXX');
     /// ```
     void setUserHash(String userHash);
-
     /// Method is used to set server url
     /// [server] custom server url in format: `http[s]://example.com`
     ///
@@ -104,7 +98,6 @@ abstract class NavigineSdk implements Finalizable {
     /// _sdk?.setServer('https://custom.navigine.com');
     /// ```
     void setServer(String server);
-
     /// Resets SDK to the initial connection state: default production server URL, empty user hash, and a new session propagated to managers (same effect on session-aware managers as changing server or user hash). Call from the UI thread.
     ///
     /// Example:
@@ -113,7 +106,6 @@ abstract class NavigineSdk implements Finalizable {
     /// print("SDK reset to initial state");
     /// ```
     void reset();
-
     /// [LocationManager] instance, which could be used for working with the [Location].
     /// Returns [LocationManager] instance
     ///
@@ -126,8 +118,7 @@ abstract class NavigineSdk implements Finalizable {
     /// }
     /// ```
     LocationManager getLocationManager();
-
-    /// [NavigationManager] instance, which could be used for working with the @see Position.
+    /// [NavigationManager] instance, which could be used for working with the [Position].
     /// [locationManager] [LocationManager] instance
     /// Returns [NavigationManager] instance
     ///
@@ -142,7 +133,6 @@ abstract class NavigineSdk implements Finalizable {
     /// }
     /// ```
     NavigationManager getNavigationManager(LocationManager locationManager);
-
     /// [ZoneManager] instance, which could be used for working with zones and detecting enter and leave events. [Zone]
     /// [navigationManager] [NavigationManager] instance
     /// Returns [ZoneManager] instance
@@ -158,7 +148,6 @@ abstract class NavigineSdk implements Finalizable {
     /// }
     /// ```
     ZoneManager getZoneManager(NavigationManager navigationManager);
-
     /// [AsyncRouteManager] instance, which could be used for working with routing sessions. [RouteSession]
     /// [locationManager] [LocationManager] instance
     /// [navigationManager] [NavigationManager] instance
@@ -178,7 +167,6 @@ abstract class NavigineSdk implements Finalizable {
     /// }
     /// ```
     AsyncRouteManager getAsyncRouteManager(LocationManager locationManager, NavigationManager navigationManager);
-
     /// [NotificationManager] instance, which could be used for working with notifications when detecting beacons. [Notification]
     /// [locationManager] [LocationManager] instance
     /// Returns [NotificationManager] instance
@@ -194,11 +182,8 @@ abstract class NavigineSdk implements Finalizable {
     /// }
     /// ```
     NotificationManager getNotificationManager(LocationManager locationManager);
-
     String getErrorDescription(int errorCode);
-
     LocationWindow createLocationWindow(PlatformView platformView);
-
     /// Returns a manager that allows to manage user storages
     /// Returns Storage manager instance [StorageManager]
     ///
@@ -211,10 +196,8 @@ abstract class NavigineSdk implements Finalizable {
     /// }
     /// ```
     StorageManager getStorageManager();
-
     /// Create layer with the user location icon.
     UserLocationLayer getUserLocationLayer(LocationWindow locationWindow);
-
     /// Create layer that builds and renders routes on the location window.
     /// Location / position are obtained from LocationManager and NavigationManager.
     /// [locationWindow] Map window used for drawing.
@@ -231,7 +214,6 @@ abstract class NavigineSdk implements Finalizable {
     /// }
     /// ```
     RouteLayer getRouteLayer(LocationWindow locationWindow);
-
     /// Create a guidance camera bound to a route layer on the same window.
     /// The controller follows route progress and publishes the next instruction.
     /// It does not draw the route.
@@ -259,7 +241,6 @@ abstract class NavigineSdk implements Finalizable {
     /// }
     /// ```
     GuidanceCamera getGuidanceCamera(LocationWindow locationWindow, RouteLayer routeLayer);
-
     /// Walk a polyline at a constant pedestrian speed. Does not move the user
     /// location layer and does not replace MeasurementManager signal simulation.
     /// [locationWindow] Map window whose frame clock drives the walk.
@@ -289,7 +270,6 @@ abstract class NavigineSdk implements Finalizable {
     /// }
     /// ```
     RouteSimulator getRouteSimulator(LocationWindow locationWindow);
-
     /// [RouteManager] instance, which could be used for working making routes, setting target points. [RoutePath]
     /// [locationManager] [LocationManager] instance
     /// [navigationManager] [NavigationManager] instance
@@ -309,7 +289,6 @@ abstract class NavigineSdk implements Finalizable {
     /// }
     /// ```
     RouteManager getRouteManager(LocationManager locationManager, NavigationManager navigationManager);
-
     /// [MeasurementManager] instance, which could be used for managing measurement generators and handling sensor and signal measurements.
     /// [locationManager] [LocationManager] instance
     /// Returns [MeasurementManager] instance
@@ -325,18 +304,14 @@ abstract class NavigineSdk implements Finalizable {
     /// }
     /// ```
     MeasurementManager getMeasurementManager(LocationManager locationManager);
-
     /// Returns a manager that allows to manage resources
     /// 1 - download and decode images
     /// 2 - managing logs
     /// [locationManager] [LocationManager] instance
     /// Returns Resource manager instance
     ResourceManager getResourceManager(LocationManager locationManager);
-
     LocationEditManager getLocationEditManager(LocationManager locationManager);
-
     BeaconProximityEstimator getBeaconProximityEstimator(LocationManager locationManager);
-
     /// [MqttSession] instance, which could be used for working with MQTT sessions.
     /// [navigationManager] [NavigationManager] instance
     /// Returns [MqttSession] instance
@@ -352,7 +327,6 @@ abstract class NavigineSdk implements Finalizable {
     /// }
     /// ```
     MqttSession getMqttSession(NavigationManager navigationManager);
-
     /// Returns a manager that allows to manage locations list
     /// Returns Location list manager instance [LocationListManager]
     ///

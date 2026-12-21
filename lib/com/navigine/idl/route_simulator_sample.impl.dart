@@ -15,8 +15,8 @@ final RouteSimulatorSampleNative Function(GlobalPointNative, Pointer<Void>, doub
   .lookup<NativeFunction<RouteSimulatorSampleNative Function(GlobalPointNative, Pointer<Void>, Float, Float)>>('navigine_sdk_flutter_RouteSimulatorSample_init')
   .asFunction<RouteSimulatorSampleNative Function(GlobalPointNative, Pointer<Void>, double, double)>(isLeaf: true));
 
-extension RouteSimulatorSampleImpl on RouteSimulatorSample  {
-    static RouteSimulatorSample fromNative(RouteSimulatorSampleNative native, {bool takeOwnership = true})  {
+extension RouteSimulatorSampleImpl on RouteSimulatorSample {
+    static RouteSimulatorSample fromNative(RouteSimulatorSampleNative native, {bool takeOwnership = true}) {
         return RouteSimulatorSample(
           GlobalPointImpl.fromNative(native.point, takeOwnership: takeOwnership),
           toPlatformFromPointerInt32(native.sublocationId),
@@ -25,7 +25,7 @@ extension RouteSimulatorSampleImpl on RouteSimulatorSample  {
         );
     }
 
-    static RouteSimulatorSampleNative toNative(RouteSimulatorSample obj)  {
+    static RouteSimulatorSampleNative toNative(RouteSimulatorSample obj) {
         return _RouteSimulatorSampleNativeInit(
           GlobalPointImpl.toNative(obj.point),
           toNativePtrInt32(obj.sublocationId),
@@ -34,7 +34,7 @@ extension RouteSimulatorSampleImpl on RouteSimulatorSample  {
         );
     }
 
-    static RouteSimulatorSample? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static RouteSimulatorSample? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -45,7 +45,7 @@ extension RouteSimulatorSampleImpl on RouteSimulatorSample  {
         return result;
     }
 
-    static Pointer<Void> toPointer(RouteSimulatorSample? val)  {
+    static Pointer<Void> toPointer(RouteSimulatorSample? val) {
         if (val == null) {
           return nullptr;
         }

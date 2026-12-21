@@ -37,4 +37,15 @@ class RouteOptions {
     /// by 1 second. If this constraint is broken, the route will be completely rebuilt.
     /// The reasonable interval of values is [1, 3].
     double maxAdvance;
+
+    @override
+    int get hashCode => Object.hashAll([smoothRadius, maxProjectionDistance, maxAdvance]);
+
+    @override
+    bool operator==(covariant RouteOptions other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return smoothRadius == other.smoothRadius && maxProjectionDistance == other.maxProjectionDistance && maxAdvance == other.maxAdvance;
+    }
 }

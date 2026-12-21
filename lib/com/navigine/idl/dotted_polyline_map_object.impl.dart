@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_DottedPolylineMapObject_free = __lib.nativeLibrary.l
   >('navigine_sdk_flutter_DottedPolylineMapObject_free');
 
 
+
 class DottedPolylineMapObject$Impl implements DottedPolylineMapObject, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class DottedPolylineMapObject$Impl implements DottedPolylineMapObject, Finalizab
     @internal
     factory DottedPolylineMapObject$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_DottedPolylineMapObject_check(ptr);
@@ -268,7 +270,6 @@ class DottedPolylineMapObject$Impl implements DottedPolylineMapObject, Finalizab
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_PointBatch_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_PointBatch_free');
 
 
+
 class PointBatch$Impl implements PointBatch, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class PointBatch$Impl implements PointBatch, Finalizable {
     @internal
     factory PointBatch$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_PointBatch_check(ptr);
@@ -172,7 +174,6 @@ class PointBatch$Impl implements PointBatch, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

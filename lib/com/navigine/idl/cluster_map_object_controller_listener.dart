@@ -28,7 +28,6 @@ abstract class ClusterMapObjectControllerListener {
     /// }
     /// ```
     void onClusterCreated(ClusterMapObjectController controller, ClusterMapObject cluster);
-
     /// A cluster marker was removed.
     /// [controller] Cluster controller that owned the cluster.
     /// [clusterId] Identifier of the destroyed cluster (same as [ClusterMapObject] `getId()`).
@@ -49,7 +48,6 @@ abstract class ClusterMapObjectControllerListener {
     /// }
     /// ```
     void onClusterDestroyed(ClusterMapObjectController controller, int clusterId);
-
 
 
 }

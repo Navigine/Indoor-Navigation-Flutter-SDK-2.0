@@ -7,6 +7,7 @@ final _navigine_sdk_flutter_NavigationManager_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_NavigationManager_free');
 
 
+
 class NavigationManager$Impl implements NavigationManager, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -93,7 +94,6 @@ class NavigationManager$Impl implements NavigationManager, Finalizable {
         _removePositionListenerFfi(this.ptr, PositionListenerImpl.getNativePtr(listener));
         exception.checkCallResult();
     }
-
 
 
 

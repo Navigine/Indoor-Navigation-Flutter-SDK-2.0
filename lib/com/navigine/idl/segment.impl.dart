@@ -11,22 +11,22 @@ final SegmentNative Function(PointNative, PointNative) _SegmentNativeInit = __li
   .lookup<NativeFunction<SegmentNative Function(PointNative, PointNative)>>('navigine_sdk_flutter_Segment_init')
   .asFunction<SegmentNative Function(PointNative, PointNative)>(isLeaf: true));
 
-extension SegmentImpl on Segment  {
-    static Segment fromNative(SegmentNative native, {bool takeOwnership = true})  {
+extension SegmentImpl on Segment {
+    static Segment fromNative(SegmentNative native, {bool takeOwnership = true}) {
         return Segment(
           PointImpl.fromNative(native.start, takeOwnership: takeOwnership),
           PointImpl.fromNative(native.end, takeOwnership: takeOwnership),
         );
     }
 
-    static SegmentNative toNative(Segment obj)  {
+    static SegmentNative toNative(Segment obj) {
         return _SegmentNativeInit(
           PointImpl.toNative(obj.start),
           PointImpl.toNative(obj.end),
         );
     }
 
-    static Segment? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static Segment? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -37,7 +37,7 @@ extension SegmentImpl on Segment  {
         return result;
     }
 
-    static Pointer<Void> toPointer(Segment? val)  {
+    static Pointer<Void> toPointer(Segment? val) {
         if (val == null) {
           return nullptr;
         }

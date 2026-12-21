@@ -16,20 +16,19 @@ final _navigine_sdk_flutter_ClusterMapObjectControllerListener_SetPorts = __lib.
     Pointer<Void> Function(Pointer<Void>, int, int)
   >('navigine_sdk_flutter_ClusterMapObjectControllerListener_set_ports'));
 
+
 int _navigine_sdk_flutter_ClusterMapObjectControllerListener_onClusterCreatedStatic(Pointer<Void> _obj, Pointer<Void> controller, Pointer<Void> cluster) {
-    
     final listener = ClusterMapObjectControllerListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onClusterCreated(
           ClusterMapObjectController$Impl.fromNativePtr(controller),
           ClusterMapObject$Impl.fromNativePtr(cluster),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -37,19 +36,17 @@ int _navigine_sdk_flutter_ClusterMapObjectControllerListener_onClusterCreatedSta
 }
 
 int _navigine_sdk_flutter_ClusterMapObjectControllerListener_onClusterDestroyedStatic(Pointer<Void> _obj, Pointer<Void> controller, int clusterId) {
-    
     final listener = ClusterMapObjectControllerListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onClusterDestroyed(
           ClusterMapObjectController$Impl.fromNativePtr(controller),
           clusterId,
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -66,7 +63,7 @@ final class _navigine_sdk_flutter_ClusterMapObjectControllerListenerNativeWrappe
     final Pointer<Void> ptr;
 }
 
-extension ClusterMapObjectControllerListenerImpl on ClusterMapObjectControllerListener  {
+extension ClusterMapObjectControllerListenerImpl on ClusterMapObjectControllerListener {
     static final _pointerToListener = <Pointer<Void>, WeakReference<ClusterMapObjectControllerListener>>{};
     static final _listenerToPointer = weak_map.WeakMap<ClusterMapObjectControllerListener, _navigine_sdk_flutter_ClusterMapObjectControllerListenerNativeWrapper?>();
 

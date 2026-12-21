@@ -26,7 +26,6 @@ abstract class LocationListListener {
     /// },
     /// ```
     void onLocationListLoaded(Map<int, LocationInfo> locationInfos);
-
     /// Called if unable to download list of available locations
     /// [error] handled error.
     ///
@@ -38,7 +37,6 @@ abstract class LocationListListener {
     /// },
     /// ```
     void onLocationListFailed(Error error);
-
 
 
 }

@@ -25,7 +25,6 @@ abstract class LocationListManager implements Finalizable {
     /// print("Added location list listener");
     /// ```
     void addLocationListListener(LocationListListener listener);
-
     /// Method is used for removing previously added [LocationListListener] class element.
     /// [listener] Corresponding [LocationListListener] class to remove.
     ///
@@ -36,7 +35,6 @@ abstract class LocationListManager implements Finalizable {
     /// print("Removed location list listener");
     /// ```
     void removeLocationListListener(LocationListListener listener);
-
     /// Method is used to force reload location list.
     ///
     /// Example:
@@ -46,7 +44,6 @@ abstract class LocationListManager implements Finalizable {
     /// print("Requested location list update");
     /// ```
     void updateLocationList();
-
     /// Method is used to get current location list [LocationInfo].
     /// Returns dictionary {location_id -> location_info}
     ///
@@ -58,7 +55,6 @@ abstract class LocationListManager implements Finalizable {
     /// _demonstrateLocationList(currentLocationList);
     /// ```
     Map<int, LocationInfo> getLocationList();
-
 
 
 }

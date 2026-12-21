@@ -19,8 +19,8 @@ final RouteProgressNative Function(GlobalPointNative, Pointer<Void>, double, dou
   .lookup<NativeFunction<RouteProgressNative Function(GlobalPointNative, Pointer<Void>, Float, Float, Float, Int32)>>('navigine_sdk_flutter_RouteProgress_init')
   .asFunction<RouteProgressNative Function(GlobalPointNative, Pointer<Void>, double, double, double, int)>(isLeaf: true));
 
-extension RouteProgressImpl on RouteProgress  {
-    static RouteProgress fromNative(RouteProgressNative native, {bool takeOwnership = true})  {
+extension RouteProgressImpl on RouteProgress {
+    static RouteProgress fromNative(RouteProgressNative native, {bool takeOwnership = true}) {
         return RouteProgress(
           GlobalPointImpl.fromNative(native.point, takeOwnership: takeOwnership),
           toPlatformFromPointerInt32(native.sublocationId),
@@ -31,7 +31,7 @@ extension RouteProgressImpl on RouteProgress  {
         );
     }
 
-    static RouteProgressNative toNative(RouteProgress obj)  {
+    static RouteProgressNative toNative(RouteProgress obj) {
         return _RouteProgressNativeInit(
           GlobalPointImpl.toNative(obj.point),
           toNativePtrInt32(obj.sublocationId),
@@ -42,7 +42,7 @@ extension RouteProgressImpl on RouteProgress  {
         );
     }
 
-    static RouteProgress? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static RouteProgress? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -53,7 +53,7 @@ extension RouteProgressImpl on RouteProgress  {
         return result;
     }
 
-    static Pointer<Void> toPointer(RouteProgress? val)  {
+    static Pointer<Void> toPointer(RouteProgress? val) {
         if (val == null) {
           return nullptr;
         }

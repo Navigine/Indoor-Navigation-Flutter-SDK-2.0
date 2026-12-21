@@ -18,4 +18,15 @@ class LocationPoint {
     int locationId;
     /// location point sublocation identifier.
     int sublocationId;
+
+    @override
+    int get hashCode => Object.hashAll([point, locationId, sublocationId]);
+
+    @override
+    bool operator==(covariant LocationPoint other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return point == other.point && locationId == other.locationId && sublocationId == other.sublocationId;
+    }
 }

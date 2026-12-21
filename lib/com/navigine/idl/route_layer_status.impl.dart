@@ -2,17 +2,17 @@ part of 'route_layer_status.dart';
 
 // RouteLayerStatus "private" section, not exported.
 
-extension RouteLayerStatusImpl on RouteLayerStatus  {
+extension RouteLayerStatusImpl on RouteLayerStatus {
     static int toInt(RouteLayerStatus e) => e.index;
 
-    static RouteLayerStatus fromInt(int val)  {
+    static RouteLayerStatus fromInt(int val) {
         if (val < 0 || val >= RouteLayerStatus.values.length) {
           throw StateError('Invalid numeric value $val for RouteLayerStatus enum.');
         }
         return RouteLayerStatus.values[val];
     }
 
-    static RouteLayerStatus? fromPointer(Pointer<Void> ptr, {bool needFree = true})  {
+    static RouteLayerStatus? fromPointer(Pointer<Void> ptr, {bool needFree = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -23,7 +23,7 @@ extension RouteLayerStatusImpl on RouteLayerStatus  {
         return result;
     }
 
-    static Pointer<Void> toPointer(RouteLayerStatus? val)  {
+    static Pointer<Void> toPointer(RouteLayerStatus? val) {
         if (val == null) {
           return nullptr;
         }

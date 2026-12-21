@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_Image_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_Image_free');
 
 
+
 class Image$Impl implements Image, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class Image$Impl implements Image, Finalizable {
     @internal
     factory Image$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_Image_check(ptr);
@@ -92,7 +94,6 @@ class Image$Impl implements Image, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

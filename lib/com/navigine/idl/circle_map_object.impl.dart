@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_CircleMapObject_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_CircleMapObject_free');
 
 
+
 class CircleMapObject$Impl implements CircleMapObject, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class CircleMapObject$Impl implements CircleMapObject, Finalizable {
     @internal
     factory CircleMapObject$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_CircleMapObject_check(ptr);
@@ -280,7 +282,6 @@ class CircleMapObject$Impl implements CircleMapObject, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

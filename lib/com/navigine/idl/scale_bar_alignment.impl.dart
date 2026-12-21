@@ -13,22 +13,22 @@ final ScaleBarAlignmentNative Function(int, int) _ScaleBarAlignmentNativeInit = 
   .lookup<NativeFunction<ScaleBarAlignmentNative Function(Uint32, Uint32)>>('navigine_sdk_flutter_ScaleBarAlignment_init')
   .asFunction<ScaleBarAlignmentNative Function(int, int)>(isLeaf: true));
 
-extension ScaleBarAlignmentImpl on ScaleBarAlignment  {
-    static ScaleBarAlignment fromNative(ScaleBarAlignmentNative native, {bool takeOwnership = true})  {
+extension ScaleBarAlignmentImpl on ScaleBarAlignment {
+    static ScaleBarAlignment fromNative(ScaleBarAlignmentNative native, {bool takeOwnership = true}) {
         return ScaleBarAlignment(
           horizontalAlignment: ScaleBarHorizontalAlignmentImpl.fromInt(native.horizontalAlignment),
           verticalAlignment: ScaleBarVerticalAlignmentImpl.fromInt(native.verticalAlignment),
         );
     }
 
-    static ScaleBarAlignmentNative toNative(ScaleBarAlignment obj)  {
+    static ScaleBarAlignmentNative toNative(ScaleBarAlignment obj) {
         return _ScaleBarAlignmentNativeInit(
           ScaleBarHorizontalAlignmentImpl.toInt(obj.horizontalAlignment),
           ScaleBarVerticalAlignmentImpl.toInt(obj.verticalAlignment),
         );
     }
 
-    static ScaleBarAlignment? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static ScaleBarAlignment? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -39,7 +39,7 @@ extension ScaleBarAlignmentImpl on ScaleBarAlignment  {
         return result;
     }
 
-    static Pointer<Void> toPointer(ScaleBarAlignment? val)  {
+    static Pointer<Void> toPointer(ScaleBarAlignment? val) {
         if (val == null) {
           return nullptr;
         }

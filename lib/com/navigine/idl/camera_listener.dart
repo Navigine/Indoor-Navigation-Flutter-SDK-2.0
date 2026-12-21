@@ -24,5 +24,4 @@ abstract class CameraListener {
     void onCameraPositionChanged(CameraUpdateReason reason, bool finished);
 
 
-
 }

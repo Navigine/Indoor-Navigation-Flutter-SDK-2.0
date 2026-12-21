@@ -12,22 +12,22 @@ final TargetReachedEventNative Function(int, LocationPointNative) _TargetReached
   .lookup<NativeFunction<TargetReachedEventNative Function(Int64, LocationPointNative)>>('navigine_sdk_flutter_TargetReachedEvent_init')
   .asFunction<TargetReachedEventNative Function(int, LocationPointNative)>(isLeaf: true));
 
-extension TargetReachedEventImpl on TargetReachedEvent  {
-    static TargetReachedEvent fromNative(TargetReachedEventNative native, {bool takeOwnership = true})  {
+extension TargetReachedEventImpl on TargetReachedEvent {
+    static TargetReachedEvent fromNative(TargetReachedEventNative native, {bool takeOwnership = true}) {
         return TargetReachedEvent(
           native.index,
           LocationPointImpl.fromNative(native.point, takeOwnership: takeOwnership),
         );
     }
 
-    static TargetReachedEventNative toNative(TargetReachedEvent obj)  {
+    static TargetReachedEventNative toNative(TargetReachedEvent obj) {
         return _TargetReachedEventNativeInit(
           obj.index,
           LocationPointImpl.toNative(obj.point),
         );
     }
 
-    static TargetReachedEvent? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static TargetReachedEvent? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -38,7 +38,7 @@ extension TargetReachedEventImpl on TargetReachedEvent  {
         return result;
     }
 
-    static Pointer<Void> toPointer(TargetReachedEvent? val)  {
+    static Pointer<Void> toPointer(TargetReachedEvent? val) {
         if (val == null) {
           return nullptr;
         }

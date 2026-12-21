@@ -24,5 +24,4 @@ abstract class ClusterMapObjectListener {
     void onClusterChanged(ClusterMapObject cluster);
 
 
-
 }

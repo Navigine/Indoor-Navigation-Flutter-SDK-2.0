@@ -34,4 +34,15 @@ class Segment {
     /// print("Segment1 end point: (${segment1End.x}, ${segment1End.y})");
     /// ```
     Point end;
+
+    @override
+    int get hashCode => Object.hashAll([start, end]);
+
+    @override
+    bool operator==(covariant Segment other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return start == other.start && end == other.end;
+    }
 }

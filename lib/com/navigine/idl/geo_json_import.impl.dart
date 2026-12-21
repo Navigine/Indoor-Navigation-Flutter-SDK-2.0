@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_GeoJsonImport_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_GeoJsonImport_free');
 
 
+
 class GeoJsonImport$Impl implements GeoJsonImport, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class GeoJsonImport$Impl implements GeoJsonImport, Finalizable {
     @internal
     factory GeoJsonImport$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_GeoJsonImport_check(ptr);
@@ -64,7 +66,6 @@ class GeoJsonImport$Impl implements GeoJsonImport, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

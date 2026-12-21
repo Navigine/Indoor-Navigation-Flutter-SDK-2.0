@@ -16,4 +16,15 @@ class BeaconProximityEntry {
     double frequency;
     double quality;
     double? distance;
+
+    @override
+    int get hashCode => Object.hashAll([major, minor, uuid, rssi, frequency, quality, distance]);
+
+    @override
+    bool operator==(covariant BeaconProximityEntry other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return major == other.major && minor == other.minor && uuid == other.uuid && rssi == other.rssi && frequency == other.frequency && quality == other.quality && distance == other.distance;
+    }
 }

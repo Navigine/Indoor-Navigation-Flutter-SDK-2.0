@@ -13,22 +13,22 @@ final PointNative Function(double, double) _PointNativeInit = __lib.catchArgumen
   .lookup<NativeFunction<PointNative Function(Float, Float)>>('navigine_sdk_flutter_Point_init')
   .asFunction<PointNative Function(double, double)>(isLeaf: true));
 
-extension PointImpl on Point  {
-    static Point fromNative(PointNative native, {bool takeOwnership = true})  {
+extension PointImpl on Point {
+    static Point fromNative(PointNative native, {bool takeOwnership = true}) {
         return Point(
           native.x,
           native.y,
         );
     }
 
-    static PointNative toNative(Point obj)  {
+    static PointNative toNative(Point obj) {
         return _PointNativeInit(
           obj.x,
           obj.y,
         );
     }
 
-    static Point? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static Point? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -39,7 +39,7 @@ extension PointImpl on Point  {
         return result;
     }
 
-    static Pointer<Void> toPointer(Point? val)  {
+    static Pointer<Void> toPointer(Point? val) {
         if (val == null) {
           return nullptr;
         }

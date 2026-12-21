@@ -7,6 +7,7 @@ final _navigine_sdk_flutter_BeaconProximityEstimator_free = __lib.nativeLibrary.
   >('navigine_sdk_flutter_BeaconProximityEstimator_free');
 
 
+
 class BeaconProximityEstimator$Impl implements BeaconProximityEstimator, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -93,7 +94,6 @@ class BeaconProximityEstimator$Impl implements BeaconProximityEstimator, Finaliz
         _removeListenerFfi(this.ptr, BeaconProximityEstimatorListenerImpl.getNativePtr(listener));
         exception.checkCallResult();
     }
-
 
 
 

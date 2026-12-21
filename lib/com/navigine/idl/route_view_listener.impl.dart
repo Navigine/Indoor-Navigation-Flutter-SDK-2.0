@@ -16,18 +16,17 @@ final _navigine_sdk_flutter_RouteViewListener_SetPorts = __lib.catchArgumentErro
     Pointer<Void> Function(Pointer<Void>, int, int)
   >('navigine_sdk_flutter_RouteViewListener_set_ports'));
 
+
 int _navigine_sdk_flutter_RouteViewListener_onRouteViewsChangedStatic(Pointer<Void> _obj) {
-    
     final listener = RouteViewListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onRouteViewsChanged(
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -35,18 +34,16 @@ int _navigine_sdk_flutter_RouteViewListener_onRouteViewsChangedStatic(Pointer<Vo
 }
 
 int _navigine_sdk_flutter_RouteViewListener_onSelectedRouteChangedStatic(Pointer<Void> _obj, Pointer<Void> route) {
-    
     final listener = RouteViewListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onSelectedRouteChanged(
           RouteView$Impl.fromOptionalPtr(route),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -54,18 +51,16 @@ int _navigine_sdk_flutter_RouteViewListener_onSelectedRouteChangedStatic(Pointer
 }
 
 int _navigine_sdk_flutter_RouteViewListener_onRouteViewTapStatic(Pointer<Void> _obj, Pointer<Void> route) {
-    
     final listener = RouteViewListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onRouteViewTap(
           RouteView$Impl.fromNativePtr(route),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -82,7 +77,7 @@ final class _navigine_sdk_flutter_RouteViewListenerNativeWrapper implements Fina
     final Pointer<Void> ptr;
 }
 
-extension RouteViewListenerImpl on RouteViewListener  {
+extension RouteViewListenerImpl on RouteViewListener {
     static final _pointerToListener = <Pointer<Void>, WeakReference<RouteViewListener>>{};
     static final _listenerToPointer = weak_map.WeakMap<RouteViewListener, _navigine_sdk_flutter_RouteViewListenerNativeWrapper?>();
 

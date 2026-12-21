@@ -25,4 +25,15 @@ class TurnEvent {
     /// print("Turn angle: $angle");
     /// ```
     int angle;
+
+    @override
+    int get hashCode => Object.hashAll([type, angle]);
+
+    @override
+    bool operator==(covariant TurnEvent other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return type == other.type && angle == other.angle;
+    }
 }

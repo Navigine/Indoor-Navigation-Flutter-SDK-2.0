@@ -14,8 +14,8 @@ final LocationPointNative Function(PointNative, int, int) _LocationPointNativeIn
   .lookup<NativeFunction<LocationPointNative Function(PointNative, Int32, Int32)>>('navigine_sdk_flutter_LocationPoint_init')
   .asFunction<LocationPointNative Function(PointNative, int, int)>(isLeaf: true));
 
-extension LocationPointImpl on LocationPoint  {
-    static LocationPoint fromNative(LocationPointNative native, {bool takeOwnership = true})  {
+extension LocationPointImpl on LocationPoint {
+    static LocationPoint fromNative(LocationPointNative native, {bool takeOwnership = true}) {
         return LocationPoint(
           PointImpl.fromNative(native.point, takeOwnership: takeOwnership),
           native.locationId,
@@ -23,7 +23,7 @@ extension LocationPointImpl on LocationPoint  {
         );
     }
 
-    static LocationPointNative toNative(LocationPoint obj)  {
+    static LocationPointNative toNative(LocationPoint obj) {
         return _LocationPointNativeInit(
           PointImpl.toNative(obj.point),
           obj.locationId,
@@ -31,7 +31,7 @@ extension LocationPointImpl on LocationPoint  {
         );
     }
 
-    static LocationPoint? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static LocationPoint? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -42,7 +42,7 @@ extension LocationPointImpl on LocationPoint  {
         return result;
     }
 
-    static Pointer<Void> toPointer(LocationPoint? val)  {
+    static Pointer<Void> toPointer(LocationPoint? val) {
         if (val == null) {
           return nullptr;
         }

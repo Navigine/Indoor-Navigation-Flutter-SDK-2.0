@@ -7,6 +7,7 @@ final _navigine_sdk_flutter_StorageManager_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_StorageManager_free');
 
 
+
 class StorageManager$Impl implements StorageManager, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -67,7 +68,6 @@ class StorageManager$Impl implements StorageManager, Finalizable {
         _removeStorageFfi(this.ptr, toNativeString(name));
         exception.checkCallResult();
     }
-
 
 
 

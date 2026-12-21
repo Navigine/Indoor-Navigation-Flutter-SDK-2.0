@@ -20,7 +20,6 @@ abstract class Building implements Finalizable {
     /// print('Focused building, floor count: ${floors.length}');
     /// ```
     List<Sublocation> getSublocations();
-
     ///
     /// Example:
     /// ```dart
@@ -28,7 +27,6 @@ abstract class Building implements Finalizable {
     /// print('Active sublocation id: $activeFloorId');
     /// ```
     int getActiveSublocationId();
-
     ///
     /// Example:
     /// ```dart
@@ -37,7 +35,6 @@ abstract class Building implements Finalizable {
     void setActiveSublocationId(int activeSublocationId);
 
     bool isValid();
-
 
 
 }

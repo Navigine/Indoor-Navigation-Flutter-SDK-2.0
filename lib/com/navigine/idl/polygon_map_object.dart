@@ -36,7 +36,6 @@ abstract class PolygonMapObject implements MapObject, Finalizable {
     /// print("Set polygon with ${points.length} points: $success");
     /// ```
     bool setPolygon(LocationPolygon polygon);
-
     /// Method is used to specify the color of the object.
     /// [color] Fill color.
     /// Returns true if success, false otherwise.
@@ -48,7 +47,6 @@ abstract class PolygonMapObject implements MapObject, Finalizable {
     /// print("Set polygon color to green with 70% opacity: $colorSuccess");
     /// ```
     bool setColor(Color color);
-
     /// Method is used to specify the rendering order of the object.
     /// [order] The rendering order value. Default: 0.
     /// Returns true if success, false otherwise.
@@ -60,7 +58,6 @@ abstract class PolygonMapObject implements MapObject, Finalizable {
     /// print("Set polygon rendering order to 2: $orderSuccess");
     /// ```
     bool setOrder(int order);
-
     /// Method is used to specify the color of the polygon’s outline.
     /// [color] Outline color.
     /// Returns true if the operation is successful, false otherwise.
@@ -72,7 +69,6 @@ abstract class PolygonMapObject implements MapObject, Finalizable {
     /// print("Set polygon outline color to blue: $outlineColorSuccess");
     /// ```
     bool setOutlineColor(Color color);
-
     /// Method is used to specify the width of the polygon’s outline.
     /// [width] Width of the outline in pixels.
     /// Returns true if the operation is successful, false otherwise.
@@ -84,7 +80,6 @@ abstract class PolygonMapObject implements MapObject, Finalizable {
     /// print("Set polygon outline width to 2.0 pixels: $outlineWidthSuccess");
     /// ```
     bool setOutlineWidth(double width);
-
     /// Method is used to specify the opacity of the polygon’s outline.
     /// [alpha] Opacity multiplier (0 to 1). Values below 0 are set to 0. Default: 1.
     /// Returns true if the operation is successful, false otherwise.
@@ -96,7 +91,6 @@ abstract class PolygonMapObject implements MapObject, Finalizable {
     /// print("Set polygon outline alpha to 0.8: $outlineAlphaSuccess");
     /// ```
     bool setOutlineAlpha(double alpha);
-
     /// Method is used to specify the rendering order of the polygon’s outline.
     /// [order] The rendering order value. Default: 0.
     /// Returns true if the operation is successful, false otherwise.
@@ -110,7 +104,6 @@ abstract class PolygonMapObject implements MapObject, Finalizable {
     bool setOutlineOrder(int order);
 
     bool isValid();
-
 
 
 }

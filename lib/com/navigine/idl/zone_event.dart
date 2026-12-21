@@ -66,4 +66,15 @@ class ZoneEvent {
     /// print("Zone alias: $alias");
     /// ```
     String alias;
+
+    @override
+    int get hashCode => Object.hashAll([type, locationId, sublocationId, id, name, alias]);
+
+    @override
+    bool operator==(covariant ZoneEvent other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return type == other.type && locationId == other.locationId && sublocationId == other.sublocationId && id == other.id && name == other.name && alias == other.alias;
+    }
 }

@@ -2,17 +2,17 @@ part of 'image_type.dart';
 
 // ImageType "private" section, not exported.
 
-extension ImageTypeImpl on ImageType  {
+extension ImageTypeImpl on ImageType {
     static int toInt(ImageType e) => e.index;
 
-    static ImageType fromInt(int val)  {
+    static ImageType fromInt(int val) {
         if (val < 0 || val >= ImageType.values.length) {
           throw StateError('Invalid numeric value $val for ImageType enum.');
         }
         return ImageType.values[val];
     }
 
-    static ImageType? fromPointer(Pointer<Void> ptr, {bool needFree = true})  {
+    static ImageType? fromPointer(Pointer<Void> ptr, {bool needFree = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -23,7 +23,7 @@ extension ImageTypeImpl on ImageType  {
         return result;
     }
 
-    static Pointer<Void> toPointer(ImageType? val)  {
+    static Pointer<Void> toPointer(ImageType? val) {
         if (val == null) {
           return nullptr;
         }

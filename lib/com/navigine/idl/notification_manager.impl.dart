@@ -7,6 +7,7 @@ final _navigine_sdk_flutter_NotificationManager_free = __lib.nativeLibrary.looku
   >('navigine_sdk_flutter_NotificationManager_free');
 
 
+
 class NotificationManager$Impl implements NotificationManager, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -53,7 +54,6 @@ class NotificationManager$Impl implements NotificationManager, Finalizable {
         _removeNotificationListenerFfi(this.ptr, NotificationListenerImpl.getNativePtr(listener));
         exception.checkCallResult();
     }
-
 
 
 

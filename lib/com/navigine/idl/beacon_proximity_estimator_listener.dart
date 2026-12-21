@@ -12,13 +12,9 @@ part 'beacon_proximity_estimator_listener.impl.dart';
 abstract class BeaconProximityEstimatorListener {
 
     void onScanResultReady(List<BeaconProximityEntry> beacons);
-
     void onProgressChanged(double progress);
-
     void onFinished(List<BeaconProximityEntry> beacons);
-
     void onFailed(Error error);
-
 
 
 }

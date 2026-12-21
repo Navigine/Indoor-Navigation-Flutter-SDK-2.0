@@ -10,20 +10,20 @@ final PolylineNative Function(Pointer<Void>) _PolylineNativeInit = __lib.catchAr
   .lookup<NativeFunction<PolylineNative Function(Pointer<Void>)>>('navigine_sdk_flutter_Polyline_init')
   .asFunction<PolylineNative Function(Pointer<Void>)>(isLeaf: true));
 
-extension PolylineImpl on Polyline  {
-    static Polyline fromNative(PolylineNative native, {bool takeOwnership = true})  {
+extension PolylineImpl on Polyline {
+    static Polyline fromNative(PolylineNative native, {bool takeOwnership = true}) {
         return Polyline(
           ListPointImpl.fromNativePtr(native.points),
         );
     }
 
-    static PolylineNative toNative(Polyline obj)  {
+    static PolylineNative toNative(Polyline obj) {
         return _PolylineNativeInit(
           ListPointImpl.getNativePtr(obj.points),
         );
     }
 
-    static Polyline? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static Polyline? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -34,7 +34,7 @@ extension PolylineImpl on Polyline  {
         return result;
     }
 
-    static Pointer<Void> toPointer(Polyline? val)  {
+    static Pointer<Void> toPointer(Polyline? val) {
         if (val == null) {
           return nullptr;
         }

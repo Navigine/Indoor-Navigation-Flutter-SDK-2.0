@@ -2,17 +2,17 @@ part of 'guidance_camera_mode.dart';
 
 // GuidanceCameraMode "private" section, not exported.
 
-extension GuidanceCameraModeImpl on GuidanceCameraMode  {
+extension GuidanceCameraModeImpl on GuidanceCameraMode {
     static int toInt(GuidanceCameraMode e) => e.index;
 
-    static GuidanceCameraMode fromInt(int val)  {
+    static GuidanceCameraMode fromInt(int val) {
         if (val < 0 || val >= GuidanceCameraMode.values.length) {
           throw StateError('Invalid numeric value $val for GuidanceCameraMode enum.');
         }
         return GuidanceCameraMode.values[val];
     }
 
-    static GuidanceCameraMode? fromPointer(Pointer<Void> ptr, {bool needFree = true})  {
+    static GuidanceCameraMode? fromPointer(Pointer<Void> ptr, {bool needFree = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -23,7 +23,7 @@ extension GuidanceCameraModeImpl on GuidanceCameraMode  {
         return result;
     }
 
-    static Pointer<Void> toPointer(GuidanceCameraMode? val)  {
+    static Pointer<Void> toPointer(GuidanceCameraMode? val) {
         if (val == null) {
           return nullptr;
         }

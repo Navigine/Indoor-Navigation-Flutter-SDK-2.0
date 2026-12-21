@@ -41,7 +41,6 @@ abstract class PickListener {
     /// }
     /// ```
     void onMapObjectPickComplete(MapObjectPickResult mapObjectPickResult, math.Point<double> screenPosition);
-
     /// Receive the result from [LocationWindow] `pickMapFeatureAt`
     /// [mapFeaturePickResult] dictionary of properties of the picked feature or `nil` if no objects was found.
     /// [screenPosition] position where the object was picked in pixels.
@@ -59,7 +58,6 @@ abstract class PickListener {
     /// }
     /// ```
     void onMapFeaturePickComplete(Map<String, String> mapFeaturePickResult, math.Point<double> screenPosition);
-
 
 
 }

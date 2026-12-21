@@ -14,4 +14,15 @@ class Line {
     Line(this.segments);
     /// List of segments to connect.
     List<Segment> segments;
+
+    @override
+    int get hashCode => Object.hashAll([segments]);
+
+    @override
+    bool operator==(covariant Line other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return segments == other.segments;
+    }
 }

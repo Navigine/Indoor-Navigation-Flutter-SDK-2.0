@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_RouteSimulator_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_RouteSimulator_free');
 
 
+
 class RouteSimulator$Impl implements RouteSimulator, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class RouteSimulator$Impl implements RouteSimulator, Finalizable {
     @internal
     factory RouteSimulator$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_RouteSimulator_check(ptr);
@@ -140,7 +142,6 @@ class RouteSimulator$Impl implements RouteSimulator, Finalizable {
         _removeListenerFfi(this.ptr, RouteSimulatorListenerImpl.getNativePtr(listener));
         exception.checkCallResult();
     }
-
 
 
 

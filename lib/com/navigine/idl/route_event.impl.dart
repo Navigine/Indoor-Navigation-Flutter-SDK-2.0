@@ -15,8 +15,8 @@ final RouteEventNative Function(int, Pointer<Void>, Pointer<Void>, Pointer<Void>
   .lookup<NativeFunction<RouteEventNative Function(Uint32, Pointer<Void>, Pointer<Void>, Pointer<Void>, Pointer<Void>)>>('navigine_sdk_flutter_RouteEvent_init')
   .asFunction<RouteEventNative Function(int, Pointer<Void>, Pointer<Void>, Pointer<Void>, Pointer<Void>)>(isLeaf: true));
 
-extension RouteEventImpl on RouteEvent  {
-    static RouteEvent fromNative(RouteEventNative native, {bool takeOwnership = true})  {
+extension RouteEventImpl on RouteEvent {
+    static RouteEvent fromNative(RouteEventNative native, {bool takeOwnership = true}) {
         return RouteEvent(
           RouteEventTypeImpl.fromInt(native.type),
           TurnEventImpl.fromPointer(native.turnEvent),
@@ -26,7 +26,7 @@ extension RouteEventImpl on RouteEvent  {
         );
     }
 
-    static RouteEventNative toNative(RouteEvent obj)  {
+    static RouteEventNative toNative(RouteEvent obj) {
         return _RouteEventNativeInit(
           RouteEventTypeImpl.toInt(obj.type),
           TurnEventImpl.toPointer(obj.turnEvent),
@@ -36,7 +36,7 @@ extension RouteEventImpl on RouteEvent  {
         );
     }
 
-    static RouteEvent? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static RouteEvent? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -47,7 +47,7 @@ extension RouteEventImpl on RouteEvent  {
         return result;
     }
 
-    static Pointer<Void> toPointer(RouteEvent? val)  {
+    static Pointer<Void> toPointer(RouteEvent? val) {
         if (val == null) {
           return nullptr;
         }

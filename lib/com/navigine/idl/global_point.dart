@@ -35,4 +35,15 @@ class GlobalPoint {
     /// print("GlobalPoint1 longitude: $lon1");
     /// ```
     double longitude;
+
+    @override
+    int get hashCode => Object.hashAll([latitude, longitude]);
+
+    @override
+    bool operator==(covariant GlobalPoint other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return latitude == other.latitude && longitude == other.longitude;
+    }
 }

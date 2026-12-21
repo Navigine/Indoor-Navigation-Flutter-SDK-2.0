@@ -2,17 +2,17 @@ part of 'signal_type.dart';
 
 // SignalType "private" section, not exported.
 
-extension SignalTypeImpl on SignalType  {
+extension SignalTypeImpl on SignalType {
     static int toInt(SignalType e) => e.index;
 
-    static SignalType fromInt(int val)  {
+    static SignalType fromInt(int val) {
         if (val < 0 || val >= SignalType.values.length) {
           throw StateError('Invalid numeric value $val for SignalType enum.');
         }
         return SignalType.values[val];
     }
 
-    static SignalType? fromPointer(Pointer<Void> ptr, {bool needFree = true})  {
+    static SignalType? fromPointer(Pointer<Void> ptr, {bool needFree = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -23,7 +23,7 @@ extension SignalTypeImpl on SignalType  {
         return result;
     }
 
-    static Pointer<Void> toPointer(SignalType? val)  {
+    static Pointer<Void> toPointer(SignalType? val) {
         if (val == null) {
           return nullptr;
         }

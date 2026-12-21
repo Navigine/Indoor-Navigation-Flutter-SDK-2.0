@@ -13,22 +13,22 @@ final TurnEventNative Function(int, int) _TurnEventNativeInit = __lib.catchArgum
   .lookup<NativeFunction<TurnEventNative Function(Uint32, Int32)>>('navigine_sdk_flutter_TurnEvent_init')
   .asFunction<TurnEventNative Function(int, int)>(isLeaf: true));
 
-extension TurnEventImpl on TurnEvent  {
-    static TurnEvent fromNative(TurnEventNative native, {bool takeOwnership = true})  {
+extension TurnEventImpl on TurnEvent {
+    static TurnEvent fromNative(TurnEventNative native, {bool takeOwnership = true}) {
         return TurnEvent(
           TurnTypeImpl.fromInt(native.type),
           native.angle,
         );
     }
 
-    static TurnEventNative toNative(TurnEvent obj)  {
+    static TurnEventNative toNative(TurnEvent obj) {
         return _TurnEventNativeInit(
           TurnTypeImpl.toInt(obj.type),
           obj.angle,
         );
     }
 
-    static TurnEvent? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static TurnEvent? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -39,7 +39,7 @@ extension TurnEventImpl on TurnEvent  {
         return result;
     }
 
-    static Pointer<Void> toPointer(TurnEvent? val)  {
+    static Pointer<Void> toPointer(TurnEvent? val) {
         if (val == null) {
           return nullptr;
         }

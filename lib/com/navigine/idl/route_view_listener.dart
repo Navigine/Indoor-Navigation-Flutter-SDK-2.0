@@ -8,11 +8,8 @@ part 'route_view_listener.impl.dart';
 abstract class RouteViewListener {
 
     void onRouteViewsChanged();
-
     void onSelectedRouteChanged(RouteView? route);
-
     void onRouteViewTap(RouteView route);
-
 
 
 }

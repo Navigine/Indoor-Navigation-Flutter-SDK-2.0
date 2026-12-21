@@ -12,9 +12,7 @@ part 'resource_listener.impl.dart';
 abstract class ResourceListener {
 
     void onLoaded(String imageUrl, Image image);
-
     void onFailed(String imageUrl, Error error);
-
 
 
 }

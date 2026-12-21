@@ -17,8 +17,8 @@ final RectangleNative Function(int, int, int, int) _RectangleNativeInit = __lib.
   .lookup<NativeFunction<RectangleNative Function(Int32, Int32, Int32, Int32)>>('navigine_sdk_flutter_Rectangle_init')
   .asFunction<RectangleNative Function(int, int, int, int)>(isLeaf: true));
 
-extension RectangleImpl on Rectangle  {
-    static Rectangle fromNative(RectangleNative native, {bool takeOwnership = true})  {
+extension RectangleImpl on Rectangle {
+    static Rectangle fromNative(RectangleNative native, {bool takeOwnership = true}) {
         return Rectangle(
           native.x,
           native.y,
@@ -27,7 +27,7 @@ extension RectangleImpl on Rectangle  {
         );
     }
 
-    static RectangleNative toNative(Rectangle obj)  {
+    static RectangleNative toNative(Rectangle obj) {
         return _RectangleNativeInit(
           obj.x,
           obj.y,
@@ -36,7 +36,7 @@ extension RectangleImpl on Rectangle  {
         );
     }
 
-    static Rectangle? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static Rectangle? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -47,7 +47,7 @@ extension RectangleImpl on Rectangle  {
         return result;
     }
 
-    static Pointer<Void> toPointer(Rectangle? val)  {
+    static Pointer<Void> toPointer(Rectangle? val) {
         if (val == null) {
           return nullptr;
         }

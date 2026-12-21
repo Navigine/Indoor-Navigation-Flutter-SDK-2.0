@@ -37,4 +37,15 @@ class SensorMeasurement {
     /// print("Measurement time: $time ms");
     /// ```
     int time;
+
+    @override
+    int get hashCode => Object.hashAll([type, values, time]);
+
+    @override
+    bool operator==(covariant SensorMeasurement other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return type == other.type && values == other.values && time == other.time;
+    }
 }

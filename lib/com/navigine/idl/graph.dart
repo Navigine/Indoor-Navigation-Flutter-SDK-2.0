@@ -26,6 +26,7 @@ abstract class Graph implements Finalizable {
     /// print('Number of graph vertices: ${vertices.length}');
     /// ```
     List<GraphVertex> get vertexes;
+
     /// List of edges that connected vertexes [GraphEdge]
     ///
     /// Example:

@@ -11,22 +11,22 @@ final RouteEndpointNative Function(GlobalPointNative, Pointer<Void>) _RouteEndpo
   .lookup<NativeFunction<RouteEndpointNative Function(GlobalPointNative, Pointer<Void>)>>('navigine_sdk_flutter_RouteEndpoint_init')
   .asFunction<RouteEndpointNative Function(GlobalPointNative, Pointer<Void>)>(isLeaf: true));
 
-extension RouteEndpointImpl on RouteEndpoint  {
-    static RouteEndpoint fromNative(RouteEndpointNative native, {bool takeOwnership = true})  {
+extension RouteEndpointImpl on RouteEndpoint {
+    static RouteEndpoint fromNative(RouteEndpointNative native, {bool takeOwnership = true}) {
         return RouteEndpoint(
           GlobalPointImpl.fromNative(native.point, takeOwnership: takeOwnership),
           toPlatformFromPointerInt32(native.sublocationId),
         );
     }
 
-    static RouteEndpointNative toNative(RouteEndpoint obj)  {
+    static RouteEndpointNative toNative(RouteEndpoint obj) {
         return _RouteEndpointNativeInit(
           GlobalPointImpl.toNative(obj.point),
           toNativePtrInt32(obj.sublocationId),
         );
     }
 
-    static RouteEndpoint? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static RouteEndpoint? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -37,7 +37,7 @@ extension RouteEndpointImpl on RouteEndpoint  {
         return result;
     }
 
-    static Pointer<Void> toPointer(RouteEndpoint? val)  {
+    static Pointer<Void> toPointer(RouteEndpoint? val) {
         if (val == null) {
           return nullptr;
         }

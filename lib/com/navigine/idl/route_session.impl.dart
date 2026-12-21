@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_RouteSession_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_RouteSession_free');
 
 
+
 class RouteSession$Impl implements RouteSession, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class RouteSession$Impl implements RouteSession, Finalizable {
     @internal
     factory RouteSession$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_RouteSession_check(ptr);
@@ -60,7 +62,6 @@ class RouteSession$Impl implements RouteSession, Finalizable {
         _removeRouteListenerFfi(this.ptr, AsyncRouteListenerImpl.getNativePtr(listener));
         exception.checkCallResult();
     }
-
 
 
 

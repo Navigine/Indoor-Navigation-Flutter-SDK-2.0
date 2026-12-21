@@ -11,22 +11,22 @@ final LocationPolylineNative Function(Pointer<Void>, Pointer<Void>) _LocationPol
   .lookup<NativeFunction<LocationPolylineNative Function(Pointer<Void>, Pointer<Void>)>>('navigine_sdk_flutter_LocationPolyline_init')
   .asFunction<LocationPolylineNative Function(Pointer<Void>, Pointer<Void>)>(isLeaf: true));
 
-extension LocationPolylineImpl on LocationPolyline  {
-    static LocationPolyline fromNative(LocationPolylineNative native, {bool takeOwnership = true})  {
+extension LocationPolylineImpl on LocationPolyline {
+    static LocationPolyline fromNative(LocationPolylineNative native, {bool takeOwnership = true}) {
         return LocationPolyline(
           ListGlobalPointImpl.fromNativePtr(native.points),
           toPlatformFromPointerInt32(native.sublocationId),
         );
     }
 
-    static LocationPolylineNative toNative(LocationPolyline obj)  {
+    static LocationPolylineNative toNative(LocationPolyline obj) {
         return _LocationPolylineNativeInit(
           ListGlobalPointImpl.getNativePtr(obj.points),
           toNativePtrInt32(obj.sublocationId),
         );
     }
 
-    static LocationPolyline? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static LocationPolyline? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -37,7 +37,7 @@ extension LocationPolylineImpl on LocationPolyline  {
         return result;
     }
 
-    static Pointer<Void> toPointer(LocationPolyline? val)  {
+    static Pointer<Void> toPointer(LocationPolyline? val) {
         if (val == null) {
           return nullptr;
         }

@@ -26,6 +26,7 @@ abstract class Zone implements Finalizable {
     /// print('Zone polygon points: ${polygon.length}');
     /// ```
     Polygon get polygon;
+
     /// zone's location identifier.
     ///
     /// Example:
@@ -35,6 +36,7 @@ abstract class Zone implements Finalizable {
     /// print('Zone location ID: $locationId');
     /// ```
     int get locationId;
+
     /// zone's sublocationId identifier.
     ///
     /// Example:
@@ -44,6 +46,7 @@ abstract class Zone implements Finalizable {
     /// print('Zone sublocation ID: $sublocationId');
     /// ```
     int get sublocationId;
+
     /// zone's identifier.
     ///
     /// Example:
@@ -53,6 +56,7 @@ abstract class Zone implements Finalizable {
     /// print('Zone ID: $zoneId');
     /// ```
     int get id;
+
     /// Optional stable zone GUID used by live tracking (MQTT zone_guids).
     /// Distinct from id; may be missing in older location archives.
     ///
@@ -64,6 +68,7 @@ abstract class Zone implements Finalizable {
     /// }
     /// ```
     int? get guid;
+
     /// zone's name.
     ///
     /// Example:
@@ -73,6 +78,7 @@ abstract class Zone implements Finalizable {
     /// print('Zone name: $zoneName');
     /// ```
     String get name;
+
     /// zone's color.
     ///
     /// Example:
@@ -82,6 +88,7 @@ abstract class Zone implements Finalizable {
     /// print('Zone color: $color');
     /// ```
     Color get color;
+
     /// zone's alias.
     ///
     /// Example:

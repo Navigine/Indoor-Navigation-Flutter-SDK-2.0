@@ -16,20 +16,19 @@ final _navigine_sdk_flutter_CameraListener_SetPorts = __lib.catchArgumentError((
     Pointer<Void> Function(Pointer<Void>, int, int)
   >('navigine_sdk_flutter_CameraListener_set_ports'));
 
+
 int _navigine_sdk_flutter_CameraListener_onCameraPositionChangedStatic(Pointer<Void> _obj, int reason, int finished) {
-    
     final listener = CameraListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onCameraPositionChanged(
           CameraUpdateReasonImpl.fromInt(reason),
           (finished != 0),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -46,7 +45,7 @@ final class _navigine_sdk_flutter_CameraListenerNativeWrapper implements Finaliz
     final Pointer<Void> ptr;
 }
 
-extension CameraListenerImpl on CameraListener  {
+extension CameraListenerImpl on CameraListener {
     static final _pointerToListener = <Pointer<Void>, WeakReference<CameraListener>>{};
     static final _listenerToPointer = weak_map.WeakMap<CameraListener, _navigine_sdk_flutter_CameraListenerNativeWrapper?>();
 

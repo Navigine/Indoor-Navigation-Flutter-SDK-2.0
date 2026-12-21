@@ -5,7 +5,7 @@ part 'sensor_type.impl.dart';
 /// Enum defining types of sensors used in measurements.
 /// Referenced from [SensorMeasurement].
 enum SensorType {
-    /// Accelerometer sensor type. <a href="https://en.wikipedia.org/wiki/Accelerometer ">Accelerometer</a>.
+    /// Accelerometer sensor type. <a href="https://en.wikipedia.org/wiki/Accelerometer">Accelerometer</a>.
     ACCELEROMETER,
     /// Magnetometer sensor type. <a href="https://en.wikipedia.org/wiki/Magnetometer">Magnetometer</a>.
     MAGNETOMETER,

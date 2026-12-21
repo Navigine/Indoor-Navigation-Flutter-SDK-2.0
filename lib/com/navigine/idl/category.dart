@@ -40,4 +40,15 @@ class Category {
     /// }
     /// ```
     String? imageUrl;
+
+    @override
+    int get hashCode => Object.hashAll([id, name, imageUrl]);
+
+    @override
+    bool operator==(covariant Category other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return id == other.id && name == other.name && imageUrl == other.imageUrl;
+    }
 }

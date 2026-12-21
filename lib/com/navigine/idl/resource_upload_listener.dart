@@ -11,9 +11,7 @@ part 'resource_upload_listener.impl.dart';
 abstract class ResourceUploadListener {
 
     void onUploaded(String fileName);
-
     void onFailed(Error error);
-
 
 
 }

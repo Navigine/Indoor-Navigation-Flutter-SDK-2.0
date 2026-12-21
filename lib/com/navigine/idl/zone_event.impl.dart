@@ -19,8 +19,8 @@ final ZoneEventNative Function(int, int, int, int, NativeString, NativeString) _
   .lookup<NativeFunction<ZoneEventNative Function(Uint32, Int32, Int32, Int32, NativeString, NativeString)>>('navigine_sdk_flutter_ZoneEvent_init')
   .asFunction<ZoneEventNative Function(int, int, int, int, NativeString, NativeString)>(isLeaf: true));
 
-extension ZoneEventImpl on ZoneEvent  {
-    static ZoneEvent fromNative(ZoneEventNative native, {bool takeOwnership = true})  {
+extension ZoneEventImpl on ZoneEvent {
+    static ZoneEvent fromNative(ZoneEventNative native, {bool takeOwnership = true}) {
         return ZoneEvent(
           ZoneEventTypeImpl.fromInt(native.type),
           native.locationId,
@@ -31,7 +31,7 @@ extension ZoneEventImpl on ZoneEvent  {
         );
     }
 
-    static ZoneEventNative toNative(ZoneEvent obj)  {
+    static ZoneEventNative toNative(ZoneEvent obj) {
         return _ZoneEventNativeInit(
           ZoneEventTypeImpl.toInt(obj.type),
           obj.locationId,
@@ -42,7 +42,7 @@ extension ZoneEventImpl on ZoneEvent  {
         );
     }
 
-    static ZoneEvent? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static ZoneEvent? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -53,7 +53,7 @@ extension ZoneEventImpl on ZoneEvent  {
         return result;
     }
 
-    static Pointer<Void> toPointer(ZoneEvent? val)  {
+    static Pointer<Void> toPointer(ZoneEvent? val) {
         if (val == null) {
           return nullptr;
         }

@@ -16,18 +16,17 @@ final _navigine_sdk_flutter_MqttSessionListener_SetPorts = __lib.catchArgumentEr
     Pointer<Void> Function(Pointer<Void>, int, int)
   >('navigine_sdk_flutter_MqttSessionListener_set_ports'));
 
+
 int _navigine_sdk_flutter_MqttSessionListener_onConnectedStatic(Pointer<Void> _obj) {
-    
     final listener = MqttSessionListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onConnected(
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -35,18 +34,16 @@ int _navigine_sdk_flutter_MqttSessionListener_onConnectedStatic(Pointer<Void> _o
 }
 
 int _navigine_sdk_flutter_MqttSessionListener_onErrorStatic(Pointer<Void> _obj, ErrorNative error) {
-    
     final listener = MqttSessionListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onError(
           ErrorImpl.fromNative(error),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -54,17 +51,15 @@ int _navigine_sdk_flutter_MqttSessionListener_onErrorStatic(Pointer<Void> _obj, 
 }
 
 int _navigine_sdk_flutter_MqttSessionListener_onMessagePublishedStatic(Pointer<Void> _obj) {
-    
     final listener = MqttSessionListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onMessagePublished(
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -81,7 +76,7 @@ final class _navigine_sdk_flutter_MqttSessionListenerNativeWrapper implements Fi
     final Pointer<Void> ptr;
 }
 
-extension MqttSessionListenerImpl on MqttSessionListener  {
+extension MqttSessionListenerImpl on MqttSessionListener {
     static final _pointerToListener = <Pointer<Void>, WeakReference<MqttSessionListener>>{};
     static final _listenerToPointer = weak_map.WeakMap<MqttSessionListener, _navigine_sdk_flutter_MqttSessionListenerNativeWrapper?>();
 

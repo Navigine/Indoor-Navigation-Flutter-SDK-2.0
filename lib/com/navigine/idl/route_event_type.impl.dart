@@ -2,17 +2,17 @@ part of 'route_event_type.dart';
 
 // RouteEventType "private" section, not exported.
 
-extension RouteEventTypeImpl on RouteEventType  {
+extension RouteEventTypeImpl on RouteEventType {
     static int toInt(RouteEventType e) => e.index;
 
-    static RouteEventType fromInt(int val)  {
+    static RouteEventType fromInt(int val) {
         if (val < 0 || val >= RouteEventType.values.length) {
           throw StateError('Invalid numeric value $val for RouteEventType enum.');
         }
         return RouteEventType.values[val];
     }
 
-    static RouteEventType? fromPointer(Pointer<Void> ptr, {bool needFree = true})  {
+    static RouteEventType? fromPointer(Pointer<Void> ptr, {bool needFree = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -23,7 +23,7 @@ extension RouteEventTypeImpl on RouteEventType  {
         return result;
     }
 
-    static Pointer<Void> toPointer(RouteEventType? val)  {
+    static Pointer<Void> toPointer(RouteEventType? val) {
         if (val == null) {
           return nullptr;
         }

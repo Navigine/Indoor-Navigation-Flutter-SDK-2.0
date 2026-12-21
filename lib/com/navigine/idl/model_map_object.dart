@@ -31,7 +31,6 @@ abstract class ModelMapObject implements MapObject, Finalizable {
     /// print("Model setPosition: $posOk");
     /// ```
     bool setPosition(GlobalPoint point, int? sublocationId);
-
     /// Animates the model anchor to a new position.
     /// [point] Target WGS84 coordinates [GlobalPoint].
     /// [sublocationId] Floor this object is attached to, or null for the outdoor map.
@@ -46,7 +45,6 @@ abstract class ModelMapObject implements MapObject, Finalizable {
     /// print("Model setPositionAnimated: $posAnimOk");
     /// ```
     bool setPositionAnimated(GlobalPoint point, int? sublocationId, double duration, AnimationType type);
-
     /// Sets the 3D asset (OBJ source + texture ImageProvider).
     /// [model] Model provider [ModelProvider].
     /// Returns true if the operation is successful, false otherwise.
@@ -68,7 +66,6 @@ abstract class ModelMapObject implements MapObject, Finalizable {
     /// print("Model setModel: $modelOk");
     /// ```
     bool setModel(ModelProvider model);
-
     /// Sets the on-screen size of the model in pixels (width and height).
     /// Returns true if the operation is successful, false otherwise.
     ///
@@ -78,7 +75,6 @@ abstract class ModelMapObject implements MapObject, Finalizable {
     /// print("Model setSize: $sizeOk");
     /// ```
     bool setSize(double width, double height);
-
     /// Enables or disables collision tests for this object.
     /// Returns true if the operation is successful, false otherwise.
     ///
@@ -88,7 +84,6 @@ abstract class ModelMapObject implements MapObject, Finalizable {
     /// print("Model setCollisionEnabled: $collOk");
     /// ```
     bool setCollisionEnabled(bool enabled);
-
     /// Sets rotation angle in radians (around the placement axis used by the engine).
     /// [angle] Rotation angle in radians. Default: 0.
     /// Returns true if the operation is successful, false otherwise.
@@ -99,7 +94,6 @@ abstract class ModelMapObject implements MapObject, Finalizable {
     /// print("Model setAngle: $angleOk");
     /// ```
     bool setAngle(double angle);
-
     /// Animates rotation to the given angle in radians.
     /// [angle] Rotation angle in radians.
     /// [duration] Animation duration in seconds.
@@ -112,7 +106,6 @@ abstract class ModelMapObject implements MapObject, Finalizable {
     /// print("Model setAngleAnimated: $angleAnimOk");
     /// ```
     bool setAngleAnimated(double angle, double duration, AnimationType type);
-
     /// Extra hit-test padding around the model in pixels.
     /// Returns true if the operation is successful, false otherwise.
     ///
@@ -122,7 +115,6 @@ abstract class ModelMapObject implements MapObject, Finalizable {
     /// print("Model setBuffer: $bufOk");
     /// ```
     bool setBuffer(double width, double height);
-
     /// Render order priority (higher draws above).
     /// Returns true if the operation is successful, false otherwise.
     ///
@@ -134,7 +126,6 @@ abstract class ModelMapObject implements MapObject, Finalizable {
     bool setPriority(double priority);
 
     bool isValid();
-
 
 
 }

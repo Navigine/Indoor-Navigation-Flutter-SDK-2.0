@@ -14,8 +14,8 @@ final LocationInfoNative Function(int, int, NativeString) _LocationInfoNativeIni
   .lookup<NativeFunction<LocationInfoNative Function(Int32, Int32, NativeString)>>('navigine_sdk_flutter_LocationInfo_init')
   .asFunction<LocationInfoNative Function(int, int, NativeString)>(isLeaf: true));
 
-extension LocationInfoImpl on LocationInfo  {
-    static LocationInfo fromNative(LocationInfoNative native, {bool takeOwnership = true})  {
+extension LocationInfoImpl on LocationInfo {
+    static LocationInfo fromNative(LocationInfoNative native, {bool takeOwnership = true}) {
         return LocationInfo(
           native.id,
           native.version,
@@ -23,7 +23,7 @@ extension LocationInfoImpl on LocationInfo  {
         );
     }
 
-    static LocationInfoNative toNative(LocationInfo obj)  {
+    static LocationInfoNative toNative(LocationInfo obj) {
         return _LocationInfoNativeInit(
           obj.id,
           obj.version,
@@ -31,7 +31,7 @@ extension LocationInfoImpl on LocationInfo  {
         );
     }
 
-    static LocationInfo? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static LocationInfo? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -42,7 +42,7 @@ extension LocationInfoImpl on LocationInfo  {
         return result;
     }
 
-    static Pointer<Void> toPointer(LocationInfo? val)  {
+    static Pointer<Void> toPointer(LocationInfo? val) {
         if (val == null) {
           return nullptr;
         }

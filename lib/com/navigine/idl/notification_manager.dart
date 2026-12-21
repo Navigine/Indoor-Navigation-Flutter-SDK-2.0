@@ -23,7 +23,6 @@ abstract class NotificationManager implements Finalizable {
     /// print("Added notification listener");
     /// ```
     void addNotificationListener(NotificationListener listener);
-
     /// Method is used for removing previously added [NotificationListener] class element.
     /// [listener] Corresponding [NotificationListener] class to remove.
     ///
@@ -34,7 +33,6 @@ abstract class NotificationManager implements Finalizable {
     /// print("Removed notification listener");
     /// ```
     void removeNotificationListener(NotificationListener listener);
-
 
 
 }

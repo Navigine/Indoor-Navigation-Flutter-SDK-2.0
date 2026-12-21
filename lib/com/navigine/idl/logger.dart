@@ -9,9 +9,7 @@ part 'logger.impl.dart';
 abstract class Logger implements Finalizable {
 
     static Logger getLogger() => $prototype.getLogger();
-
     void subscribe(LogListener listener);
-
     void unsubscribe(LogListener listener);
 
     bool isValid();

@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_ReferencePoint_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_ReferencePoint_free');
 
 
+
 class ReferencePoint$Impl implements ReferencePoint, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class ReferencePoint$Impl implements ReferencePoint, Finalizable {
     @internal
     factory ReferencePoint$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_ReferencePoint_check(ptr);
@@ -196,7 +198,6 @@ class ReferencePoint$Impl implements ReferencePoint, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

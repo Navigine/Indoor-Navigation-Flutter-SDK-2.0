@@ -21,5 +21,4 @@ abstract class SublocationChangeListener {
     void onActiveSublocationChanged(int sublocationId);
 
 
-
 }

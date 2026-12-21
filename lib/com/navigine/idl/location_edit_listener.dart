@@ -9,9 +9,7 @@ part 'location_edit_listener.impl.dart';
 abstract class LocationEditListener {
 
     void onLocationEditSuccess(Location location);
-
     void onLocationEditError(Error error);
-
 
 
 }

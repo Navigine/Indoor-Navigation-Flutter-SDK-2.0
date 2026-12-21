@@ -29,7 +29,6 @@ abstract class AsyncRouteManager implements Finalizable {
     /// print("Created route session with default graph tag");
     /// ```
     RouteSession createRouteSession(LocationPoint wayPoint, RouteOptions routeOptions);
-
     /// Creates a routing session using a specific graph tag.
     /// Initializes a [RouteSession] for building a route to the given waypoint using the specified routing options and graph tag.
     /// If the specified tag is not present in the current location (i.e., the corresponding sublocation graph is not yet available),
@@ -51,7 +50,6 @@ abstract class AsyncRouteManager implements Finalizable {
     /// print("Created route session with 'main' graph tag");
     /// ```
     RouteSession createRouteSessionWithTag(LocationPoint wayPoint, RouteOptions routeOptions, String tag);
-
     /// Method is used to cancel routing session
     /// [session] [RouteSession] object to cancel.
     ///
@@ -62,7 +60,6 @@ abstract class AsyncRouteManager implements Finalizable {
     /// print("Cancelled session ${i + 1}");
     /// ```
     void cancelRouteSession(RouteSession session);
-
 
 
 }

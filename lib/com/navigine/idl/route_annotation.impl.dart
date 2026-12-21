@@ -16,8 +16,8 @@ final RouteAnnotationNative Function(int, GlobalPointNative, Pointer<Void>, doub
   .lookup<NativeFunction<RouteAnnotationNative Function(Uint32, GlobalPointNative, Pointer<Void>, Float, Pointer<Void>)>>('navigine_sdk_flutter_RouteAnnotation_init')
   .asFunction<RouteAnnotationNative Function(int, GlobalPointNative, Pointer<Void>, double, Pointer<Void>)>(isLeaf: true));
 
-extension RouteAnnotationImpl on RouteAnnotation  {
-    static RouteAnnotation fromNative(RouteAnnotationNative native, {bool takeOwnership = true})  {
+extension RouteAnnotationImpl on RouteAnnotation {
+    static RouteAnnotation fromNative(RouteAnnotationNative native, {bool takeOwnership = true}) {
         return RouteAnnotation(
           RouteAnnotationTypeImpl.fromInt(native.type),
           GlobalPointImpl.fromNative(native.point, takeOwnership: takeOwnership),
@@ -27,7 +27,7 @@ extension RouteAnnotationImpl on RouteAnnotation  {
         );
     }
 
-    static RouteAnnotationNative toNative(RouteAnnotation obj)  {
+    static RouteAnnotationNative toNative(RouteAnnotation obj) {
         return _RouteAnnotationNativeInit(
           RouteAnnotationTypeImpl.toInt(obj.type),
           GlobalPointImpl.toNative(obj.point),
@@ -37,7 +37,7 @@ extension RouteAnnotationImpl on RouteAnnotation  {
         );
     }
 
-    static RouteAnnotation? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static RouteAnnotation? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -48,7 +48,7 @@ extension RouteAnnotationImpl on RouteAnnotation  {
         return result;
     }
 
-    static Pointer<Void> toPointer(RouteAnnotation? val)  {
+    static Pointer<Void> toPointer(RouteAnnotation? val) {
         if (val == null) {
           return nullptr;
         }

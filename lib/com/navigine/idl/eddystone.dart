@@ -28,6 +28,7 @@ abstract class Eddystone implements Finalizable {
     /// }
     /// ```
     Point get point;
+
     /// eddystone's location identifier.
     /// Dart code snippet
     ///
@@ -38,6 +39,7 @@ abstract class Eddystone implements Finalizable {
     /// print('Eddystone location ID: $locationId');
     /// ```
     int get locationId;
+
     /// eddystone's sublocation identifier.
     ///
     /// Example:
@@ -47,6 +49,7 @@ abstract class Eddystone implements Finalizable {
     /// print('Eddystone sublocation ID: $sublocationId');
     /// ```
     int get sublocationId;
+
     /// eddystone's name.
     ///
     /// Example:
@@ -56,6 +59,7 @@ abstract class Eddystone implements Finalizable {
     /// print('Eddystone name: $eddystoneName');
     /// ```
     String get name;
+
     /// eddystone's namespaceId.
     ///
     /// Example:
@@ -65,6 +69,7 @@ abstract class Eddystone implements Finalizable {
     /// print('Eddystone namespace ID: $namespaceId');
     /// ```
     String get namespaceId;
+
     /// eddystone's instanceId.
     ///
     /// Example:
@@ -74,6 +79,7 @@ abstract class Eddystone implements Finalizable {
     /// print('Eddystone instance ID: $instanceId');
     /// ```
     String get instanceId;
+
     /// eddystone's power.
     ///
     /// Example:
@@ -85,6 +91,7 @@ abstract class Eddystone implements Finalizable {
     /// }
     /// ```
     int? get power;
+
     /// eddystone status. [TransmitterStatus]
     ///
     /// Example:

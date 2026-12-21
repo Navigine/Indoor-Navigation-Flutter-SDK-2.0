@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_Sublocation_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_Sublocation_free');
 
 
+
 class Sublocation$Impl implements Sublocation, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class Sublocation$Impl implements Sublocation, Finalizable {
     @internal
     factory Sublocation$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_Sublocation_check(ptr);
@@ -333,7 +335,6 @@ class Sublocation$Impl implements Sublocation, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

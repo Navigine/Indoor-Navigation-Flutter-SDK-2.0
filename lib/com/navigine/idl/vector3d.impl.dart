@@ -15,8 +15,8 @@ final Vector3dNative Function(double, double, double) _Vector3dNativeInit = __li
   .lookup<NativeFunction<Vector3dNative Function(Float, Float, Float)>>('navigine_sdk_flutter_Vector3d_init')
   .asFunction<Vector3dNative Function(double, double, double)>(isLeaf: true));
 
-extension Vector3dImpl on Vector3d  {
-    static Vector3d fromNative(Vector3dNative native, {bool takeOwnership = true})  {
+extension Vector3dImpl on Vector3d {
+    static Vector3d fromNative(Vector3dNative native, {bool takeOwnership = true}) {
         return Vector3d(
           native.x,
           native.y,
@@ -24,7 +24,7 @@ extension Vector3dImpl on Vector3d  {
         );
     }
 
-    static Vector3dNative toNative(Vector3d obj)  {
+    static Vector3dNative toNative(Vector3d obj) {
         return _Vector3dNativeInit(
           obj.x,
           obj.y,
@@ -32,7 +32,7 @@ extension Vector3dImpl on Vector3d  {
         );
     }
 
-    static Vector3d? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static Vector3d? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -43,7 +43,7 @@ extension Vector3dImpl on Vector3d  {
         return result;
     }
 
-    static Pointer<Void> toPointer(Vector3d? val)  {
+    static Pointer<Void> toPointer(Vector3d? val) {
         if (val == null) {
           return nullptr;
         }

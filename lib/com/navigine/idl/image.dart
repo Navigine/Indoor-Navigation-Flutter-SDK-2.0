@@ -19,10 +19,13 @@ abstract class Image implements Finalizable {
 
     /// binary source data of the image
     Uint8List get data;
+
     /// decoded image width
     int get width;
+
     /// decoded image height
     int get height;
+
     /// decoded image type
     ImageType get type;
 

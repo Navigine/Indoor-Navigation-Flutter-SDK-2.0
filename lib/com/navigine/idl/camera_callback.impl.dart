@@ -17,7 +17,7 @@ void _navigine_sdk_flutter_CameraCallback_onMoveFinished(Pointer<Void> _ptr, int
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onMoveFinished((completed != 0));
     }
     catch (e, stack) {
@@ -26,11 +26,10 @@ void _navigine_sdk_flutter_CameraCallback_onMoveFinished(Pointer<Void> _ptr, int
     }
 }
 
-class CameraCallbackImpl implements CameraCallback
-{
+class CameraCallbackImpl implements CameraCallback {
     static final _pointerToListener = <Pointer<Void>, CameraCallback>{};
 
-    CameraCallbackImpl({required void Function(bool) onMoveFinished})
+    CameraCallbackImpl({ required void Function(bool) onMoveFinished })
         : _ptr = _navigine_sdk_flutter_CameraCallback_new(Pointer.fromFunction<Void Function(Pointer<Void>, Uint8)>(_navigine_sdk_flutter_CameraCallback_onMoveFinished)),
           _onMoveFinished = onMoveFinished {
         _pointerToListener[_ptr] = this;

@@ -8,17 +8,11 @@ part 'beacon_proximity_estimator.impl.dart';
 abstract class BeaconProximityEstimator implements Finalizable {
 
     void start();
-
     void stop();
-
     void pause();
-
     void resume();
-
     void addListener(BeaconProximityEstimatorListener listener);
-
     void removeListener(BeaconProximityEstimatorListener listener);
-
 
 
 }

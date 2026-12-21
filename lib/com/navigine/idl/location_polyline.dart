@@ -27,4 +27,15 @@ class LocationPolyline {
     List<GlobalPoint> points;
     /// Floor this polyline is attached to, or null for the outdoor map.
     int? sublocationId;
+
+    @override
+    int get hashCode => Object.hashAll([points, sublocationId]);
+
+    @override
+    bool operator==(covariant LocationPolyline other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return points == other.points && sublocationId == other.sublocationId;
+    }
 }
