@@ -64,4 +64,15 @@ class RouteEvent {
     /// }
     /// ```
     TargetReachedEvent? targetReachedEvent;
+
+    @override
+    int get hashCode => Object.hashAll([type, turnEvent, transitionEntryEvent, transitionExitEvent, targetReachedEvent]);
+
+    @override
+    bool operator==(covariant RouteEvent other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return type == other.type && turnEvent == other.turnEvent && transitionEntryEvent == other.transitionEntryEvent && transitionExitEvent == other.transitionExitEvent && targetReachedEvent == other.targetReachedEvent;
+    }
 }

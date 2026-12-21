@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_Graph_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_Graph_free');
 
 
+
 class Graph$Impl implements Graph, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class Graph$Impl implements Graph, Finalizable {
     @internal
     factory Graph$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_Graph_check(ptr);
@@ -66,7 +68,6 @@ class Graph$Impl implements Graph, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

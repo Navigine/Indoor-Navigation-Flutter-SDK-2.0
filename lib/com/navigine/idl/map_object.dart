@@ -27,7 +27,6 @@ abstract class MapObject implements Finalizable {
     /// print("Circle object ID: $objectId");
     /// ```
     int getId();
-
     /// Gets the type of the map object.
     /// Returns The type of the map object [MapObjectType].
     ///
@@ -38,7 +37,6 @@ abstract class MapObject implements Finalizable {
     /// print("Circle object type: $objectTypeString");
     /// ```
     MapObjectType getType();
-
     /// Gets the user-defined data associated with the map object.
     /// Returns The data stored in the map object.
     ///
@@ -49,7 +47,6 @@ abstract class MapObject implements Finalizable {
     /// print("Circle custom data: $retrievedData");
     /// ```
     Uint8List getData();
-
     /// Method is used to specify the visibility of the map object.
     /// [visible] Specifies whether the object is visible (true) or hidden (false). Default: true.
     /// Returns true if the operation is successful, false otherwise.
@@ -61,7 +58,6 @@ abstract class MapObject implements Finalizable {
     /// print("Set circle visibility to true: $visibleSuccess");
     /// ```
     bool setVisible(bool visible);
-
     /// Method is used to specify whether the map object can be interacted with.
     /// [interactive] Specifies whether the object can be picked in the `pickMapObjectAt` method (true) or not (false). Default: false.
     /// Returns true if the operation is successful, false otherwise.
@@ -73,7 +69,6 @@ abstract class MapObject implements Finalizable {
     /// print("Set circle interactive to true: $interactiveSuccess");
     /// ```
     bool setInteractive(bool interactive);
-
     /// Method is used to set user-defined data for the map object.
     /// [data] Data to store in the map object.
     ///
@@ -85,7 +80,6 @@ abstract class MapObject implements Finalizable {
     /// print("Set circle custom data: $dataSuccess");
     /// ```
     void setData(Uint8List data);
-
     /// Method is used to set the title of the map object.
     /// [title] The title to display on the location view.
     /// Returns true if the operation is successful, false otherwise.
@@ -97,7 +91,6 @@ abstract class MapObject implements Finalizable {
     /// print("Set circle title to 'Circle Object': $titleSuccess");
     /// ```
     bool setTitle(String title);
-
     /// Method is used to set the title and its style for the map object.
     /// [title] The title to display on the location view.
     /// [style] Title style parameters [TitleStyle].
@@ -111,7 +104,6 @@ abstract class MapObject implements Finalizable {
     /// print("Set circle title with style: $titleStyleSuccess");
     /// ```
     bool setTitleWithStyle(String title, TitleStyle style);
-
     /// Method is used to set the opacity of the map object.
     /// [alpha] Opacity multiplier. Values below 0 will be set to 0. Values above 1 will be set to 1. Default: 1.
     /// Returns true if the operation is successful, false otherwise.
@@ -125,7 +117,6 @@ abstract class MapObject implements Finalizable {
     bool setAlpha(double alpha);
 
     bool isValid();
-
 
 
 }

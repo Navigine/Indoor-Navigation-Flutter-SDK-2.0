@@ -14,8 +14,8 @@ final SensorMeasurementNative Function(int, Vector3dNative, int) _SensorMeasurem
   .lookup<NativeFunction<SensorMeasurementNative Function(Uint32, Vector3dNative, Int64)>>('navigine_sdk_flutter_SensorMeasurement_init')
   .asFunction<SensorMeasurementNative Function(int, Vector3dNative, int)>(isLeaf: true));
 
-extension SensorMeasurementImpl on SensorMeasurement  {
-    static SensorMeasurement fromNative(SensorMeasurementNative native, {bool takeOwnership = true})  {
+extension SensorMeasurementImpl on SensorMeasurement {
+    static SensorMeasurement fromNative(SensorMeasurementNative native, {bool takeOwnership = true}) {
         return SensorMeasurement(
           SensorTypeImpl.fromInt(native.type),
           Vector3dImpl.fromNative(native.values, takeOwnership: takeOwnership),
@@ -23,7 +23,7 @@ extension SensorMeasurementImpl on SensorMeasurement  {
         );
     }
 
-    static SensorMeasurementNative toNative(SensorMeasurement obj)  {
+    static SensorMeasurementNative toNative(SensorMeasurement obj) {
         return _SensorMeasurementNativeInit(
           SensorTypeImpl.toInt(obj.type),
           Vector3dImpl.toNative(obj.values),
@@ -31,7 +31,7 @@ extension SensorMeasurementImpl on SensorMeasurement  {
         );
     }
 
-    static SensorMeasurement? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static SensorMeasurement? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -42,7 +42,7 @@ extension SensorMeasurementImpl on SensorMeasurement  {
         return result;
     }
 
-    static Pointer<Void> toPointer(SensorMeasurement? val)  {
+    static Pointer<Void> toPointer(SensorMeasurement? val) {
         if (val == null) {
           return nullptr;
         }

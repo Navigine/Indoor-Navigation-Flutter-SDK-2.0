@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_GuidanceCamera_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_GuidanceCamera_free');
 
 
+
 class GuidanceCamera$Impl implements GuidanceCamera, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class GuidanceCamera$Impl implements GuidanceCamera, Finalizable {
     @internal
     factory GuidanceCamera$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_GuidanceCamera_check(ptr);
@@ -138,7 +140,6 @@ class GuidanceCamera$Impl implements GuidanceCamera, Finalizable {
         _removeListenerFfi(this.ptr, GuidanceListenerImpl.getNativePtr(listener));
         exception.checkCallResult();
     }
-
 
 
 

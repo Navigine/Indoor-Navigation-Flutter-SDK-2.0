@@ -25,15 +25,10 @@ abstract class NavigationManager implements Finalizable {
     /// _navigationManager!.addPositionListener(_positionListener!);
     /// ```
     void addPositionListener(PositionListener listener);
-
     void startLogRecording();
-
     void addCheckPoint(LocationPoint point);
-
     void stopLogRecording();
-
     void addLocationMeasurement(GlobalPoint point, double accuracy, String provider);
-
     /// Method is used for removing previously added [PositionListener] class element.
     /// [listener] Corresponding [PositionListener] class to remove.
     ///
@@ -43,7 +38,6 @@ abstract class NavigationManager implements Finalizable {
     /// _navigationManager!.removePositionListener(_positionListener!);
     /// ```
     void removePositionListener(PositionListener listener);
-
 
 
 }

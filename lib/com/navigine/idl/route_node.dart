@@ -48,4 +48,15 @@ class RouteNode {
     /// }
     /// ```
     List<RouteEvent> events;
+
+    @override
+    int get hashCode => Object.hashAll([point, weight, distance, events]);
+
+    @override
+    bool operator==(covariant RouteNode other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return point == other.point && weight == other.weight && distance == other.distance && events == other.events;
+    }
 }

@@ -24,6 +24,7 @@ abstract class Notification implements Finalizable {
     /// print("Notification ID: $id");
     /// ```
     int get id;
+
     /// notification's title.
     ///
     /// Example:
@@ -33,6 +34,7 @@ abstract class Notification implements Finalizable {
     /// print("Notification title: $title");
     /// ```
     String get title;
+
     /// notification's content.
     ///
     /// Example:
@@ -42,6 +44,7 @@ abstract class Notification implements Finalizable {
     /// print("Notification content: $content");
     /// ```
     String get content;
+
     /// notification's image url if specified.
     ///
     /// Example:

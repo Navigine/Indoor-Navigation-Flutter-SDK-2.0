@@ -2,17 +2,17 @@ part of 'placement.dart';
 
 // Placement "private" section, not exported.
 
-extension PlacementImpl on Placement  {
+extension PlacementImpl on Placement {
     static int toInt(Placement e) => e.index;
 
-    static Placement fromInt(int val)  {
+    static Placement fromInt(int val) {
         if (val < 0 || val >= Placement.values.length) {
           throw StateError('Invalid numeric value $val for Placement enum.');
         }
         return Placement.values[val];
     }
 
-    static Placement? fromPointer(Pointer<Void> ptr, {bool needFree = true})  {
+    static Placement? fromPointer(Pointer<Void> ptr, {bool needFree = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -23,7 +23,7 @@ extension PlacementImpl on Placement  {
         return result;
     }
 
-    static Pointer<Void> toPointer(Placement? val)  {
+    static Pointer<Void> toPointer(Placement? val) {
         if (val == null) {
           return nullptr;
         }

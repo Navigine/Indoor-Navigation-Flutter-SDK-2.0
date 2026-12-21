@@ -24,7 +24,6 @@ abstract class GeometryUtils implements Finalizable {
     /// print("Distance between Moscow and St. Petersburg: ${globalDistance.toStringAsFixed(2)} meters");
     /// ```
     static double distanceBetweenGlobalPoints(GlobalPoint from, GlobalPoint to) => $prototype.distanceBetweenGlobalPoints(from, to);
-
     /// Get distance between points
     /// [from] start point of calculation [Point]
     /// [to] end point of calculation [Point]
@@ -37,7 +36,6 @@ abstract class GeometryUtils implements Finalizable {
     /// print("Distance between P1 and P2: ${distance.toStringAsFixed(2)} meters");
     /// ```
     static double distanceBetweenPoints(Point from, Point to) => $prototype.distanceBetweenPoints(from, to);
-
     /// Get length of segment
     /// [segment] segment object for calculation [Segment]
     /// Returns length in meters
@@ -51,7 +49,6 @@ abstract class GeometryUtils implements Finalizable {
     /// print("Segment2 length: ${length2.toStringAsFixed(2)} meters");
     /// ```
     static double segmentLength(Segment segment) => $prototype.segmentLength(segment);
-
     /// Get polygon area
     /// [polygon] polygon object for calculation [Polygon]
     /// Returns area in meters
@@ -63,7 +60,6 @@ abstract class GeometryUtils implements Finalizable {
     /// print("Polygon area: ${area.toStringAsFixed(2)} square meters");
     /// ```
     static double polygonArea(Polygon polygon) => $prototype.polygonArea(polygon);
-
     /// Get polygon geometric center
     /// [polygon] polygon object for calculation [Polygon]
     /// Returns center point [Point]
@@ -75,7 +71,6 @@ abstract class GeometryUtils implements Finalizable {
     /// print("Polygon center: (${center.x.toStringAsFixed(2)}, ${center.y.toStringAsFixed(2)})");
     /// ```
     static Point polygonCenter(Polygon polygon) => $prototype.polygonCenter(polygon);
-
     /// Checks that polygon contains point
     /// [polygon] polygon object in which looking for contents [Polygon]
     /// [point] checking point object [Point]
@@ -92,7 +87,6 @@ abstract class GeometryUtils implements Finalizable {
     /// print("Polygon contains outside point: $containsOutside");
     /// ```
     static bool polygonContainsPoint(Polygon polygon, Point point) => $prototype.polygonContainsPoint(polygon, point);
-
     /// Get distance from segment to point
     /// [segment] start segment of calculation [Segment]
     /// [point] end point of calculation [Point]
@@ -105,7 +99,6 @@ abstract class GeometryUtils implements Finalizable {
     /// print("Distance from segment1 to test point: ${distanceToPoint.toStringAsFixed(2)} meters");
     /// ```
     static double segmentPointDistance(Segment segment, Point point) => $prototype.segmentPointDistance(segment, point);
-
     /// Checks the intersection of two segments
     /// [segment1] first segment of calculation [Segment]
     /// [segment2] second segment of calculation [Segment]
@@ -118,7 +111,6 @@ abstract class GeometryUtils implements Finalizable {
     /// print("Segments intersect: $intersects");
     /// ```
     static bool segmentIntersectsSegment(Segment segment1, Segment segment2) => $prototype.segmentIntersectsSegment(segment1, segment2);
-
     /// Calculate the intersection point of two segments
     /// [segment1] first segment of calculation [Segment]
     /// [segment2] second segment of calculation [Segment]
@@ -131,7 +123,6 @@ abstract class GeometryUtils implements Finalizable {
     /// print("Intersection point: (${intersection.x.toStringAsFixed(2)}, ${intersection.y.toStringAsFixed(2)})");
     /// ```
     static Point segmentIntersectionSegment(Segment segment1, Segment segment2) => $prototype.segmentIntersectionSegment(segment1, segment2);
-
     /// Calculate the division ratio of a segment by a given segment(if intersects)
     /// [segment1] first segment of calculation [Segment]
     /// [segment2] second segment of calculation [Segment]
@@ -144,7 +135,6 @@ abstract class GeometryUtils implements Finalizable {
     /// print("Division ratio: ${divisionRatio.toStringAsFixed(2)}");
     /// ```
     static double divisionRatioBySegment(Segment segment1, Segment segment2) => $prototype.divisionRatioBySegment(segment1, segment2);
-
     /// Calculate projection point on a segment
     /// [segment] segment of calculation [Segment]
     /// [r] division ratio
@@ -158,7 +148,6 @@ abstract class GeometryUtils implements Finalizable {
     /// print("Point at ratio $ratio: (${ratioPoint.x.toStringAsFixed(2)}, ${ratioPoint.y.toStringAsFixed(2)})");
     /// ```
     static Point getRatioPoint(Segment segment, double r) => $prototype.getRatioPoint(segment, r);
-
     /// Calculate the division ratio of a segment by a given point
     /// Calculate projection point on a segment
     /// [segment] segment of calculation [Segment]

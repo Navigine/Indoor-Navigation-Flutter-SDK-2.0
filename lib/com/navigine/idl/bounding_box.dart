@@ -30,4 +30,15 @@ class BoundingBox {
     /// print("Top-right corner: (${rightCorner.x}, ${rightCorner.y})");
     /// ```
     GlobalPoint topRight;
+
+    @override
+    int get hashCode => Object.hashAll([bottomLeft, topRight]);
+
+    @override
+    bool operator==(covariant BoundingBox other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return bottomLeft == other.bottomLeft && topRight == other.topRight;
+    }
 }

@@ -16,8 +16,8 @@ final CameraNative Function(GlobalPointNative, double, double, double) _CameraNa
   .lookup<NativeFunction<CameraNative Function(GlobalPointNative, Float, Float, Float)>>('navigine_sdk_flutter_Camera_init')
   .asFunction<CameraNative Function(GlobalPointNative, double, double, double)>(isLeaf: true));
 
-extension CameraImpl on Camera  {
-    static Camera fromNative(CameraNative native, {bool takeOwnership = true})  {
+extension CameraImpl on Camera {
+    static Camera fromNative(CameraNative native, {bool takeOwnership = true}) {
         return Camera(
           GlobalPointImpl.fromNative(native.point, takeOwnership: takeOwnership),
           native.zoom,
@@ -26,7 +26,7 @@ extension CameraImpl on Camera  {
         );
     }
 
-    static CameraNative toNative(Camera obj)  {
+    static CameraNative toNative(Camera obj) {
         return _CameraNativeInit(
           GlobalPointImpl.toNative(obj.point),
           obj.zoom,
@@ -35,7 +35,7 @@ extension CameraImpl on Camera  {
         );
     }
 
-    static Camera? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static Camera? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -46,7 +46,7 @@ extension CameraImpl on Camera  {
         return result;
     }
 
-    static Pointer<Void> toPointer(Camera? val)  {
+    static Pointer<Void> toPointer(Camera? val) {
         if (val == null) {
           return nullptr;
         }

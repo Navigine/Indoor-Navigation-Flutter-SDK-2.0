@@ -20,16 +20,27 @@ abstract class ReferencePoint implements Finalizable {
     bool isValid();
 
     int get locationId;
+
     int get sublocationId;
+
     String get name;
+
     String get uuid;
+
     Point get point;
+
     int get quality;
+
     int get duration;
+
     String get deviceId;
+
     String get deviceModel;
+
     String get timeLabel;
+
     List<ReferenceEntry> get entries;
+
     TransmitterStatus get status;
 
 

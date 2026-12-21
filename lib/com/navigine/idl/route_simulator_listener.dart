@@ -9,9 +9,7 @@ part 'route_simulator_listener.impl.dart';
 abstract class RouteSimulatorListener {
 
     void onSample(RouteSimulatorSample sample);
-
     void onFinished();
-
 
 
 }

@@ -24,4 +24,15 @@ class Rectangle {
     int width;
     /// rectangle's height.
     int height;
+
+    @override
+    int get hashCode => Object.hashAll([x, y, width, height]);
+
+    @override
+    bool operator==(covariant Rectangle other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return x == other.x && y == other.y && width == other.width && height == other.height;
+    }
 }

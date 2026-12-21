@@ -2,17 +2,17 @@ part of 'map_object_type.dart';
 
 // MapObjectType "private" section, not exported.
 
-extension MapObjectTypeImpl on MapObjectType  {
+extension MapObjectTypeImpl on MapObjectType {
     static int toInt(MapObjectType e) => e.index;
 
-    static MapObjectType fromInt(int val)  {
+    static MapObjectType fromInt(int val) {
         if (val < 0 || val >= MapObjectType.values.length) {
           throw StateError('Invalid numeric value $val for MapObjectType enum.');
         }
         return MapObjectType.values[val];
     }
 
-    static MapObjectType? fromPointer(Pointer<Void> ptr, {bool needFree = true})  {
+    static MapObjectType? fromPointer(Pointer<Void> ptr, {bool needFree = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -23,7 +23,7 @@ extension MapObjectTypeImpl on MapObjectType  {
         return result;
     }
 
-    static Pointer<Void> toPointer(MapObjectType? val)  {
+    static Pointer<Void> toPointer(MapObjectType? val) {
         if (val == null) {
           return nullptr;
         }

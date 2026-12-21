@@ -10,20 +10,20 @@ final MbtilesTileSourceNative Function(NativeString) _MbtilesTileSourceNativeIni
   .lookup<NativeFunction<MbtilesTileSourceNative Function(NativeString)>>('navigine_sdk_flutter_MbtilesTileSource_init')
   .asFunction<MbtilesTileSourceNative Function(NativeString)>(isLeaf: true));
 
-extension MbtilesTileSourceImpl on MbtilesTileSource  {
-    static MbtilesTileSource fromNative(MbtilesTileSourceNative native, {bool takeOwnership = true})  {
+extension MbtilesTileSourceImpl on MbtilesTileSource {
+    static MbtilesTileSource fromNative(MbtilesTileSourceNative native, {bool takeOwnership = true}) {
         return MbtilesTileSource(
           toPlatformString(native.path, takeOwnership: takeOwnership),
         );
     }
 
-    static MbtilesTileSourceNative toNative(MbtilesTileSource obj)  {
+    static MbtilesTileSourceNative toNative(MbtilesTileSource obj) {
         return _MbtilesTileSourceNativeInit(
           toNativeString(obj.path),
         );
     }
 
-    static MbtilesTileSource? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static MbtilesTileSource? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -34,7 +34,7 @@ extension MbtilesTileSourceImpl on MbtilesTileSource  {
         return result;
     }
 
-    static Pointer<Void> toPointer(MbtilesTileSource? val)  {
+    static Pointer<Void> toPointer(MbtilesTileSource? val) {
         if (val == null) {
           return nullptr;
         }

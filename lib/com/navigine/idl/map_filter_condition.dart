@@ -23,4 +23,15 @@ class MapFilterCondition {
     String property;
     /// List of allowed values. Feature is visible if its property matches any of these.
     List<String> values;
+
+    @override
+    int get hashCode => Object.hashAll([property, values]);
+
+    @override
+    bool operator==(covariant MapFilterCondition other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return property == other.property && values == other.values;
+    }
 }

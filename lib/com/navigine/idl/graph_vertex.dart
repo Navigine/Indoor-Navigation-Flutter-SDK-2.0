@@ -24,6 +24,7 @@ abstract class GraphVertex implements Finalizable {
     /// print('Vertex ID: $vertexId');
     /// ```
     int get id;
+
     /// graph vertex position in meters [Point].
     ///
     /// Example:
@@ -35,6 +36,7 @@ abstract class GraphVertex implements Finalizable {
     /// }
     /// ```
     Point get point;
+
     /// graph vertex name.
     ///
     /// Example:
@@ -44,6 +46,7 @@ abstract class GraphVertex implements Finalizable {
     /// print('Vertex name: $name');
     /// ```
     String get name;
+
     /// graph vertex can be used to communicate with external graphs or not.
     ///
     /// Example:
@@ -53,6 +56,7 @@ abstract class GraphVertex implements Finalizable {
     /// print('Vertex is external: $isExternal');
     /// ```
     bool get isExternal;
+
     /// graph vertex used in elevation graph [ElevationGraph] or not.
     ///
     /// Example:

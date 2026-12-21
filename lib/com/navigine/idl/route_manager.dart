@@ -30,7 +30,6 @@ abstract class RouteManager implements Finalizable {
     /// print("Route created with length: ${routePath.length} meters");
     /// ```
     RoutePath makeRoute(LocationPoint from, LocationPoint to);
-
     /// Method is used to build a route between the starting point and several destination points
     /// [from] starting [LocationPoint].
     /// [to] destination list of [LocationPoint]s.
@@ -47,7 +46,6 @@ abstract class RouteManager implements Finalizable {
     /// print("Created ${routePaths.length} routes");
     /// ```
     List<RoutePath> makeRoutes(LocationPoint from, List<LocationPoint> to);
-
     /// Method is used to set target point in your location.
     /// Through [RouteListener] you will be notified about new paths to target point.
     /// [target] finish [LocationPoint].
@@ -58,7 +56,6 @@ abstract class RouteManager implements Finalizable {
     /// _routeManager!.setTarget(endLocationPoint);
     /// ```
     void setTarget(LocationPoint target);
-
     /// Method is used to add target point in your location.
     /// Through [RouteListener] you will be notified about new paths to target point.
     /// [target] finish [LocationPoint].
@@ -70,7 +67,6 @@ abstract class RouteManager implements Finalizable {
     /// _routeManager!.addTarget(additionalTarget);
     /// ```
     void addTarget(LocationPoint target);
-
     /// Method is used for removing current target points to where the routes were built.
     ///
     /// Example:
@@ -79,7 +75,6 @@ abstract class RouteManager implements Finalizable {
     /// _routeManager!.cancelTarget();
     /// ```
     void cancelTarget();
-
     /// Method is used for removing all target points to where the routes were built.
     ///
     /// Example:
@@ -88,7 +83,6 @@ abstract class RouteManager implements Finalizable {
     /// _routeManager!.clearTargets();
     /// ```
     void clearTargets();
-
     /// Method is used to select graph tag (Default: "default").
     ///
     /// Example:
@@ -97,7 +91,6 @@ abstract class RouteManager implements Finalizable {
     /// _routeManager!.setGraphTag("main");
     /// ```
     void setGraphTag(String tag);
-
     /// Method is used to get current graph tag (Default: "default").
     ///
     /// Example:
@@ -107,7 +100,6 @@ abstract class RouteManager implements Finalizable {
     /// print("Current graph tag: $currentGraphTag");
     /// ```
     String getGraphTag();
-
     /// Method is used to get all graph tags,
     ///
     /// Example:
@@ -117,7 +109,6 @@ abstract class RouteManager implements Finalizable {
     /// print("Available graph tags: $graphTags");
     /// ```
     List<String> getGraphTags();
-
     /// Method is used to add [RouteListener] class element
     /// which will notify about evaluated route path from your position to target point.
     /// **Note:** Do not forget to remove listener if it is no longer needed!
@@ -129,7 +120,6 @@ abstract class RouteManager implements Finalizable {
     /// _routeManager!.addRouteListener(_routeListener!);
     /// ```
     void addRouteListener(RouteListener listener);
-
     /// Method is used for removing previously added [RouteListener] class element.
     /// [listener] Corresponding [RouteListener] class to remove.
     ///
@@ -139,7 +129,6 @@ abstract class RouteManager implements Finalizable {
     /// _routeManager!.removeRouteListener(_routeListener!);
     /// ```
     void removeRouteListener(RouteListener listener);
-
 
 
 }

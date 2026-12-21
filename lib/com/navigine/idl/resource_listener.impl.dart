@@ -16,20 +16,19 @@ final _navigine_sdk_flutter_ResourceListener_SetPorts = __lib.catchArgumentError
     Pointer<Void> Function(Pointer<Void>, int, int)
   >('navigine_sdk_flutter_ResourceListener_set_ports'));
 
+
 int _navigine_sdk_flutter_ResourceListener_onLoadedStatic(Pointer<Void> _obj, NativeString imageUrl, Pointer<Void> image) {
-    
     final listener = ResourceListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onLoaded(
           toPlatformString(imageUrl),
           Image$Impl.fromNativePtr(image),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -37,19 +36,17 @@ int _navigine_sdk_flutter_ResourceListener_onLoadedStatic(Pointer<Void> _obj, Na
 }
 
 int _navigine_sdk_flutter_ResourceListener_onFailedStatic(Pointer<Void> _obj, NativeString imageUrl, ErrorNative error) {
-    
     final listener = ResourceListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onFailed(
           toPlatformString(imageUrl),
           ErrorImpl.fromNative(error),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -66,7 +63,7 @@ final class _navigine_sdk_flutter_ResourceListenerNativeWrapper implements Final
     final Pointer<Void> ptr;
 }
 
-extension ResourceListenerImpl on ResourceListener  {
+extension ResourceListenerImpl on ResourceListener {
     static final _pointerToListener = <Pointer<Void>, WeakReference<ResourceListener>>{};
     static final _listenerToPointer = weak_map.WeakMap<ResourceListener, _navigine_sdk_flutter_ResourceListenerNativeWrapper?>();
 

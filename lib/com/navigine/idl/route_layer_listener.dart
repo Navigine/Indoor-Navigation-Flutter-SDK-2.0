@@ -10,11 +10,8 @@ part 'route_layer_listener.impl.dart';
 abstract class RouteLayerListener {
 
     void onRouteChanged(RouteLayerStatus status, RouteView? route);
-
     void onRouteAdvanced(RouteProgress progress);
-
     void onRouteTargetReached();
-
 
 
 }

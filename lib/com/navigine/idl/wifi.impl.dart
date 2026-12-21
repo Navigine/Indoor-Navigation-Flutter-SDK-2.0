@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_Wifi_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_Wifi_free');
 
 
+
 class Wifi$Impl implements Wifi, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class Wifi$Impl implements Wifi, Finalizable {
     @internal
     factory Wifi$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_Wifi_check(ptr);
@@ -118,7 +120,6 @@ class Wifi$Impl implements Wifi, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

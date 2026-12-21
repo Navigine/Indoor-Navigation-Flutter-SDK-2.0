@@ -7,6 +7,7 @@ final _navigine_sdk_flutter_RoutePath_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_RoutePath_free');
 
 
+
 class RoutePath$Impl implements RoutePath, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -95,7 +96,6 @@ class RoutePath$Impl implements RoutePath, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

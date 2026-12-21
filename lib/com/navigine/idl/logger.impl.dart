@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_Logger_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_Logger_free');
 
 
+
 class Logger$Impl implements Logger, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class Logger$Impl implements Logger, Finalizable {
     @internal
     factory Logger$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_Logger_check(ptr);
@@ -50,6 +52,7 @@ class Logger$Impl implements Logger, Finalizable {
         final _result = Logger$Impl.fromNativePtr(__resultHandle);
         return _result;
     }
+
     @override
     void subscribe(LogListener listener) {
         final _subscribeFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
@@ -69,7 +72,6 @@ class Logger$Impl implements Logger, Finalizable {
         _unsubscribeFfi(this.ptr, LogListenerImpl.getNativePtr(listener));
         exception.checkCallResult();
     }
-
 
 
 

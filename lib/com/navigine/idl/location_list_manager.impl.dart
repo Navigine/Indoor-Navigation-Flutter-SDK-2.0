@@ -7,6 +7,7 @@ final _navigine_sdk_flutter_LocationListManager_free = __lib.nativeLibrary.looku
   >('navigine_sdk_flutter_LocationListManager_free');
 
 
+
 class LocationListManager$Impl implements LocationListManager, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -75,7 +76,6 @@ class LocationListManager$Impl implements LocationListManager, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

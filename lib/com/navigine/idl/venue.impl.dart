@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_Venue_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_Venue_free');
 
 
+
 class Venue$Impl implements Venue, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class Venue$Impl implements Venue, Finalizable {
     @internal
     factory Venue$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_Venue_check(ptr);
@@ -170,7 +172,6 @@ class Venue$Impl implements Venue, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

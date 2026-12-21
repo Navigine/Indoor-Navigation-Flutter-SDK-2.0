@@ -23,7 +23,6 @@ abstract class UserLocationLayer implements Finalizable {
     /// print("User location layer set visible");
     /// ```
     void setVisible(bool visible);
-
     /// Returns true if user location layer is visible.
     ///
     /// Example:
@@ -32,7 +31,6 @@ abstract class UserLocationLayer implements Finalizable {
     /// print("User location layer is visible: $visible");
     /// ```
     bool isVisible();
-
     /// Sets anchor point for user indicator in screen pixels.
     ///
     /// Example:
@@ -42,7 +40,6 @@ abstract class UserLocationLayer implements Finalizable {
     /// print("Set user location anchor to: (${anchor.x}, ${anchor.y})");
     /// ```
     void setAnchor(math.Point<double> anchor);
-
     /// Resets anchor to default (center).
     ///
     /// Example:
@@ -51,7 +48,6 @@ abstract class UserLocationLayer implements Finalizable {
     /// print("Anchor reset to default");
     /// ```
     void resetAnchor();
-
     /// Returns true if custom anchor is enabled.
     ///
     /// Example:
@@ -60,7 +56,6 @@ abstract class UserLocationLayer implements Finalizable {
     /// print("Anchor enabled: $anchorEnabled");
     /// ```
     bool anchorEnabled();
-
     /// Enables or disables heading-up mode while the user location layer is anchored.
     /// When enabled and a location heading is available, the map camera rotates to keep
     /// the user's heading pointed toward the top of the screen. Without an anchor the
@@ -72,7 +67,6 @@ abstract class UserLocationLayer implements Finalizable {
     /// print("Heading-up mode enabled");
     /// ```
     void setHeadingModeActive(bool active);
-
     /// Same as followMode() == HEADING.
     /// Returns true if heading-up mode is enabled.
     ///
@@ -82,7 +76,6 @@ abstract class UserLocationLayer implements Finalizable {
     /// print("Heading-up mode active: $headingModeActive");
     /// ```
     bool headingModeActive();
-
     /// Sets how the camera follows the user.
     /// NONE stops following and keeps a previously set anchor point.
     /// POSITION, HEADING and COURSE follow even without setAnchor (screen center).
@@ -95,7 +88,6 @@ abstract class UserLocationLayer implements Finalizable {
     /// print("Follow mode set to heading");
     /// ```
     void setFollowMode(UserLocationFollowMode mode);
-
     /// Returns the current follow mode.
     ///
     /// Example:
@@ -104,7 +96,6 @@ abstract class UserLocationLayer implements Finalizable {
     /// print("Follow mode: $followMode");
     /// ```
     UserLocationFollowMode followMode();
-
     /// Replaces the heading arrow bitmap.
     /// Null restores the built-in heading fan.
     ///
@@ -118,7 +109,6 @@ abstract class UserLocationLayer implements Finalizable {
     /// print("Custom arrow bitmap cleared");
     /// ```
     void setArrowBitmap(ImageProvider? bitmap);
-
     /// Sets the accuracy-circle fill. Default is a translucent blue.
     ///
     /// Example:
@@ -129,7 +119,6 @@ abstract class UserLocationLayer implements Finalizable {
     void setAccuracyColor(Color color);
 
     bool isValid();
-
 
 
 }

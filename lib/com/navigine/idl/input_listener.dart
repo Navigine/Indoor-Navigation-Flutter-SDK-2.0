@@ -21,7 +21,6 @@ abstract class InputListener {
     /// }
     /// ```
     void onViewTap(math.Point<double> screenPoint);
-
     /// Called when a double tap occurred.
     /// [screenPoint] point in screen coordinates.
     ///
@@ -33,7 +32,6 @@ abstract class InputListener {
     /// }
     /// ```
     void onViewDoubleTap(math.Point<double> screenPoint);
-
     /// Called when a long tap occurred.
     /// [screenPoint] point in screen coordinates.
     ///
@@ -45,7 +43,6 @@ abstract class InputListener {
     /// }
     /// ```
     void onViewLongTap(math.Point<double> screenPoint);
-
 
 
 }

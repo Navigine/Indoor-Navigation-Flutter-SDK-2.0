@@ -16,14 +16,10 @@ part 'resource_manager.impl.dart';
 abstract class ResourceManager implements Finalizable {
 
     void loadImage(String imageUrl, ResourceListener listener);
-
     /// working with logs
     List<LogInfo> getLogsList();
-
     void removeLogFile(String fileName);
-
     void uploadLogFile(String fileName, ResourceUploadListener listener);
-
 
 
 }

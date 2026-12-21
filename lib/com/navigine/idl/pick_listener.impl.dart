@@ -16,20 +16,19 @@ final _navigine_sdk_flutter_PickListener_SetPorts = __lib.catchArgumentError(() 
     Pointer<Void> Function(Pointer<Void>, int, int)
   >('navigine_sdk_flutter_PickListener_set_ports'));
 
+
 int _navigine_sdk_flutter_PickListener_onMapObjectPickCompleteStatic(Pointer<Void> _obj, Pointer<Void> mapObjectPickResult, ScreenPointNative screenPosition) {
-    
     final listener = PickListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onMapObjectPickComplete(
           MapObjectPickResult$Impl.fromNativePtr(mapObjectPickResult),
           ScreenPointImpl.fromNative(screenPosition),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -37,19 +36,17 @@ int _navigine_sdk_flutter_PickListener_onMapObjectPickCompleteStatic(Pointer<Voi
 }
 
 int _navigine_sdk_flutter_PickListener_onMapFeaturePickCompleteStatic(Pointer<Void> _obj, Pointer<Void> mapFeaturePickResult, ScreenPointNative screenPosition) {
-    
     final listener = PickListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onMapFeaturePickComplete(
           MapString_StringImpl.fromNativePtr(mapFeaturePickResult),
           ScreenPointImpl.fromNative(screenPosition),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -66,7 +63,7 @@ final class _navigine_sdk_flutter_PickListenerNativeWrapper implements Finalizab
     final Pointer<Void> ptr;
 }
 
-extension PickListenerImpl on PickListener  {
+extension PickListenerImpl on PickListener {
     static final _pointerToListener = <Pointer<Void>, WeakReference<PickListener>>{};
     static final _listenerToPointer = weak_map.WeakMap<PickListener, _navigine_sdk_flutter_PickListenerNativeWrapper?>();
 

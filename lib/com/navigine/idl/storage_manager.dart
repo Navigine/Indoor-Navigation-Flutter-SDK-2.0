@@ -25,7 +25,6 @@ abstract class StorageManager implements Finalizable {
     /// print("Existing storages: $storageList");
     /// ```
     List<String> getStorageList();
-
     /// Returns a handle to a storage by name, creating it if it does not exist.
     /// [name] Storage name (case-sensitive).
     /// Returns Key–value storage instance [KeyValueStorage]
@@ -38,7 +37,6 @@ abstract class StorageManager implements Finalizable {
     /// _cacheStorage = _storageManager!.getStorage("cache");
     /// ```
     KeyValueStorage getStorage(String name);
-
     /// Removes the storage and all its persisted data. If the storage does not exist, this is a no-op.
     /// **Note:** Existing handles to this storage become invalid after removal and further operations may fail.
     /// [name] Storage name (case-sensitive).
@@ -50,7 +48,6 @@ abstract class StorageManager implements Finalizable {
     /// print("Removed test storage");
     /// ```
     void removeStorage(String name);
-
 
 
 }

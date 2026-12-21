@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_Zone_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_Zone_free');
 
 
+
 class Zone$Impl implements Zone, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class Zone$Impl implements Zone, Finalizable {
     @internal
     factory Zone$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_Zone_check(ptr);
@@ -144,7 +146,6 @@ class Zone$Impl implements Zone, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

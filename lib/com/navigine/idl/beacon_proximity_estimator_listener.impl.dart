@@ -16,19 +16,18 @@ final _navigine_sdk_flutter_BeaconProximityEstimatorListener_SetPorts = __lib.ca
     Pointer<Void> Function(Pointer<Void>, int, int)
   >('navigine_sdk_flutter_BeaconProximityEstimatorListener_set_ports'));
 
+
 int _navigine_sdk_flutter_BeaconProximityEstimatorListener_onScanResultReadyStatic(Pointer<Void> _obj, Pointer<Void> beacons) {
-    
     final listener = BeaconProximityEstimatorListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onScanResultReady(
           ListBeaconProximityEntryImpl.fromNativePtr(beacons),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -36,18 +35,16 @@ int _navigine_sdk_flutter_BeaconProximityEstimatorListener_onScanResultReadyStat
 }
 
 int _navigine_sdk_flutter_BeaconProximityEstimatorListener_onProgressChangedStatic(Pointer<Void> _obj, double progress) {
-    
     final listener = BeaconProximityEstimatorListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onProgressChanged(
           progress,
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -55,18 +52,16 @@ int _navigine_sdk_flutter_BeaconProximityEstimatorListener_onProgressChangedStat
 }
 
 int _navigine_sdk_flutter_BeaconProximityEstimatorListener_onFinishedStatic(Pointer<Void> _obj, Pointer<Void> beacons) {
-    
     final listener = BeaconProximityEstimatorListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onFinished(
           ListBeaconProximityEntryImpl.fromNativePtr(beacons),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -74,18 +69,16 @@ int _navigine_sdk_flutter_BeaconProximityEstimatorListener_onFinishedStatic(Poin
 }
 
 int _navigine_sdk_flutter_BeaconProximityEstimatorListener_onFailedStatic(Pointer<Void> _obj, ErrorNative error) {
-    
     final listener = BeaconProximityEstimatorListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onFailed(
           ErrorImpl.fromNative(error),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -102,7 +95,7 @@ final class _navigine_sdk_flutter_BeaconProximityEstimatorListenerNativeWrapper 
     final Pointer<Void> ptr;
 }
 
-extension BeaconProximityEstimatorListenerImpl on BeaconProximityEstimatorListener  {
+extension BeaconProximityEstimatorListenerImpl on BeaconProximityEstimatorListener {
     static final _pointerToListener = <Pointer<Void>, WeakReference<BeaconProximityEstimatorListener>>{};
     static final _listenerToPointer = weak_map.WeakMap<BeaconProximityEstimatorListener, _navigine_sdk_flutter_BeaconProximityEstimatorListenerNativeWrapper?>();
 

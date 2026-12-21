@@ -57,4 +57,15 @@ class SignalMeasurement {
     /// print("Signal measurement time: $time ms");
     /// ```
     int time;
+
+    @override
+    int get hashCode => Object.hashAll([type, id, rssi, distance, time]);
+
+    @override
+    bool operator==(covariant SignalMeasurement other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return type == other.type && id == other.id && rssi == other.rssi && distance == other.distance && time == other.time;
+    }
 }

@@ -22,6 +22,7 @@ abstract class GraphEdge implements Finalizable {
     /// print('Edge weight: $weight');
     /// ```
     double? get weight;
+
     /// Destination vertex id [GraphVertex]
     ///
     /// Example:
@@ -31,6 +32,7 @@ abstract class GraphEdge implements Finalizable {
     /// print('Edge destination ID: $dst');
     /// ```
     int get dst;
+
     /// Source vertex id [GraphVertex]
     ///
     /// Example:
@@ -40,6 +42,7 @@ abstract class GraphEdge implements Finalizable {
     /// print('Edge source ID: $src');
     /// ```
     int get src;
+
     /// Edge weight coefficient.
     ///
     /// Example:

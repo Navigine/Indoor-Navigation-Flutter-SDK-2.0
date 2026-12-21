@@ -16,20 +16,19 @@ final _navigine_sdk_flutter_RouteLayerListener_SetPorts = __lib.catchArgumentErr
     Pointer<Void> Function(Pointer<Void>, int, int)
   >('navigine_sdk_flutter_RouteLayerListener_set_ports'));
 
+
 int _navigine_sdk_flutter_RouteLayerListener_onRouteChangedStatic(Pointer<Void> _obj, int status, Pointer<Void> route) {
-    
     final listener = RouteLayerListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onRouteChanged(
           RouteLayerStatusImpl.fromInt(status),
           RouteView$Impl.fromOptionalPtr(route),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -37,18 +36,16 @@ int _navigine_sdk_flutter_RouteLayerListener_onRouteChangedStatic(Pointer<Void> 
 }
 
 int _navigine_sdk_flutter_RouteLayerListener_onRouteAdvancedStatic(Pointer<Void> _obj, RouteProgressNative progress) {
-    
     final listener = RouteLayerListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onRouteAdvanced(
           RouteProgressImpl.fromNative(progress),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -56,17 +53,15 @@ int _navigine_sdk_flutter_RouteLayerListener_onRouteAdvancedStatic(Pointer<Void>
 }
 
 int _navigine_sdk_flutter_RouteLayerListener_onRouteTargetReachedStatic(Pointer<Void> _obj) {
-    
     final listener = RouteLayerListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onRouteTargetReached(
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -83,7 +78,7 @@ final class _navigine_sdk_flutter_RouteLayerListenerNativeWrapper implements Fin
     final Pointer<Void> ptr;
 }
 
-extension RouteLayerListenerImpl on RouteLayerListener  {
+extension RouteLayerListenerImpl on RouteLayerListener {
     static final _pointerToListener = <Pointer<Void>, WeakReference<RouteLayerListener>>{};
     static final _listenerToPointer = weak_map.WeakMap<RouteLayerListener, _navigine_sdk_flutter_RouteLayerListenerNativeWrapper?>();
 

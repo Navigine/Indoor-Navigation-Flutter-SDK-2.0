@@ -23,7 +23,6 @@ abstract class PositionListener {
     /// },
     /// ```
     void onPositionUpdated(Position position);
-
     /// Called if unable to calculate user's position
     /// [error] handled error.
     ///
@@ -34,7 +33,6 @@ abstract class PositionListener {
     /// },
     /// ```
     void onPositionError(Error error);
-
 
 
 }

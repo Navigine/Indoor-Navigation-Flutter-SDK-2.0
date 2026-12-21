@@ -28,6 +28,7 @@ abstract class Wifi implements Finalizable {
     /// }
     /// ```
     Point get point;
+
     /// wifi's location identifier.
     ///
     /// Example:
@@ -37,6 +38,7 @@ abstract class Wifi implements Finalizable {
     /// print('WiFi location ID: $locationId');
     /// ```
     int get locationId;
+
     /// wifi's sublocation identifier.
     ///
     /// Example:
@@ -46,6 +48,7 @@ abstract class Wifi implements Finalizable {
     /// print('WiFi sublocation ID: $sublocationId');
     /// ```
     int get sublocationId;
+
     /// wifi's name.
     ///
     /// Example:
@@ -55,6 +58,7 @@ abstract class Wifi implements Finalizable {
     /// print('WiFi name: $wifiName');
     /// ```
     String get name;
+
     /// wifi's mac.
     ///
     /// Example:
@@ -64,6 +68,7 @@ abstract class Wifi implements Finalizable {
     /// print('WiFi MAC: $mac');
     /// ```
     String get mac;
+
     /// wifi's status. [TransmitterStatus]
     ///
     /// Example:

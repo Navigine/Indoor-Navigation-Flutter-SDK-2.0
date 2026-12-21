@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_Building_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_Building_free');
 
 
+
 class Building$Impl implements Building, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class Building$Impl implements Building, Finalizable {
     @internal
     factory Building$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_Building_check(ptr);
@@ -74,7 +76,6 @@ class Building$Impl implements Building, Finalizable {
         _setActiveSublocationIdFfi(this.ptr, activeSublocationId);
         exception.checkCallResult();
     }
-
 
 
 

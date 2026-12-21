@@ -27,5 +27,4 @@ abstract class RouteListener {
     void onPathsUpdated(List<RoutePath> paths);
 
 
-
 }

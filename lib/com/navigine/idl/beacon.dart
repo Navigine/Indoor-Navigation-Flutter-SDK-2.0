@@ -28,6 +28,7 @@ abstract class Beacon implements Finalizable {
     /// }
     /// ```
     Point get point;
+
     /// beacon's location identifier.
     ///
     /// Example:
@@ -37,6 +38,7 @@ abstract class Beacon implements Finalizable {
     /// print('Beacon location ID: $locationId');
     /// ```
     int get locationId;
+
     /// beacon's sublocation identifier.
     ///
     /// Example:
@@ -46,6 +48,7 @@ abstract class Beacon implements Finalizable {
     /// print('Beacon sublocation ID: $sublocationId');
     /// ```
     int get sublocationId;
+
     /// beacon's name.
     ///
     /// Example:
@@ -55,6 +58,7 @@ abstract class Beacon implements Finalizable {
     /// print('Beacon name: $beaconName');
     /// ```
     String get name;
+
     /// beacon's major. Values [1-65535]
     ///
     /// Example:
@@ -64,6 +68,7 @@ abstract class Beacon implements Finalizable {
     /// print('Beacon major: $major');
     /// ```
     int get major;
+
     /// beacon's minor. Values [1-65535]
     ///
     /// Example:
@@ -73,6 +78,7 @@ abstract class Beacon implements Finalizable {
     /// print('Beacon minor: $minor');
     /// ```
     int get minor;
+
     /// beacon's uuid. Format [XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX]
     ///
     /// Example:
@@ -82,6 +88,7 @@ abstract class Beacon implements Finalizable {
     /// print('Beacon UUID: $uuid');
     /// ```
     String get uuid;
+
     /// beacon's power.
     ///
     /// Example:
@@ -93,6 +100,7 @@ abstract class Beacon implements Finalizable {
     /// }
     /// ```
     int? get power;
+
     /// iBeacon status. [TransmitterStatus]
     ///
     /// Example:

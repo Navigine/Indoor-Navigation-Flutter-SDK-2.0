@@ -16,19 +16,18 @@ final _navigine_sdk_flutter_SublocationChangeListener_SetPorts = __lib.catchArgu
     Pointer<Void> Function(Pointer<Void>, int, int)
   >('navigine_sdk_flutter_SublocationChangeListener_set_ports'));
 
+
 int _navigine_sdk_flutter_SublocationChangeListener_onActiveSublocationChangedStatic(Pointer<Void> _obj, int sublocationId) {
-    
     final listener = SublocationChangeListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onActiveSublocationChanged(
           sublocationId,
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -45,7 +44,7 @@ final class _navigine_sdk_flutter_SublocationChangeListenerNativeWrapper impleme
     final Pointer<Void> ptr;
 }
 
-extension SublocationChangeListenerImpl on SublocationChangeListener  {
+extension SublocationChangeListenerImpl on SublocationChangeListener {
     static final _pointerToListener = <Pointer<Void>, WeakReference<SublocationChangeListener>>{};
     static final _listenerToPointer = weak_map.WeakMap<SublocationChangeListener, _navigine_sdk_flutter_SublocationChangeListenerNativeWrapper?>();
 

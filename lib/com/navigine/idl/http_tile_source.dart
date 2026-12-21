@@ -35,4 +35,15 @@ class HttpTileSource {
     Map<String, String>? headers;
     /// Extra query parameters appended to each tile URL. Null or empty: none.
     Map<String, String>? queryParameters;
+
+    @override
+    int get hashCode => Object.hashAll([urlTemplate, headers, queryParameters]);
+
+    @override
+    bool operator==(covariant HttpTileSource other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return urlTemplate == other.urlTemplate && headers == other.headers && queryParameters == other.queryParameters;
+    }
 }

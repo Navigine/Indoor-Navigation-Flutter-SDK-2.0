@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_Notification_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_Notification_free');
 
 
+
 class Notification$Impl implements Notification, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class Notification$Impl implements Notification, Finalizable {
     @internal
     factory Notification$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_Notification_check(ptr);
@@ -92,7 +94,6 @@ class Notification$Impl implements Notification, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

@@ -16,20 +16,19 @@ final _navigine_sdk_flutter_AsyncRouteListener_SetPorts = __lib.catchArgumentErr
     Pointer<Void> Function(Pointer<Void>, int, int)
   >('navigine_sdk_flutter_AsyncRouteListener_set_ports'));
 
+
 int _navigine_sdk_flutter_AsyncRouteListener_onRouteChangedStatic(Pointer<Void> _obj, int status, Pointer<Void> currentPath) {
-    
     final listener = AsyncRouteListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onRouteChanged(
           RouteStatusImpl.fromInt(status),
           RoutePath$Impl.fromNativePtr(currentPath),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -37,19 +36,17 @@ int _navigine_sdk_flutter_AsyncRouteListener_onRouteChangedStatic(Pointer<Void> 
 }
 
 int _navigine_sdk_flutter_AsyncRouteListener_onRouteAdvancedStatic(Pointer<Void> _obj, double distance, LocationPointNative point) {
-    
     final listener = AsyncRouteListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onRouteAdvanced(
           distance,
           LocationPointImpl.fromNative(point),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -66,7 +63,7 @@ final class _navigine_sdk_flutter_AsyncRouteListenerNativeWrapper implements Fin
     final Pointer<Void> ptr;
 }
 
-extension AsyncRouteListenerImpl on AsyncRouteListener  {
+extension AsyncRouteListenerImpl on AsyncRouteListener {
     static final _pointerToListener = <Pointer<Void>, WeakReference<AsyncRouteListener>>{};
     static final _listenerToPointer = weak_map.WeakMap<AsyncRouteListener, _navigine_sdk_flutter_AsyncRouteListenerNativeWrapper?>();
 

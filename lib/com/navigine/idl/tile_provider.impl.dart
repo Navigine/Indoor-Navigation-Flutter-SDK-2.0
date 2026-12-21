@@ -20,8 +20,8 @@ final TileProviderNative Function(int, Pointer<Void>, Pointer<Void>, int, int, P
   .lookup<NativeFunction<TileProviderNative Function(Uint32, Pointer<Void>, Pointer<Void>, Int32, Int32, Pointer<Void>, Uint32)>>('navigine_sdk_flutter_TileProvider_init')
   .asFunction<TileProviderNative Function(int, Pointer<Void>, Pointer<Void>, int, int, Pointer<Void>, int)>(isLeaf: true));
 
-extension TileProviderImpl on TileProvider  {
-    static TileProvider fromNative(TileProviderNative native, {bool takeOwnership = true})  {
+extension TileProviderImpl on TileProvider {
+    static TileProvider fromNative(TileProviderNative native, {bool takeOwnership = true}) {
         return TileProvider(
           schema: TileSchemaImpl.fromInt(native.schema),
           http: HttpTileSourceImpl.fromPointer(native.http),
@@ -33,7 +33,7 @@ extension TileProviderImpl on TileProvider  {
         );
     }
 
-    static TileProviderNative toNative(TileProvider obj)  {
+    static TileProviderNative toNative(TileProvider obj) {
         return _TileProviderNativeInit(
           TileSchemaImpl.toInt(obj.schema),
           HttpTileSourceImpl.toPointer(obj.http),
@@ -45,7 +45,7 @@ extension TileProviderImpl on TileProvider  {
         );
     }
 
-    static TileProvider? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static TileProvider? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -56,7 +56,7 @@ extension TileProviderImpl on TileProvider  {
         return result;
     }
 
-    static Pointer<Void> toPointer(TileProvider? val)  {
+    static Pointer<Void> toPointer(TileProvider? val) {
         if (val == null) {
           return nullptr;
         }

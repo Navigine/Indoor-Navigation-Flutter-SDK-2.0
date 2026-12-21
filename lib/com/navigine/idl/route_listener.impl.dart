@@ -16,19 +16,18 @@ final _navigine_sdk_flutter_RouteListener_SetPorts = __lib.catchArgumentError(()
     Pointer<Void> Function(Pointer<Void>, int, int)
   >('navigine_sdk_flutter_RouteListener_set_ports'));
 
+
 int _navigine_sdk_flutter_RouteListener_onPathsUpdatedStatic(Pointer<Void> _obj, Pointer<Void> paths) {
-    
     final listener = RouteListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onPathsUpdated(
           ListRoutePathImpl.fromNativePtr(paths),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -45,7 +44,7 @@ final class _navigine_sdk_flutter_RouteListenerNativeWrapper implements Finaliza
     final Pointer<Void> ptr;
 }
 
-extension RouteListenerImpl on RouteListener  {
+extension RouteListenerImpl on RouteListener {
     static final _pointerToListener = <Pointer<Void>, WeakReference<RouteListener>>{};
     static final _listenerToPointer = weak_map.WeakMap<RouteListener, _navigine_sdk_flutter_RouteListenerNativeWrapper?>();
 

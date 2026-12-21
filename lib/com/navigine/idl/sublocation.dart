@@ -39,7 +39,6 @@ abstract class Sublocation implements Finalizable {
     /// }
     /// ```
     ImageWrapper getImage(int? maxTextureSize);
-
     /// Method is used for converting the global geographic coordinates (latitude and longitude) to the local sublocation coordinates (x and y)
     /// using the geographic binding of the sublocation
     /// [globalPoint] point in WGS84 coordinates [GlobalPoint]
@@ -53,7 +52,6 @@ abstract class Sublocation implements Finalizable {
     /// print('Global point ${globalPoint.getLat()}, ${globalPoint.getLon()} converted to local: ${localPoint.getX()}, ${localPoint.getY()}');
     /// ```
     LocationPoint globalToLocal(GlobalPoint globalPoint);
-
     /// Method is used for converting the local sublocation coordinates to the global geographic coordinates (latitude and longitude)
     /// using the geographic binding of the sublocation.
     /// [localPoint] point in metrics coordinates [LocationPoint]
@@ -67,7 +65,6 @@ abstract class Sublocation implements Finalizable {
     /// print('Local point ${localPoint2.getX()}, ${localPoint2.getY()} converted to global: ${globalPoint2.getLat()}, ${globalPoint2.getLon()}');
     /// ```
     GlobalPoint localToGlobal(LocationPoint localPoint);
-
     /// Method is used to obtain graph (within the current sublocation)
     /// with the specified identifier or `null` if no such graph.
     /// [tag] graph tag.
@@ -82,7 +79,6 @@ abstract class Sublocation implements Finalizable {
     /// }
     /// ```
     Graph getGraph(String tag);
-
     /// Method returns the venue (within the current sublocation)
     /// with the specified identifier or `null` if no such venue exists.
     /// [id] venue unique identifier.
@@ -100,7 +96,6 @@ abstract class Sublocation implements Finalizable {
     /// }
     /// ```
     Venue getVenueById(int id);
-
     /// Method returns the zone (within the current sublocation)
     /// with the specified identifier or `null` if no such zone exists.
     /// [id] zone unique identifier.
@@ -130,6 +125,7 @@ abstract class Sublocation implements Finalizable {
     /// print('Sublocation ID: $sublocationId');
     /// ```
     int get id;
+
     /// location's identifier to which the sublocation belongs.
     ///
     /// Example:
@@ -139,6 +135,7 @@ abstract class Sublocation implements Finalizable {
     /// print('Sublocation location ID: $locationId');
     /// ```
     int get location;
+
     /// sublocation's name.
     ///
     /// Example:
@@ -148,6 +145,7 @@ abstract class Sublocation implements Finalizable {
     /// print('Sublocation name: $sublocationName');
     /// ```
     String get name;
+
     /// sublocation's width in meters.
     ///
     /// Example:
@@ -157,6 +155,7 @@ abstract class Sublocation implements Finalizable {
     /// print('Sublocation width: $width meters');
     /// ```
     double get width;
+
     /// sublocation's height in meters.
     ///
     /// Example:
@@ -166,6 +165,7 @@ abstract class Sublocation implements Finalizable {
     /// print('Sublocation height: $height meters');
     /// ```
     double get height;
+
     /// sublocation's altitude in meters if specified.
     ///
     /// Example:
@@ -177,6 +177,7 @@ abstract class Sublocation implements Finalizable {
     /// }
     /// ```
     double? get altitude;
+
     /// sublocation's azimuth in degrees clockwise.
     ///
     /// Example:
@@ -186,6 +187,7 @@ abstract class Sublocation implements Finalizable {
     /// print('Sublocation azimuth: $azimuth degrees');
     /// ```
     double get azimuth;
+
     /// sublocation's center point in WGS84 coordinates [GlobalPoint].
     ///
     /// Example:
@@ -195,6 +197,7 @@ abstract class Sublocation implements Finalizable {
     /// print('Sublocation origin point: ${originPoint.getLat()}, ${originPoint.getLon()}');
     /// ```
     GlobalPoint get originPoint;
+
     /// sublocation's levelId.
     ///
     /// Example:
@@ -204,6 +207,7 @@ abstract class Sublocation implements Finalizable {
     /// print('Sublocation level ID: $levelId');
     /// ```
     String get levelId;
+
     /// sublocation's externalId.
     ///
     /// Example:
@@ -213,6 +217,7 @@ abstract class Sublocation implements Finalizable {
     /// print('Sublocation external ID: $externalId');
     /// ```
     String get externalId;
+
     /// sublocation's building name.
     ///
     /// Example:
@@ -222,6 +227,7 @@ abstract class Sublocation implements Finalizable {
     /// print('Sublocation building name: $buildingName');
     /// ```
     String get buildingName;
+
     /// List of beacons, attached to this sublocation [Beacon].
     ///
     /// Example:
@@ -231,6 +237,7 @@ abstract class Sublocation implements Finalizable {
     /// print('Number of beacons: ${beacons.length}');
     /// ```
     List<Beacon> get beacons;
+
     /// List of eddystones, attached to this sublocation [Eddystone].
     ///
     /// Example:
@@ -240,6 +247,7 @@ abstract class Sublocation implements Finalizable {
     /// print('Number of Eddystone beacons: ${eddystones.length}');
     /// ```
     List<Eddystone> get eddystones;
+
     /// List of wifis, attached to this sublocation [Wifi].
     ///
     /// Example:
@@ -249,7 +257,9 @@ abstract class Sublocation implements Finalizable {
     /// print('Number of WiFi access points: ${wifis.length}');
     /// ```
     List<Wifi> get wifis;
+
     List<ReferencePoint> get referencePoints;
+
     /// List of venues, attached to this sublocation [Venue].
     ///
     /// Example:
@@ -259,6 +269,7 @@ abstract class Sublocation implements Finalizable {
     /// print('Number of venues: ${venues.length}');
     /// ```
     List<Venue> get venues;
+
     /// List of zones, attached to this sublocation [Zone].
     ///
     /// Example:

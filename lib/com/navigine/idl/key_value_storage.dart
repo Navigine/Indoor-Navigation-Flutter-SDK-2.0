@@ -27,7 +27,6 @@ abstract class KeyValueStorage implements Finalizable {
     /// print("Contains 'non_existent_key': $hasNonExistent");
     /// ```
     bool contains(String key);
-
     /// Returns all keys currently stored.
     /// Returns List of keys. Order is implementation-defined (not guaranteed).
     ///
@@ -38,7 +37,6 @@ abstract class KeyValueStorage implements Finalizable {
     /// print("All stored keys: $allKeys");
     /// ```
     List<String> getKeys();
-
     /// Gets a 32-bit integer value.
     /// Returns defaultValue if the key is missing or the stored type is not int.
     /// [key] Lookup key.
@@ -56,7 +54,6 @@ abstract class KeyValueStorage implements Finalizable {
     /// print("Non-existent int: $nonExistentInt");
     /// ```
     int getInt(String key, int defaultValue);
-
     /// Gets a 64-bit integer value.
     /// Returns defaultValue if the key is missing or the stored type is not long.
     /// [key] Lookup key.
@@ -74,7 +71,6 @@ abstract class KeyValueStorage implements Finalizable {
     /// print("Non-existent long: $nonExistentLong");
     /// ```
     int getLong(String key, int defaultValue);
-
     /// Gets a boolean value.
     /// Returns defaultValue if the key is missing or the stored type is not bool.
     /// [key] Lookup key.
@@ -95,7 +91,6 @@ abstract class KeyValueStorage implements Finalizable {
     /// print("Non-existent bool: $nonExistentBool");
     /// ```
     bool getBool(String key, bool defaultValue);
-
     /// Gets a 32-bit floating-point value.
     /// Returns defaultValue if the key is missing or the stored type is not float.
     /// [key] Lookup key.
@@ -113,7 +108,6 @@ abstract class KeyValueStorage implements Finalizable {
     /// print("Non-existent float: $nonExistentFloat");
     /// ```
     double getFloat(String key, double defaultValue);
-
     /// Gets a 64-bit floating-point value.
     /// Returns defaultValue if the key is missing or the stored type is not double.
     /// [key] Lookup key.
@@ -134,7 +128,6 @@ abstract class KeyValueStorage implements Finalizable {
     /// print("Non-existent double: $nonExistentDouble");
     /// ```
     double getDouble(String key, double defaultValue);
-
     /// Gets a string value.
     /// Returns defaultValue if the key is missing or the stored type is not string.
     /// [key] Lookup key.
@@ -155,7 +148,6 @@ abstract class KeyValueStorage implements Finalizable {
     /// print("Non-existent key: $nonExistent");
     /// ```
     String getString(String key, String defaultValue);
-
     /// Stores a 32-bit integer value under the key, replacing any existing value.
     /// [key] Key to set.
     /// [value] Value to store.
@@ -168,7 +160,6 @@ abstract class KeyValueStorage implements Finalizable {
     /// print("Stored integer values");
     /// ```
     void putInt(String key, int value);
-
     /// Stores a 64-bit integer value under the key, replacing any existing value.
     /// [key] Key to set.
     /// [value] Value to store.
@@ -184,7 +175,6 @@ abstract class KeyValueStorage implements Finalizable {
     /// print("Stored long values");
     /// ```
     void putLong(String key, int value);
-
     /// Stores a boolean value under the key, replacing any existing value.
     /// [key] Key to set.
     /// [value] Value to store.
@@ -197,7 +187,6 @@ abstract class KeyValueStorage implements Finalizable {
     /// print("Stored boolean values");
     /// ```
     void putBool(String key, bool value);
-
     /// Stores a 32-bit floating-point value under the key, replacing any existing value.
     /// [key] Key to set.
     /// [value] Value to store.
@@ -210,7 +199,6 @@ abstract class KeyValueStorage implements Finalizable {
     /// print("Stored float values");
     /// ```
     void putFloat(String key, double value);
-
     /// Stores a 64-bit floating-point value under the key, replacing any existing value.
     /// [key] Key to set.
     /// [value] Value to store.
@@ -223,7 +211,6 @@ abstract class KeyValueStorage implements Finalizable {
     /// print("Stored double values");
     /// ```
     void putDouble(String key, double value);
-
     /// Stores a string value under the key, replacing any existing value.
     /// [key] Key to set.
     /// [value] Value to store.
@@ -236,7 +223,6 @@ abstract class KeyValueStorage implements Finalizable {
     /// print("Stored string values");
     /// ```
     void putString(String key, String value);
-
     /// Removes a value by key. No-op if the key does not exist.
     /// [key] Key to remove.
     ///
@@ -248,7 +234,6 @@ abstract class KeyValueStorage implements Finalizable {
     /// print("Removed 'user_age' key");
     /// ```
     void remove(String key);
-
     /// Removes all entries from the storage.
     ///
     /// Example:
@@ -258,7 +243,6 @@ abstract class KeyValueStorage implements Finalizable {
     /// print("Cleared all data from user storage");
     /// ```
     void clear();
-
 
 
 }

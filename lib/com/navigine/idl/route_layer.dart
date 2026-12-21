@@ -31,7 +31,6 @@ abstract class RouteLayer implements Finalizable {
     /// print("Route layer set visible");
     /// ```
     void setVisible(bool visible);
-
     /// Returns true if the route layer is visible.
     ///
     /// Example:
@@ -40,7 +39,6 @@ abstract class RouteLayer implements Finalizable {
     /// print("Route layer is visible: $visible");
     /// ```
     bool isVisible();
-
     /// Starts turn-by-turn guidance to the target from the current position.
     /// [target] Destination endpoint. Route and progress are updated automatically.
     ///
@@ -50,7 +48,6 @@ abstract class RouteLayer implements Finalizable {
     /// print("Guidance target applied");
     /// ```
     void setTarget(RouteEndpoint target);
-
     /// Builds and shows a static route between two points (no live guidance).
     /// [from] Route start endpoint.
     /// [to] Route finish endpoint.
@@ -61,7 +58,6 @@ abstract class RouteLayer implements Finalizable {
     /// print("Static route applied");
     /// ```
     void setRoute(RouteEndpoint from, RouteEndpoint to);
-
     /// Cancels guidance / static route and removes polylines from the map.
     ///
     /// Example:
@@ -70,7 +66,6 @@ abstract class RouteLayer implements Finalizable {
     /// print("Route layer cleared");
     /// ```
     void clear();
-
     /// Returns currently rendered routes. V1 exposes a single active route.
     ///
     /// Example:
@@ -79,7 +74,6 @@ abstract class RouteLayer implements Finalizable {
     /// print("Visible routes: ${routes.length}");
     /// ```
     List<RouteView> routes();
-
     /// Returns selected route view, or null when no route is selected.
     ///
     /// Example:
@@ -90,7 +84,6 @@ abstract class RouteLayer implements Finalizable {
     /// }
     /// ```
     RouteView? selectedRoute();
-
     /// Selects the provided route view. Pass null to clear selection.
     /// [route] Route view from [routes], or null.
     ///
@@ -101,7 +94,6 @@ abstract class RouteLayer implements Finalizable {
     /// }
     /// ```
     void selectRoute(RouteView? route);
-
     /// Adds listener for route lifecycle, progress and target reach events.
     ///
     /// Example:
@@ -110,10 +102,8 @@ abstract class RouteLayer implements Finalizable {
     /// _routeLayer!.addRouteLayerListener(_routeLayerListener!);
     /// ```
     void addRouteLayerListener(RouteLayerListener listener);
-
     /// Removes previously added route layer listener.
     void removeRouteLayerListener(RouteLayerListener listener);
-
     /// Adds listener for route view list, selection and tap events.
     ///
     /// Example:
@@ -122,10 +112,8 @@ abstract class RouteLayer implements Finalizable {
     /// _routeLayer!.addRouteViewListener(_routeViewListener!);
     /// ```
     void addRouteViewListener(RouteViewListener listener);
-
     /// Removes previously added route view listener.
     void removeRouteViewListener(RouteViewListener listener);
-
     /// Sets traveled (passed) route polyline color.
     ///
     /// Example:
@@ -134,7 +122,6 @@ abstract class RouteLayer implements Finalizable {
     /// print("Traveled color updated");
     /// ```
     void setTraveledColor(Color color);
-
     /// Sets remaining route polyline color.
     ///
     /// Example:
@@ -143,7 +130,6 @@ abstract class RouteLayer implements Finalizable {
     /// print("Remaining color updated");
     /// ```
     void setRemainingColor(Color color);
-
     /// Sets route polyline width in pixels (also used as default dotted point size).
     ///
     /// Example:
@@ -152,7 +138,6 @@ abstract class RouteLayer implements Finalizable {
     /// print("Route width updated");
     /// ```
     void setWidth(double width);
-
     /// Sets rendering style for the remaining route.
     ///
     /// Example:
@@ -161,7 +146,6 @@ abstract class RouteLayer implements Finalizable {
     /// print("Remaining style set to DOTTED");
     /// ```
     void setRemainingStyle(RouteRemainingStyle style);
-
     /// Returns the remaining route rendering style.
     ///
     /// Example:
@@ -170,7 +154,6 @@ abstract class RouteLayer implements Finalizable {
     /// print("Remaining style: $remainingStyle");
     /// ```
     RouteRemainingStyle remainingStyle();
-
     /// Sets dash length for DASHED remaining style. Use 0 to disable dashing.
     ///
     /// Example:
@@ -179,7 +162,6 @@ abstract class RouteLayer implements Finalizable {
     /// print("Remaining dash length updated");
     /// ```
     void setRemainingDashLength(double dashLength);
-
     /// Sets gap length for DASHED remaining style. Use 0 to disable dashing.
     ///
     /// Example:
@@ -188,7 +170,6 @@ abstract class RouteLayer implements Finalizable {
     /// print("Remaining gap length updated");
     /// ```
     void setRemainingGapLength(double gapLength);
-
     /// Sets point size for DOTTED remaining style.
     ///
     /// Example:
@@ -197,7 +178,6 @@ abstract class RouteLayer implements Finalizable {
     /// print("Remaining point size updated");
     /// ```
     void setRemainingPointSize(double width, double height);
-
     /// Sets point placement mode for DOTTED remaining style.
     ///
     /// Example:
@@ -206,7 +186,6 @@ abstract class RouteLayer implements Finalizable {
     /// print("Remaining placement updated");
     /// ```
     void setRemainingPlacement(Placement placement);
-
     /// Sets spacing between points for DOTTED + SPACED placement (pixels).
     ///
     /// Example:
@@ -215,7 +194,6 @@ abstract class RouteLayer implements Finalizable {
     /// print("Remaining placement spacing updated");
     /// ```
     void setRemainingPlacementSpacing(double spacing);
-
     /// Sets minimum polyline length ratio for DOTTED placement.
     ///
     /// Example:
@@ -224,7 +202,6 @@ abstract class RouteLayer implements Finalizable {
     /// print("Remaining placement min ratio updated");
     /// ```
     void setRemainingPlacementMinRatio(double ratio);
-
     /// Enables or disables collision for DOTTED remaining points.
     ///
     /// Example:
@@ -235,7 +212,6 @@ abstract class RouteLayer implements Finalizable {
     void setRemainingCollisionEnabled(bool enabled);
 
     bool isValid();
-
 
 
 }

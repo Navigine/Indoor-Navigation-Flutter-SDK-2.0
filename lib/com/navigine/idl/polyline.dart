@@ -13,4 +13,15 @@ class Polyline {
     Polyline(this.points);
     /// List of points to connect.
     List<Point> points;
+
+    @override
+    int get hashCode => Object.hashAll([points]);
+
+    @override
+    bool operator==(covariant Polyline other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return points == other.points;
+    }
 }

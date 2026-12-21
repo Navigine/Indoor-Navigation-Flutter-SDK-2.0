@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_NavigineSdk_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_NavigineSdk_free');
 
 
+
 class NavigineSdk$Impl implements NavigineSdk, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class NavigineSdk$Impl implements NavigineSdk, Finalizable {
     @internal
     factory NavigineSdk$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_NavigineSdk_check(ptr);
@@ -50,6 +52,7 @@ class NavigineSdk$Impl implements NavigineSdk, Finalizable {
         final _result = NavigineSdk$Impl.fromNativePtr(__resultHandle);
         return _result;
     }
+
     String getVersion() {
         final _getVersionFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
             NativeString Function(),
@@ -59,6 +62,7 @@ class NavigineSdk$Impl implements NavigineSdk, Finalizable {
         final _result = toPlatformString(__resultHandle);
         return _result;
     }
+
     String getDeviceId() {
         final _getDeviceIdFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
             NativeString Function(),
@@ -68,6 +72,7 @@ class NavigineSdk$Impl implements NavigineSdk, Finalizable {
         final _result = toPlatformString(__resultHandle);
         return _result;
     }
+
     String getUserAgent() {
         final _getUserAgentFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
             NativeString Function(),
@@ -77,6 +82,7 @@ class NavigineSdk$Impl implements NavigineSdk, Finalizable {
         final _result = toPlatformString(__resultHandle);
         return _result;
     }
+
     int getRelativeTime() {
         final _getRelativeTimeFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
             Int64 Function(),
@@ -86,6 +92,7 @@ class NavigineSdk$Impl implements NavigineSdk, Finalizable {
         final _result = __resultHandle;
         return _result;
     }
+
     @override
     void setUserHash(String userHash) {
         final _setUserHashFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
@@ -343,7 +350,6 @@ class NavigineSdk$Impl implements NavigineSdk, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

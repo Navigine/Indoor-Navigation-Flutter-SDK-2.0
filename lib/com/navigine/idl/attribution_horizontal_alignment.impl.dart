@@ -2,17 +2,17 @@ part of 'attribution_horizontal_alignment.dart';
 
 // AttributionHorizontalAlignment "private" section, not exported.
 
-extension AttributionHorizontalAlignmentImpl on AttributionHorizontalAlignment  {
+extension AttributionHorizontalAlignmentImpl on AttributionHorizontalAlignment {
     static int toInt(AttributionHorizontalAlignment e) => e.index;
 
-    static AttributionHorizontalAlignment fromInt(int val)  {
+    static AttributionHorizontalAlignment fromInt(int val) {
         if (val < 0 || val >= AttributionHorizontalAlignment.values.length) {
           throw StateError('Invalid numeric value $val for AttributionHorizontalAlignment enum.');
         }
         return AttributionHorizontalAlignment.values[val];
     }
 
-    static AttributionHorizontalAlignment? fromPointer(Pointer<Void> ptr, {bool needFree = true})  {
+    static AttributionHorizontalAlignment? fromPointer(Pointer<Void> ptr, {bool needFree = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -23,7 +23,7 @@ extension AttributionHorizontalAlignmentImpl on AttributionHorizontalAlignment  
         return result;
     }
 
-    static Pointer<Void> toPointer(AttributionHorizontalAlignment? val)  {
+    static Pointer<Void> toPointer(AttributionHorizontalAlignment? val) {
         if (val == null) {
           return nullptr;
         }

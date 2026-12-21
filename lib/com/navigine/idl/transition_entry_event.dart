@@ -24,4 +24,15 @@ class TransitionEntryEvent {
     /// print("Transition entry to: $to");
     /// ```
     int to;
+
+    @override
+    int get hashCode => Object.hashAll([from, to]);
+
+    @override
+    bool operator==(covariant TransitionEntryEvent other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return from == other.from && to == other.to;
+    }
 }

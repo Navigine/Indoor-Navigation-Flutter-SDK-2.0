@@ -2,17 +2,17 @@ part of 'zone_event_type.dart';
 
 // ZoneEventType "private" section, not exported.
 
-extension ZoneEventTypeImpl on ZoneEventType  {
+extension ZoneEventTypeImpl on ZoneEventType {
     static int toInt(ZoneEventType e) => e.index;
 
-    static ZoneEventType fromInt(int val)  {
+    static ZoneEventType fromInt(int val) {
         if (val < 0 || val >= ZoneEventType.values.length) {
           throw StateError('Invalid numeric value $val for ZoneEventType enum.');
         }
         return ZoneEventType.values[val];
     }
 
-    static ZoneEventType? fromPointer(Pointer<Void> ptr, {bool needFree = true})  {
+    static ZoneEventType? fromPointer(Pointer<Void> ptr, {bool needFree = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -23,7 +23,7 @@ extension ZoneEventTypeImpl on ZoneEventType  {
         return result;
     }
 
-    static Pointer<Void> toPointer(ZoneEventType? val)  {
+    static Pointer<Void> toPointer(ZoneEventType? val) {
         if (val == null) {
           return nullptr;
         }

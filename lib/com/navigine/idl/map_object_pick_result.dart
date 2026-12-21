@@ -22,8 +22,10 @@ abstract class MapObjectPickResult implements Finalizable {
     /// print("  Object location: (${point.x}, ${point.y})");
     /// ```
     GlobalPoint get point;
+
     /// Floor the picked object is attached to, or null for the outdoor map.
     int? get sublocationId;
+
     /// Picked map object [MapObject].
     ///
     /// Example:

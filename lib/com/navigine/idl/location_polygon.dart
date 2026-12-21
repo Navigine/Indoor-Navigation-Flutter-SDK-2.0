@@ -42,4 +42,15 @@ class LocationPolygon {
     /// Holes. Each ring is WGS84 [GlobalPoint].
     /// Empty means a solid polygon.
     List<List<GlobalPoint>> innerRings;
+
+    @override
+    int get hashCode => Object.hashAll([points, sublocationId, innerRings]);
+
+    @override
+    bool operator==(covariant LocationPolygon other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return points == other.points && sublocationId == other.sublocationId && innerRings == other.innerRings;
+    }
 }

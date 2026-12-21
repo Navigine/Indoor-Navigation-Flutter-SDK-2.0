@@ -24,4 +24,15 @@ class AttributionAlignment {
     AttributionHorizontalAlignment horizontalAlignment;
     /// Vertical edge [AttributionVerticalAlignment].
     AttributionVerticalAlignment verticalAlignment;
+
+    @override
+    int get hashCode => Object.hashAll([horizontalAlignment, verticalAlignment]);
+
+    @override
+    bool operator==(covariant AttributionAlignment other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return horizontalAlignment == other.horizontalAlignment && verticalAlignment == other.verticalAlignment;
+    }
 }

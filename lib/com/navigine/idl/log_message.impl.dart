@@ -16,8 +16,8 @@ final LogMessageNative Function(int, int, NativeString, NativeString, NativeStri
   .lookup<NativeFunction<LogMessageNative Function(Int64, Uint32, NativeString, NativeString, NativeString)>>('navigine_sdk_flutter_LogMessage_init')
   .asFunction<LogMessageNative Function(int, int, NativeString, NativeString, NativeString)>(isLeaf: true));
 
-extension LogMessageImpl on LogMessage  {
-    static LogMessage fromNative(LogMessageNative native, {bool takeOwnership = true})  {
+extension LogMessageImpl on LogMessage {
+    static LogMessage fromNative(LogMessageNative native, {bool takeOwnership = true}) {
         return LogMessage(
           native.time,
           LogLevelImpl.fromInt(native.level),
@@ -27,7 +27,7 @@ extension LogMessageImpl on LogMessage  {
         );
     }
 
-    static LogMessageNative toNative(LogMessage obj)  {
+    static LogMessageNative toNative(LogMessage obj) {
         return _LogMessageNativeInit(
           obj.time,
           LogLevelImpl.toInt(obj.level),
@@ -37,7 +37,7 @@ extension LogMessageImpl on LogMessage  {
         );
     }
 
-    static LogMessage? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static LogMessage? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -48,7 +48,7 @@ extension LogMessageImpl on LogMessage  {
         return result;
     }
 
-    static Pointer<Void> toPointer(LogMessage? val)  {
+    static Pointer<Void> toPointer(LogMessage? val) {
         if (val == null) {
           return nullptr;
         }

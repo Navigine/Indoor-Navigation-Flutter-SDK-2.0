@@ -16,19 +16,18 @@ final _navigine_sdk_flutter_ResourceUploadListener_SetPorts = __lib.catchArgumen
     Pointer<Void> Function(Pointer<Void>, int, int)
   >('navigine_sdk_flutter_ResourceUploadListener_set_ports'));
 
+
 int _navigine_sdk_flutter_ResourceUploadListener_onUploadedStatic(Pointer<Void> _obj, NativeString fileName) {
-    
     final listener = ResourceUploadListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onUploaded(
           toPlatformString(fileName),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -36,18 +35,16 @@ int _navigine_sdk_flutter_ResourceUploadListener_onUploadedStatic(Pointer<Void> 
 }
 
 int _navigine_sdk_flutter_ResourceUploadListener_onFailedStatic(Pointer<Void> _obj, ErrorNative error) {
-    
     final listener = ResourceUploadListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onFailed(
           ErrorImpl.fromNative(error),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -64,7 +61,7 @@ final class _navigine_sdk_flutter_ResourceUploadListenerNativeWrapper implements
     final Pointer<Void> ptr;
 }
 
-extension ResourceUploadListenerImpl on ResourceUploadListener  {
+extension ResourceUploadListenerImpl on ResourceUploadListener {
     static final _pointerToListener = <Pointer<Void>, WeakReference<ResourceUploadListener>>{};
     static final _listenerToPointer = weak_map.WeakMap<ResourceUploadListener, _navigine_sdk_flutter_ResourceUploadListenerNativeWrapper?>();
 

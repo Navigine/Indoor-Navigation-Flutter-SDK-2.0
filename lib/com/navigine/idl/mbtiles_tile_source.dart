@@ -20,4 +20,15 @@ class MbtilesTileSource {
     /// ```
     /// Absolute path to the `.mbtiles` file.
     String path;
+
+    @override
+    int get hashCode => Object.hashAll([path]);
+
+    @override
+    bool operator==(covariant MbtilesTileSource other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return path == other.path;
+    }
 }

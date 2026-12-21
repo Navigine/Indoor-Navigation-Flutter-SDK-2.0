@@ -33,7 +33,6 @@ abstract class IconMapObject implements MapObject, Finalizable {
     /// print("Set icon position to (${iconPoint.latitude}, ${iconPoint.longitude}): $success");
     /// ```
     bool setPosition(GlobalPoint point, int? sublocationId);
-
     /// Method is used to move the center of the icon with the specified animation.
     /// [point] WGS84 coordinates of the center [GlobalPoint].
     /// [sublocationId] Floor this object is attached to, or null for the outdoor map.
@@ -51,7 +50,6 @@ abstract class IconMapObject implements MapObject, Finalizable {
     /// );
     /// ```
     bool setPositionAnimated(GlobalPoint point, int? sublocationId, double duration, AnimationType type);
-
     /// Method is used to specify the decoded raster for the icon.
     /// [bitmap] Image provider: Android com.navigine.image.ImageProvider; iOS UIImage via binding; Flutter navigine_sdk ImageProvider.
     /// Returns true if the operation is successful, false otherwise.
@@ -67,7 +65,6 @@ abstract class IconMapObject implements MapObject, Finalizable {
     /// print("Set icon from ImageProvider: $bitmapSuccess");
     /// ```
     bool setBitmap(ImageProvider bitmap);
-
     /// Method is used to specify the size of the icon.
     /// [width] Width of the icon in pixels.
     /// [height] Height of the icon in pixels.
@@ -80,7 +77,6 @@ abstract class IconMapObject implements MapObject, Finalizable {
     /// print("Set icon size to 32x32 pixels: $sizeSuccess");
     /// ```
     bool setSize(double width, double height);
-
     /// Method is used to enable or disable collision detection for the icon.
     /// [enabled] Specifies whether collision detection is enabled (true) or disabled (false). Default: false.
     /// Returns true if the operation is successful, false otherwise.
@@ -92,7 +88,6 @@ abstract class IconMapObject implements MapObject, Finalizable {
     /// print("Enabled collision detection for icon: $collisionSuccess");
     /// ```
     bool setCollisionEnabled(bool enabled);
-
     /// Method is used to specify the rotation angle of the icon.
     /// [angle] Rotation angle in radians. Default: 0.
     /// Returns true if the operation is successful, false otherwise.
@@ -104,7 +99,6 @@ abstract class IconMapObject implements MapObject, Finalizable {
     /// print("Set icon rotation angle to π/4: $angleSuccess");
     /// ```
     bool setAngle(double angle);
-
     /// Method is used to rotate the icon with the specified animation.
     /// [angle] Rotation angle in radians.
     /// [duration] Animation duration in seconds.
@@ -124,7 +118,6 @@ abstract class IconMapObject implements MapObject, Finalizable {
     /// );
     /// ```
     bool setAngleAnimated(double angle, double duration, AnimationType type);
-
     /// Method is used to specify the buffer size around the icon for collision detection.
     /// [width] Width of the buffer in pixels. Default: 0.
     /// [height] Height of the buffer in pixels. Default: 0.
@@ -137,7 +130,6 @@ abstract class IconMapObject implements MapObject, Finalizable {
     /// print("Set collision buffer to 10x10 pixels: $bufferSuccess");
     /// ```
     bool setBuffer(double width, double height);
-
     /// Method is used to specify an offset for the icon’s anchor on screen.
     /// [width] Horizontal offset in pixels.
     /// [height] Vertical offset in pixels.
@@ -150,7 +142,6 @@ abstract class IconMapObject implements MapObject, Finalizable {
     /// print("Set position offset to (0.0, -16.0) pixels: $offsetSuccess");
     /// ```
     bool setOffset(double width, double height);
-
     /// Method is used to specify the priority of the icon.
     /// [priority] The priority value for rendering or interaction. Default: max.
     /// Returns true if the operation is successful, false otherwise.
@@ -162,7 +153,6 @@ abstract class IconMapObject implements MapObject, Finalizable {
     /// print("Set rendering priority to 2: $prioritySuccess");
     /// ```
     bool setPriority(double priority);
-
     /// Method is used to specify whether the icon is flat or billboarded.
     /// [flat] If true, the icon aligns with the location view surface; if false, it maintains orientation to the screen surface. Default: false.
     /// Returns true if the operation is successful, false otherwise.
@@ -176,7 +166,6 @@ abstract class IconMapObject implements MapObject, Finalizable {
     bool setFlat(bool flat);
 
     bool isValid();
-
 
 
 }

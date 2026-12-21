@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_PolygonMapObject_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_PolygonMapObject_free');
 
 
+
 class PolygonMapObject$Impl implements PolygonMapObject, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class PolygonMapObject$Impl implements PolygonMapObject, Finalizable {
     @internal
     factory PolygonMapObject$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_PolygonMapObject_check(ptr);
@@ -232,7 +234,6 @@ class PolygonMapObject$Impl implements PolygonMapObject, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

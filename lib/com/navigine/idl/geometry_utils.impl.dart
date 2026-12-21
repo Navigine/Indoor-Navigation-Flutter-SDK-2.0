@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_GeometryUtils_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_GeometryUtils_free');
 
 
+
 class GeometryUtils$Impl implements GeometryUtils, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class GeometryUtils$Impl implements GeometryUtils, Finalizable {
     @internal
     factory GeometryUtils$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_GeometryUtils_check(ptr);
@@ -50,6 +52,7 @@ class GeometryUtils$Impl implements GeometryUtils, Finalizable {
         final _result = __resultHandle;
         return _result;
     }
+
     double distanceBetweenPoints(Point from, Point to) {
         final _distanceBetweenPointsFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
             Float Function(PointNative, PointNative),
@@ -59,6 +62,7 @@ class GeometryUtils$Impl implements GeometryUtils, Finalizable {
         final _result = __resultHandle;
         return _result;
     }
+
     double segmentLength(Segment segment) {
         final _segmentLengthFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
             Float Function(SegmentNative),
@@ -68,6 +72,7 @@ class GeometryUtils$Impl implements GeometryUtils, Finalizable {
         final _result = __resultHandle;
         return _result;
     }
+
     double polygonArea(Polygon polygon) {
         final _polygonAreaFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
             Float Function(PolygonNative),
@@ -77,6 +82,7 @@ class GeometryUtils$Impl implements GeometryUtils, Finalizable {
         final _result = __resultHandle;
         return _result;
     }
+
     Point polygonCenter(Polygon polygon) {
         final _polygonCenterFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
             PointNative Function(PolygonNative),
@@ -86,6 +92,7 @@ class GeometryUtils$Impl implements GeometryUtils, Finalizable {
         final _result = PointImpl.fromNative(__resultHandle);
         return _result;
     }
+
     bool polygonContainsPoint(Polygon polygon, Point point) {
         final _polygonContainsPointFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
             Uint8 Function(PolygonNative, PointNative),
@@ -95,6 +102,7 @@ class GeometryUtils$Impl implements GeometryUtils, Finalizable {
         final _result = (__resultHandle != 0);
         return _result;
     }
+
     double segmentPointDistance(Segment segment, Point point) {
         final _segmentPointDistanceFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
             Float Function(SegmentNative, PointNative),
@@ -104,6 +112,7 @@ class GeometryUtils$Impl implements GeometryUtils, Finalizable {
         final _result = __resultHandle;
         return _result;
     }
+
     bool segmentIntersectsSegment(Segment segment1, Segment segment2) {
         final _segmentIntersectsSegmentFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
             Uint8 Function(SegmentNative, SegmentNative),
@@ -113,6 +122,7 @@ class GeometryUtils$Impl implements GeometryUtils, Finalizable {
         final _result = (__resultHandle != 0);
         return _result;
     }
+
     Point segmentIntersectionSegment(Segment segment1, Segment segment2) {
         final _segmentIntersectionSegmentFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
             PointNative Function(SegmentNative, SegmentNative),
@@ -122,6 +132,7 @@ class GeometryUtils$Impl implements GeometryUtils, Finalizable {
         final _result = PointImpl.fromNative(__resultHandle);
         return _result;
     }
+
     double divisionRatioBySegment(Segment segment1, Segment segment2) {
         final _divisionRatioBySegmentFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
             Float Function(SegmentNative, SegmentNative),
@@ -131,6 +142,7 @@ class GeometryUtils$Impl implements GeometryUtils, Finalizable {
         final _result = __resultHandle;
         return _result;
     }
+
     Point getRatioPoint(Segment segment, double r) {
         final _getRatioPointFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
             PointNative Function(SegmentNative, Double),
@@ -140,6 +152,7 @@ class GeometryUtils$Impl implements GeometryUtils, Finalizable {
         final _result = PointImpl.fromNative(__resultHandle);
         return _result;
     }
+
     double getProjectionRatio(Segment segment, Point point) {
         final _getProjectionRatioFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
             Double Function(SegmentNative, PointNative),

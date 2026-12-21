@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_IconMapObject_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_IconMapObject_free');
 
 
+
 class IconMapObject$Impl implements IconMapObject, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class IconMapObject$Impl implements IconMapObject, Finalizable {
     @internal
     factory IconMapObject$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_IconMapObject_check(ptr);
@@ -282,7 +284,6 @@ class IconMapObject$Impl implements IconMapObject, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

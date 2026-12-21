@@ -16,19 +16,18 @@ final _navigine_sdk_flutter_LocationListener_SetPorts = __lib.catchArgumentError
     Pointer<Void> Function(Pointer<Void>, int, int)
   >('navigine_sdk_flutter_LocationListener_set_ports'));
 
+
 int _navigine_sdk_flutter_LocationListener_onLocationLoadedStatic(Pointer<Void> _obj, Pointer<Void> location) {
-    
     final listener = LocationListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onLocationLoaded(
           Location$Impl.fromNativePtr(location),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -36,18 +35,16 @@ int _navigine_sdk_flutter_LocationListener_onLocationLoadedStatic(Pointer<Void> 
 }
 
 int _navigine_sdk_flutter_LocationListener_onLocationUploadedStatic(Pointer<Void> _obj, int locationId) {
-    
     final listener = LocationListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onLocationUploaded(
           locationId,
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -55,19 +52,17 @@ int _navigine_sdk_flutter_LocationListener_onLocationUploadedStatic(Pointer<Void
 }
 
 int _navigine_sdk_flutter_LocationListener_onLocationFailedStatic(Pointer<Void> _obj, int locationId, ErrorNative error) {
-    
     final listener = LocationListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onLocationFailed(
           locationId,
           ErrorImpl.fromNative(error),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -84,7 +79,7 @@ final class _navigine_sdk_flutter_LocationListenerNativeWrapper implements Final
     final Pointer<Void> ptr;
 }
 
-extension LocationListenerImpl on LocationListener  {
+extension LocationListenerImpl on LocationListener {
     static final _pointerToListener = <Pointer<Void>, WeakReference<LocationListener>>{};
     static final _listenerToPointer = weak_map.WeakMap<LocationListener, _navigine_sdk_flutter_LocationListenerNativeWrapper?>();
 

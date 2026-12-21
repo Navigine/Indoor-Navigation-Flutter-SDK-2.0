@@ -2,17 +2,17 @@ part of 'sensor_type.dart';
 
 // SensorType "private" section, not exported.
 
-extension SensorTypeImpl on SensorType  {
+extension SensorTypeImpl on SensorType {
     static int toInt(SensorType e) => e.index;
 
-    static SensorType fromInt(int val)  {
+    static SensorType fromInt(int val) {
         if (val < 0 || val >= SensorType.values.length) {
           throw StateError('Invalid numeric value $val for SensorType enum.');
         }
         return SensorType.values[val];
     }
 
-    static SensorType? fromPointer(Pointer<Void> ptr, {bool needFree = true})  {
+    static SensorType? fromPointer(Pointer<Void> ptr, {bool needFree = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -23,7 +23,7 @@ extension SensorTypeImpl on SensorType  {
         return result;
     }
 
-    static Pointer<Void> toPointer(SensorType? val)  {
+    static Pointer<Void> toPointer(SensorType? val) {
         if (val == null) {
           return nullptr;
         }

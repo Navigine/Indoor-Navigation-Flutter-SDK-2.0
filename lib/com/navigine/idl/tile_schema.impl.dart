@@ -2,17 +2,17 @@ part of 'tile_schema.dart';
 
 // TileSchema "private" section, not exported.
 
-extension TileSchemaImpl on TileSchema  {
+extension TileSchemaImpl on TileSchema {
     static int toInt(TileSchema e) => e.index;
 
-    static TileSchema fromInt(int val)  {
+    static TileSchema fromInt(int val) {
         if (val < 0 || val >= TileSchema.values.length) {
           throw StateError('Invalid numeric value $val for TileSchema enum.');
         }
         return TileSchema.values[val];
     }
 
-    static TileSchema? fromPointer(Pointer<Void> ptr, {bool needFree = true})  {
+    static TileSchema? fromPointer(Pointer<Void> ptr, {bool needFree = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -23,7 +23,7 @@ extension TileSchemaImpl on TileSchema  {
         return result;
     }
 
-    static Pointer<Void> toPointer(TileSchema? val)  {
+    static Pointer<Void> toPointer(TileSchema? val) {
         if (val == null) {
           return nullptr;
         }

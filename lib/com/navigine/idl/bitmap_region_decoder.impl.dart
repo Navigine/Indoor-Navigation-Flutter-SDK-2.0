@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_BitmapRegionDecoder_free = __lib.nativeLibrary.looku
   >('navigine_sdk_flutter_BitmapRegionDecoder_free');
 
 
+
 class BitmapRegionDecoder$Impl implements BitmapRegionDecoder, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class BitmapRegionDecoder$Impl implements BitmapRegionDecoder, Finalizable {
     @internal
     factory BitmapRegionDecoder$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_BitmapRegionDecoder_check(ptr);
@@ -50,6 +52,7 @@ class BitmapRegionDecoder$Impl implements BitmapRegionDecoder, Finalizable {
         final _result = BitmapRegionDecoder$Impl.fromNativePtr(__resultHandle);
         return _result;
     }
+
     BitmapRegionDecoder newInstanceFromImage(Image data) {
         final _newInstanceFromImageFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
             Pointer<Void> Function(Pointer<Void>),
@@ -59,6 +62,7 @@ class BitmapRegionDecoder$Impl implements BitmapRegionDecoder, Finalizable {
         final _result = BitmapRegionDecoder$Impl.fromNativePtr(__resultHandle);
         return _result;
     }
+
     @override
     ImageWrapper decodeRegion(Rectangle rect, double sampleSize) {
         final _decodeRegionFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
@@ -96,7 +100,6 @@ class BitmapRegionDecoder$Impl implements BitmapRegionDecoder, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

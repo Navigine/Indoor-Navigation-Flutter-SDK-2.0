@@ -13,8 +13,19 @@ part 'screen_rect.impl.dart';
 class ScreenRect {
     /// Default constructor.
     ScreenRect(this.topLeft, this.bottomRight);
-    /// Top-left corner [ScreenPoint].
+    /// Top-left corner [math.Point].
     math.Point<double> topLeft;
-    /// Bottom-right corner [ScreenPoint].
+    /// Bottom-right corner [math.Point].
     math.Point<double> bottomRight;
+
+    @override
+    int get hashCode => Object.hashAll([topLeft, bottomRight]);
+
+    @override
+    bool operator==(covariant ScreenRect other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return topLeft == other.topLeft && bottomRight == other.bottomRight;
+    }
 }

@@ -27,6 +27,7 @@ abstract class Venue implements Finalizable {
     /// }
     /// ```
     Point get point;
+
     /// venue's location identifier.
     ///
     /// Example:
@@ -36,6 +37,7 @@ abstract class Venue implements Finalizable {
     /// print('Venue location ID: $locationId');
     /// ```
     int get locationId;
+
     /// venue's sublocation identifier.
     ///
     /// Example:
@@ -45,6 +47,7 @@ abstract class Venue implements Finalizable {
     /// print('Venue sublocation ID: $sublocationId');
     /// ```
     int get sublocationId;
+
     /// venue's identifier.
     ///
     /// Example:
@@ -54,6 +57,7 @@ abstract class Venue implements Finalizable {
     /// print('Venue ID: $venueId');
     /// ```
     int get id;
+
     /// venue's name.
     ///
     /// Example:
@@ -63,6 +67,7 @@ abstract class Venue implements Finalizable {
     /// print('Venue name: $venueName');
     /// ```
     String get name;
+
     /// venue's phone.
     ///
     /// Example:
@@ -72,6 +77,7 @@ abstract class Venue implements Finalizable {
     /// print('Venue phone: $phone');
     /// ```
     String get phone;
+
     /// venue's description.
     ///
     /// Example:
@@ -81,6 +87,7 @@ abstract class Venue implements Finalizable {
     /// print('Venue description: $venueDescription');
     /// ```
     String get descript;
+
     /// venue's alias.
     ///
     /// Example:
@@ -90,6 +97,7 @@ abstract class Venue implements Finalizable {
     /// print('Venue alias: $alias');
     /// ```
     String get alias;
+
     /// venue's category unique identifier [Category]
     ///
     /// Example:
@@ -99,6 +107,7 @@ abstract class Venue implements Finalizable {
     /// print('Venue category ID: $categoryId');
     /// ```
     int get categoryId;
+
     /// venue's image url if specified.
     ///
     /// Example:

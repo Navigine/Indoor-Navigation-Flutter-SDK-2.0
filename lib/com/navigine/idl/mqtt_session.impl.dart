@@ -7,6 +7,7 @@ final _navigine_sdk_flutter_MqttSession_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_MqttSession_free');
 
 
+
 class MqttSession$Impl implements MqttSession, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -93,7 +94,6 @@ class MqttSession$Impl implements MqttSession, Finalizable {
         _publishFfi(this.ptr, toNativeString(topic), toNativeString(message));
         exception.checkCallResult();
     }
-
 
 
 

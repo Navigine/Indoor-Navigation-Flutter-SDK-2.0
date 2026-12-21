@@ -7,6 +7,7 @@ final _navigine_sdk_flutter_ZoneManager_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_ZoneManager_free');
 
 
+
 class ZoneManager$Impl implements ZoneManager, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -53,7 +54,6 @@ class ZoneManager$Impl implements ZoneManager, Finalizable {
         _removeZoneListenerFfi(this.ptr, ZoneListenerImpl.getNativePtr(listener));
         exception.checkCallResult();
     }
-
 
 
 

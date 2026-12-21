@@ -16,19 +16,18 @@ final _navigine_sdk_flutter_GuidanceListener_SetPorts = __lib.catchArgumentError
     Pointer<Void> Function(Pointer<Void>, int, int)
   >('navigine_sdk_flutter_GuidanceListener_set_ports'));
 
+
 int _navigine_sdk_flutter_GuidanceListener_onCameraModeChangedStatic(Pointer<Void> _obj, int mode) {
-    
     final listener = GuidanceListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onCameraModeChanged(
           GuidanceCameraModeImpl.fromInt(mode),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -36,18 +35,16 @@ int _navigine_sdk_flutter_GuidanceListener_onCameraModeChangedStatic(Pointer<Voi
 }
 
 int _navigine_sdk_flutter_GuidanceListener_onInstructionChangedStatic(Pointer<Void> _obj, Pointer<Void> instruction) {
-    
     final listener = GuidanceListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onInstructionChanged(
           RouteInstructionImpl.fromPointer(instruction, needFree: false),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -64,7 +61,7 @@ final class _navigine_sdk_flutter_GuidanceListenerNativeWrapper implements Final
     final Pointer<Void> ptr;
 }
 
-extension GuidanceListenerImpl on GuidanceListener  {
+extension GuidanceListenerImpl on GuidanceListener {
     static final _pointerToListener = <Pointer<Void>, WeakReference<GuidanceListener>>{};
     static final _listenerToPointer = weak_map.WeakMap<GuidanceListener, _navigine_sdk_flutter_GuidanceListenerNativeWrapper?>();
 

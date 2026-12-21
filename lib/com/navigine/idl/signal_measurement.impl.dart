@@ -18,8 +18,8 @@ final SignalMeasurementNative Function(int, NativeString, double, double, int) _
   .lookup<NativeFunction<SignalMeasurementNative Function(Uint32, NativeString, Float, Float, Int64)>>('navigine_sdk_flutter_SignalMeasurement_init')
   .asFunction<SignalMeasurementNative Function(int, NativeString, double, double, int)>(isLeaf: true));
 
-extension SignalMeasurementImpl on SignalMeasurement  {
-    static SignalMeasurement fromNative(SignalMeasurementNative native, {bool takeOwnership = true})  {
+extension SignalMeasurementImpl on SignalMeasurement {
+    static SignalMeasurement fromNative(SignalMeasurementNative native, {bool takeOwnership = true}) {
         return SignalMeasurement(
           SignalTypeImpl.fromInt(native.type),
           toPlatformString(native.id, takeOwnership: takeOwnership),
@@ -29,7 +29,7 @@ extension SignalMeasurementImpl on SignalMeasurement  {
         );
     }
 
-    static SignalMeasurementNative toNative(SignalMeasurement obj)  {
+    static SignalMeasurementNative toNative(SignalMeasurement obj) {
         return _SignalMeasurementNativeInit(
           SignalTypeImpl.toInt(obj.type),
           toNativeString(obj.id),
@@ -39,7 +39,7 @@ extension SignalMeasurementImpl on SignalMeasurement  {
         );
     }
 
-    static SignalMeasurement? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static SignalMeasurement? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -50,7 +50,7 @@ extension SignalMeasurementImpl on SignalMeasurement  {
         return result;
     }
 
-    static Pointer<Void> toPointer(SignalMeasurement? val)  {
+    static Pointer<Void> toPointer(SignalMeasurement? val) {
         if (val == null) {
           return nullptr;
         }

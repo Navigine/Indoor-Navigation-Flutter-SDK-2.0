@@ -29,7 +29,6 @@ abstract class ClusterMapObjectController implements Finalizable {
     /// print("Registered icons for clustering: $added1, $added2");
     /// ```
     bool addIconMapObject(IconMapObject iconMapObject);
-
     /// Removes an icon map object from the cluster controller.
     /// [iconMapObject] Icon to remove.
     /// Returns true if the icon was removed, false otherwise.
@@ -40,7 +39,6 @@ abstract class ClusterMapObjectController implements Finalizable {
     /// print("Removed icon from cluster controller: $removed");
     /// ```
     bool removeIconMapObject(IconMapObject iconMapObject);
-
     /// Removes all icon map objects from the controller and destroys visible cluster markers.
     ///
     /// Example:
@@ -49,7 +47,6 @@ abstract class ClusterMapObjectController implements Finalizable {
     /// print("Cleared cluster controller");
     /// ```
     void clear();
-
     /// Enables or disables clustering. Default: true.
     ///
     /// Example:
@@ -58,7 +55,6 @@ abstract class ClusterMapObjectController implements Finalizable {
     /// print("Clustering enabled");
     /// ```
     void setEnabled(bool enabled);
-
     /// Returns whether clustering is enabled.
     ///
     /// Example:
@@ -67,7 +63,6 @@ abstract class ClusterMapObjectController implements Finalizable {
     /// print("Clustering is enabled: $clusteringEnabled");
     /// ```
     bool isEnabled();
-
     /// Cluster radius in density-independent pixels. Default: 40.
     ///
     /// Example:
@@ -76,7 +71,6 @@ abstract class ClusterMapObjectController implements Finalizable {
     /// print("Set cluster radius to 40 px");
     /// ```
     void setRadius(double radius);
-
     /// Returns cluster radius in density-independent pixels.
     ///
     /// Example:
@@ -85,7 +79,6 @@ abstract class ClusterMapObjectController implements Finalizable {
     /// print("Cluster radius: $clusterRadius");
     /// ```
     double getRadius();
-
     /// Specifies whether cluster markers can be picked. Default: true.
     /// Returns true if the operation is successful, false otherwise.
     ///
@@ -95,7 +88,6 @@ abstract class ClusterMapObjectController implements Finalizable {
     /// print("Set cluster markers interactive: $interactiveSuccess");
     /// ```
     bool setInteractive(bool interactive);
-
     /// Specifies the size of the default cluster icon in pixels.
     /// Returns true if the operation is successful, false otherwise.
     ///
@@ -105,7 +97,6 @@ abstract class ClusterMapObjectController implements Finalizable {
     /// print("Set default cluster icon size: $sizeSuccess");
     /// ```
     bool setClusterSize(double width, double height);
-
     /// Adds a listener for cluster lifecycle events [ClusterMapObjectControllerListener].
     /// [listener] Listener instance.
     ///
@@ -115,7 +106,6 @@ abstract class ClusterMapObjectController implements Finalizable {
     /// print("Added cluster map object listener");
     /// ```
     void addListener(ClusterMapObjectControllerListener listener);
-
     /// Removes a previously added listener.
     /// [listener] Listener instance to remove.
     ///
@@ -125,7 +115,6 @@ abstract class ClusterMapObjectController implements Finalizable {
     /// print("Removed cluster map object listener");
     /// ```
     void removeListener(ClusterMapObjectControllerListener listener);
-
     /// Returns a snapshot of currently visible clusters.
     ///
     /// Example:
@@ -136,7 +125,6 @@ abstract class ClusterMapObjectController implements Finalizable {
     List<ClusterMapObject> getClusters();
 
     bool isValid();
-
 
 
 }

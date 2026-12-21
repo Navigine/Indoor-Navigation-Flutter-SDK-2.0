@@ -11,22 +11,22 @@ final BoundingBoxNative Function(GlobalPointNative, GlobalPointNative) _Bounding
   .lookup<NativeFunction<BoundingBoxNative Function(GlobalPointNative, GlobalPointNative)>>('navigine_sdk_flutter_BoundingBox_init')
   .asFunction<BoundingBoxNative Function(GlobalPointNative, GlobalPointNative)>(isLeaf: true));
 
-extension BoundingBoxImpl on BoundingBox  {
-    static BoundingBox fromNative(BoundingBoxNative native, {bool takeOwnership = true})  {
+extension BoundingBoxImpl on BoundingBox {
+    static BoundingBox fromNative(BoundingBoxNative native, {bool takeOwnership = true}) {
         return BoundingBox(
           GlobalPointImpl.fromNative(native.bottomLeft, takeOwnership: takeOwnership),
           GlobalPointImpl.fromNative(native.topRight, takeOwnership: takeOwnership),
         );
     }
 
-    static BoundingBoxNative toNative(BoundingBox obj)  {
+    static BoundingBoxNative toNative(BoundingBox obj) {
         return _BoundingBoxNativeInit(
           GlobalPointImpl.toNative(obj.bottomLeft),
           GlobalPointImpl.toNative(obj.topRight),
         );
     }
 
-    static BoundingBox? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static BoundingBox? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -37,7 +37,7 @@ extension BoundingBoxImpl on BoundingBox  {
         return result;
     }
 
-    static Pointer<Void> toPointer(BoundingBox? val)  {
+    static Pointer<Void> toPointer(BoundingBox? val) {
         if (val == null) {
           return nullptr;
         }

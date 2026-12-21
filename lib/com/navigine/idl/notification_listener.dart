@@ -23,7 +23,6 @@ abstract class NotificationListener {
     /// },
     /// ```
     void onNotificationLoaded(Notification notification);
-
     /// Called if unable to calculate notification or network errors.
     /// [error] handled error.
     ///
@@ -35,7 +34,6 @@ abstract class NotificationListener {
     /// },
     /// ```
     void onNotificationFailed(Error error);
-
 
 
 }

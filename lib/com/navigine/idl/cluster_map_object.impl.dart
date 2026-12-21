@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_ClusterMapObject_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_ClusterMapObject_free');
 
 
+
 class ClusterMapObject$Impl implements ClusterMapObject, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class ClusterMapObject$Impl implements ClusterMapObject, Finalizable {
     @internal
     factory ClusterMapObject$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_ClusterMapObject_check(ptr);
@@ -234,7 +236,6 @@ class ClusterMapObject$Impl implements ClusterMapObject, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

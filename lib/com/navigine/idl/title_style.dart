@@ -33,4 +33,15 @@ class TitleStyle {
     TitleAnchor anchor;
     /// Whether the title is visible.
     bool visible;
+
+    @override
+    int get hashCode => Object.hashAll([fontSize, color, outlineColor, outlineWidth, anchor, visible]);
+
+    @override
+    bool operator==(covariant TitleStyle other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return fontSize == other.fontSize && color == other.color && outlineColor == other.outlineColor && outlineWidth == other.outlineWidth && anchor == other.anchor && visible == other.visible;
+    }
 }

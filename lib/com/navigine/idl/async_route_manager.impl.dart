@@ -7,6 +7,7 @@ final _navigine_sdk_flutter_AsyncRouteManager_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_AsyncRouteManager_free');
 
 
+
 class AsyncRouteManager$Impl implements AsyncRouteManager, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -67,7 +68,6 @@ class AsyncRouteManager$Impl implements AsyncRouteManager, Finalizable {
         _cancelRouteSessionFfi(this.ptr, RouteSession$Impl.getNativePtr(session));
         exception.checkCallResult();
     }
-
 
 
 

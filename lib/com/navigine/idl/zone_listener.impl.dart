@@ -16,19 +16,18 @@ final _navigine_sdk_flutter_ZoneListener_SetPorts = __lib.catchArgumentError(() 
     Pointer<Void> Function(Pointer<Void>, int, int)
   >('navigine_sdk_flutter_ZoneListener_set_ports'));
 
+
 int _navigine_sdk_flutter_ZoneListener_onZoneEventStatic(Pointer<Void> _obj, ZoneEventNative zoneEvent) {
-    
     final listener = ZoneListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onZoneEvent(
           ZoneEventImpl.fromNative(zoneEvent),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -45,7 +44,7 @@ final class _navigine_sdk_flutter_ZoneListenerNativeWrapper implements Finalizab
     final Pointer<Void> ptr;
 }
 
-extension ZoneListenerImpl on ZoneListener  {
+extension ZoneListenerImpl on ZoneListener {
     static final _pointerToListener = <Pointer<Void>, WeakReference<ZoneListener>>{};
     static final _listenerToPointer = weak_map.WeakMap<ZoneListener, _navigine_sdk_flutter_ZoneListenerNativeWrapper?>();
 

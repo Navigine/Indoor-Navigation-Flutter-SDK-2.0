@@ -30,7 +30,6 @@ abstract class AsyncRouteListener {
     /// },
     /// ```
     void onRouteChanged(RouteStatus status, RoutePath currentPath);
-
     /// Called when user has progressed along the route
     /// that was built in the method `onRouteChanged`
     /// [distance] distance from the beginning or the route (unit meters)
@@ -44,7 +43,6 @@ abstract class AsyncRouteListener {
     /// },
     /// ```
     void onRouteAdvanced(double distance, LocationPoint point);
-
 
 
 }

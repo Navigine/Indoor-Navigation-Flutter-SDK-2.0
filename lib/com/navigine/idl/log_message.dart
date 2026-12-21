@@ -15,4 +15,15 @@ class LogMessage {
     String scope;
     String message;
     String verboseInfo;
+
+    @override
+    int get hashCode => Object.hashAll([time, level, scope, message, verboseInfo]);
+
+    @override
+    bool operator==(covariant LogMessage other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return time == other.time && level == other.level && scope == other.scope && message == other.message && verboseInfo == other.verboseInfo;
+    }
 }

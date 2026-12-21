@@ -16,19 +16,18 @@ final _navigine_sdk_flutter_BuildingListener_SetPorts = __lib.catchArgumentError
     Pointer<Void> Function(Pointer<Void>, int, int)
   >('navigine_sdk_flutter_BuildingListener_set_ports'));
 
+
 int _navigine_sdk_flutter_BuildingListener_onActiveBuildingFocusedStatic(Pointer<Void> _obj, Pointer<Void> activeBuilding) {
-    
     final listener = BuildingListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onActiveBuildingFocused(
           Building$Impl.fromNativePtr(activeBuilding),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -36,17 +35,15 @@ int _navigine_sdk_flutter_BuildingListener_onActiveBuildingFocusedStatic(Pointer
 }
 
 int _navigine_sdk_flutter_BuildingListener_onActiveBuildingLeftStatic(Pointer<Void> _obj) {
-    
     final listener = BuildingListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onActiveBuildingLeft(
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -54,18 +51,16 @@ int _navigine_sdk_flutter_BuildingListener_onActiveBuildingLeftStatic(Pointer<Vo
 }
 
 int _navigine_sdk_flutter_BuildingListener_onActiveSublocationChangedStatic(Pointer<Void> _obj, int activeSublocationId) {
-    
     final listener = BuildingListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onActiveSublocationChanged(
           activeSublocationId,
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -82,7 +77,7 @@ final class _navigine_sdk_flutter_BuildingListenerNativeWrapper implements Final
     final Pointer<Void> ptr;
 }
 
-extension BuildingListenerImpl on BuildingListener  {
+extension BuildingListenerImpl on BuildingListener {
     static final _pointerToListener = <Pointer<Void>, WeakReference<BuildingListener>>{};
     static final _listenerToPointer = weak_map.WeakMap<BuildingListener, _navigine_sdk_flutter_BuildingListenerNativeWrapper?>();
 

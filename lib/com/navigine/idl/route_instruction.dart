@@ -26,4 +26,15 @@ class RouteInstruction {
     double distance;
     /// Short label, when the annotation has one.
     String? title;
+
+    @override
+    int get hashCode => Object.hashAll([type, point, sublocationId, distance, title]);
+
+    @override
+    bool operator==(covariant RouteInstruction other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return type == other.type && point == other.point && sublocationId == other.sublocationId && distance == other.distance && title == other.title;
+    }
 }

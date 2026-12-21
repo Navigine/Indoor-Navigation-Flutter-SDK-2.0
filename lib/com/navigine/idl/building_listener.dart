@@ -29,7 +29,6 @@ abstract class BuildingListener {
     /// }
     /// ```
     void onActiveBuildingFocused(Building activeBuilding);
-
     /// Called when camera leaves all buildings (no building bbox contains the camera).
     ///
     /// Example:
@@ -40,7 +39,6 @@ abstract class BuildingListener {
     /// }
     /// ```
     void onActiveBuildingLeft();
-
     /// Called when the active sublocation (floor) of the focused building changes.
     /// [activeSublocationId] New active sublocation id.
     ///
@@ -52,7 +50,6 @@ abstract class BuildingListener {
     /// }
     /// ```
     void onActiveSublocationChanged(int activeSublocationId);
-
 
 
 }

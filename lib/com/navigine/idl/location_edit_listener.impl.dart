@@ -16,19 +16,18 @@ final _navigine_sdk_flutter_LocationEditListener_SetPorts = __lib.catchArgumentE
     Pointer<Void> Function(Pointer<Void>, int, int)
   >('navigine_sdk_flutter_LocationEditListener_set_ports'));
 
+
 int _navigine_sdk_flutter_LocationEditListener_onLocationEditSuccessStatic(Pointer<Void> _obj, Pointer<Void> location) {
-    
     final listener = LocationEditListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onLocationEditSuccess(
           Location$Impl.fromNativePtr(location),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -36,18 +35,16 @@ int _navigine_sdk_flutter_LocationEditListener_onLocationEditSuccessStatic(Point
 }
 
 int _navigine_sdk_flutter_LocationEditListener_onLocationEditErrorStatic(Pointer<Void> _obj, ErrorNative error) {
-    
     final listener = LocationEditListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onLocationEditError(
           ErrorImpl.fromNative(error),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -64,7 +61,7 @@ final class _navigine_sdk_flutter_LocationEditListenerNativeWrapper implements F
     final Pointer<Void> ptr;
 }
 
-extension LocationEditListenerImpl on LocationEditListener  {
+extension LocationEditListenerImpl on LocationEditListener {
     static final _pointerToListener = <Pointer<Void>, WeakReference<LocationEditListener>>{};
     static final _listenerToPointer = weak_map.WeakMap<LocationEditListener, _navigine_sdk_flutter_LocationEditListenerNativeWrapper?>();
 

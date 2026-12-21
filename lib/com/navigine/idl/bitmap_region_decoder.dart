@@ -26,7 +26,6 @@ abstract class BitmapRegionDecoder implements Finalizable {
     /// print("Created BitmapRegionDecoder instance");
     /// ```
     static BitmapRegionDecoder newInstance(Uint8List data) => $prototype.newInstance(data);
-
     /// Creates decoder from [Image] without copying raw bytes again.
     /// [data] image instance (e.g. from SDK pipeline); must remain valid while decoder is used
     /// Returns decoder instance or null on error
@@ -40,7 +39,6 @@ abstract class BitmapRegionDecoder implements Finalizable {
     /// print('Decoder from Image: ${decoderFromImage != null}');
     /// ```
     static BitmapRegionDecoder newInstanceFromImage(Image data) => $prototype.newInstanceFromImage(data);
-
     /// Method is used to decode rectangle region in the image specified by rect.
     /// [rect] area to render [Rectangle]
     /// [sampleSize] if set to a value > 1, requests the decoder to subsample the original image, returning a smaller image to save memory.
@@ -66,6 +64,7 @@ abstract class BitmapRegionDecoder implements Finalizable {
     /// print('Source image width: $sourceWidth');
     /// ```
     int get width;
+
     /// Height of the source image in pixels (after header parse / decode metadata).
     ///
     /// Example:
@@ -74,6 +73,7 @@ abstract class BitmapRegionDecoder implements Finalizable {
     /// print('Source image height: $sourceHeight');
     /// ```
     int get height;
+
 
 
     /// @nodoc

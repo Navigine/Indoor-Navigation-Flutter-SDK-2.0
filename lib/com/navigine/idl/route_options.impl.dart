@@ -15,8 +15,8 @@ final RouteOptionsNative Function(double, double, double) _RouteOptionsNativeIni
   .lookup<NativeFunction<RouteOptionsNative Function(Double, Double, Double)>>('navigine_sdk_flutter_RouteOptions_init')
   .asFunction<RouteOptionsNative Function(double, double, double)>(isLeaf: true));
 
-extension RouteOptionsImpl on RouteOptions  {
-    static RouteOptions fromNative(RouteOptionsNative native, {bool takeOwnership = true})  {
+extension RouteOptionsImpl on RouteOptions {
+    static RouteOptions fromNative(RouteOptionsNative native, {bool takeOwnership = true}) {
         return RouteOptions(
           smoothRadius: native.smoothRadius,
           maxProjectionDistance: native.maxProjectionDistance,
@@ -24,7 +24,7 @@ extension RouteOptionsImpl on RouteOptions  {
         );
     }
 
-    static RouteOptionsNative toNative(RouteOptions obj)  {
+    static RouteOptionsNative toNative(RouteOptions obj) {
         return _RouteOptionsNativeInit(
           obj.smoothRadius,
           obj.maxProjectionDistance,
@@ -32,7 +32,7 @@ extension RouteOptionsImpl on RouteOptions  {
         );
     }
 
-    static RouteOptions? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static RouteOptions? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -43,7 +43,7 @@ extension RouteOptionsImpl on RouteOptions  {
         return result;
     }
 
-    static Pointer<Void> toPointer(RouteOptions? val)  {
+    static Pointer<Void> toPointer(RouteOptions? val) {
         if (val == null) {
           return nullptr;
         }

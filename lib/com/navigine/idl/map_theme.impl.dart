@@ -2,17 +2,17 @@ part of 'map_theme.dart';
 
 // MapTheme "private" section, not exported.
 
-extension MapThemeImpl on MapTheme  {
+extension MapThemeImpl on MapTheme {
     static int toInt(MapTheme e) => e.index;
 
-    static MapTheme fromInt(int val)  {
+    static MapTheme fromInt(int val) {
         if (val < 0 || val >= MapTheme.values.length) {
           throw StateError('Invalid numeric value $val for MapTheme enum.');
         }
         return MapTheme.values[val];
     }
 
-    static MapTheme? fromPointer(Pointer<Void> ptr, {bool needFree = true})  {
+    static MapTheme? fromPointer(Pointer<Void> ptr, {bool needFree = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -23,7 +23,7 @@ extension MapThemeImpl on MapTheme  {
         return result;
     }
 
-    static Pointer<Void> toPointer(MapTheme? val)  {
+    static Pointer<Void> toPointer(MapTheme? val) {
         if (val == null) {
           return nullptr;
         }

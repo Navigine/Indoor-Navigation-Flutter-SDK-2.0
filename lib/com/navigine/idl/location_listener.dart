@@ -26,9 +26,7 @@ abstract class LocationListener {
     /// }
     /// ```
     void onLocationLoaded(Location location);
-
     void onLocationUploaded(int locationId);
-
     /// Called if unable to download location version from CMS
     /// [locationId] location unique identifier in SMC.
     /// [error] handled error.
@@ -40,7 +38,6 @@ abstract class LocationListener {
     /// }
     /// ```
     void onLocationFailed(int locationId, Error error);
-
 
 
 }

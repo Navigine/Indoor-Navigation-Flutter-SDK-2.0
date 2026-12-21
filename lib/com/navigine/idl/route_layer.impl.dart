@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_RouteLayer_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_RouteLayer_free');
 
 
+
 class RouteLayer$Impl implements RouteLayer, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class RouteLayer$Impl implements RouteLayer, Finalizable {
     @internal
     factory RouteLayer$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_RouteLayer_check(ptr);
@@ -288,7 +290,6 @@ class RouteLayer$Impl implements RouteLayer, Finalizable {
         _setRemainingCollisionEnabledFfi(this.ptr, (enabled ? 1 : 0));
         exception.checkCallResult();
     }
-
 
 
 

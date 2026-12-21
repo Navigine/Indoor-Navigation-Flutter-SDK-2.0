@@ -13,15 +13,11 @@ part 'route_view.impl.dart';
 abstract class RouteView implements Finalizable {
 
     int id();
-
     List<LocationPolyline> geometry();
-
     List<RouteAnnotation> annotations();
-
     double length();
 
     bool isValid();
-
 
 
 }

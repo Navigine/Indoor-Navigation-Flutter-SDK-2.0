@@ -38,4 +38,15 @@ class LocationInfo {
     /// print("Location name: $name");
     /// ```
     String name;
+
+    @override
+    int get hashCode => Object.hashAll([id, version, name]);
+
+    @override
+    bool operator==(covariant LocationInfo other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return id == other.id && version == other.version && name == other.name;
+    }
 }

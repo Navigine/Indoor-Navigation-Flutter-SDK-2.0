@@ -30,7 +30,6 @@ abstract class MeasurementListener {
     /// },
     /// ```
     void onSensorMeasurementDetected(Map<SensorType, SensorMeasurement> sensors);
-
     /// Called when new signal measurements are detected.
     /// [signals] A map of signal identifiers to their corresponding [SignalMeasurement] values.
     ///
@@ -42,7 +41,6 @@ abstract class MeasurementListener {
     /// },
     /// ```
     void onSignalMeasurementDetected(Map<String, SignalMeasurement> signals);
-
 
 
 }

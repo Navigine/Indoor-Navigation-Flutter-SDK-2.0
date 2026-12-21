@@ -24,7 +24,6 @@ abstract class GuidanceCamera implements Finalizable {
     /// _guidanceCamera?.setMode(GuidanceCameraMode.FOLLOWING);
     /// ```
     void setMode(GuidanceCameraMode mode);
-
     /// Current mode.
     ///
     /// Example:
@@ -32,7 +31,6 @@ abstract class GuidanceCamera implements Finalizable {
     /// print('Guidance mode: ${_guidanceCamera?.mode()}');
     /// ```
     GuidanceCameraMode mode();
-
     /// Forces a top-down camera (tilt 0) in Following and Overview.
     /// When false, Following uses a fixed forward tilt.
     ///
@@ -41,16 +39,12 @@ abstract class GuidanceCamera implements Finalizable {
     /// _guidanceCamera?.set2DMode(false);
     /// ```
     void set2DMode(bool enabled);
-
     /// Returns true when top-down guidance is enabled.
     bool is2DMode();
-
     /// When false, the camera is not moved. Instructions still update.
     void setActive(bool active);
-
     /// Returns true when this controller may move the camera.
     bool isActive();
-
     /// Latest next instruction, or null.
     ///
     /// Example:
@@ -59,16 +53,13 @@ abstract class GuidanceCamera implements Finalizable {
     /// print('Next instruction: ${next?.title} ${next?.distance} m');
     /// ```
     RouteInstruction? instruction();
-
     /// Adds a listener for mode and instruction changes.
     /// Dart apps implement `GuidanceListener` and pass it to `addListener`.
     void addListener(GuidanceListener listener);
-
     /// Removes a previously added listener.
     void removeListener(GuidanceListener listener);
 
     bool isValid();
-
 
 
 }

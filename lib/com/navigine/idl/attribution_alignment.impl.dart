@@ -13,22 +13,22 @@ final AttributionAlignmentNative Function(int, int) _AttributionAlignmentNativeI
   .lookup<NativeFunction<AttributionAlignmentNative Function(Uint32, Uint32)>>('navigine_sdk_flutter_AttributionAlignment_init')
   .asFunction<AttributionAlignmentNative Function(int, int)>(isLeaf: true));
 
-extension AttributionAlignmentImpl on AttributionAlignment  {
-    static AttributionAlignment fromNative(AttributionAlignmentNative native, {bool takeOwnership = true})  {
+extension AttributionAlignmentImpl on AttributionAlignment {
+    static AttributionAlignment fromNative(AttributionAlignmentNative native, {bool takeOwnership = true}) {
         return AttributionAlignment(
           horizontalAlignment: AttributionHorizontalAlignmentImpl.fromInt(native.horizontalAlignment),
           verticalAlignment: AttributionVerticalAlignmentImpl.fromInt(native.verticalAlignment),
         );
     }
 
-    static AttributionAlignmentNative toNative(AttributionAlignment obj)  {
+    static AttributionAlignmentNative toNative(AttributionAlignment obj) {
         return _AttributionAlignmentNativeInit(
           AttributionHorizontalAlignmentImpl.toInt(obj.horizontalAlignment),
           AttributionVerticalAlignmentImpl.toInt(obj.verticalAlignment),
         );
     }
 
-    static AttributionAlignment? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static AttributionAlignment? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -39,7 +39,7 @@ extension AttributionAlignmentImpl on AttributionAlignment  {
         return result;
     }
 
-    static Pointer<Void> toPointer(AttributionAlignment? val)  {
+    static Pointer<Void> toPointer(AttributionAlignment? val) {
         if (val == null) {
           return nullptr;
         }

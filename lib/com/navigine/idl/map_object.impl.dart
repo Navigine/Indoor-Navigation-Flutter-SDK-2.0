@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_MapObject_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_MapObject_free');
 
 
+
 class MapObject$Impl implements MapObject, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class MapObject$Impl implements MapObject, Finalizable {
     @internal
     factory MapObject$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_MapObject_check(ptr);
@@ -146,7 +148,6 @@ class MapObject$Impl implements MapObject, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

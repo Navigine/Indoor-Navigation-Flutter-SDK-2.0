@@ -20,7 +20,6 @@ abstract class LocationManager implements Finalizable {
     /// _locationManager!.addLocationListener(this);
     /// ```
     void addLocationListener(LocationListener listener);
-
     /// Method is used for removing previously added [LocationListener] class element.
     /// [listener] Corresponding [LocationListener] class to remove.
     ///
@@ -30,7 +29,6 @@ abstract class LocationManager implements Finalizable {
     /// _locationManager!.removeLocationListener(this);
     /// ```
     void removeLocationListener(LocationListener listener);
-
     /// Method is used for setting current location, which will be downloaded from server or from storage, if it was downloaded before.
     /// Result will be handled by [LocationListener]
     /// [locationId] location id from CMS
@@ -41,7 +39,6 @@ abstract class LocationManager implements Finalizable {
     /// _locationManager!.setLocationId(12345);
     /// ```
     void setLocationId(int locationId);
-
     /// Method returns current location unique identifier
     /// Returns current location unique identifier
     ///
@@ -52,11 +49,8 @@ abstract class LocationManager implements Finalizable {
     /// print('Current location ID: $currentLocationId');
     /// ```
     int getLocationId();
-
     void commitChanges();
-
     void revertChanges();
-
     /// Method is used to change interval in seconds check for new version from server
     /// Default: 300s
     /// [interval] update interval in seconds
@@ -67,7 +61,6 @@ abstract class LocationManager implements Finalizable {
     /// _locationManager!.setLocationUpdateInterval(600); // 10 minutes
     /// ```
     void setLocationUpdateInterval(int interval);
-
 
 
 }

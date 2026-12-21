@@ -2,17 +2,17 @@ part of 'turn_type.dart';
 
 // TurnType "private" section, not exported.
 
-extension TurnTypeImpl on TurnType  {
+extension TurnTypeImpl on TurnType {
     static int toInt(TurnType e) => e.index;
 
-    static TurnType fromInt(int val)  {
+    static TurnType fromInt(int val) {
         if (val < 0 || val >= TurnType.values.length) {
           throw StateError('Invalid numeric value $val for TurnType enum.');
         }
         return TurnType.values[val];
     }
 
-    static TurnType? fromPointer(Pointer<Void> ptr, {bool needFree = true})  {
+    static TurnType? fromPointer(Pointer<Void> ptr, {bool needFree = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -23,7 +23,7 @@ extension TurnTypeImpl on TurnType  {
         return result;
     }
 
-    static Pointer<Void> toPointer(TurnType? val)  {
+    static Pointer<Void> toPointer(TurnType? val) {
         if (val == null) {
           return nullptr;
         }

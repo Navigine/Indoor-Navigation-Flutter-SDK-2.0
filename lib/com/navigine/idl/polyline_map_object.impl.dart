@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_PolylineMapObject_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_PolylineMapObject_free');
 
 
+
 class PolylineMapObject$Impl implements PolylineMapObject, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class PolylineMapObject$Impl implements PolylineMapObject, Finalizable {
     @internal
     factory PolylineMapObject$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_PolylineMapObject_check(ptr);
@@ -400,7 +402,6 @@ class PolylineMapObject$Impl implements PolylineMapObject, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

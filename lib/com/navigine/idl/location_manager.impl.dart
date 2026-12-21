@@ -7,6 +7,7 @@ final _navigine_sdk_flutter_LocationManager_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_LocationManager_free');
 
 
+
 class LocationManager$Impl implements LocationManager, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -105,7 +106,6 @@ class LocationManager$Impl implements LocationManager, Finalizable {
         _setLocationUpdateIntervalFfi(this.ptr, interval);
         exception.checkCallResult();
     }
-
 
 
 

@@ -32,7 +32,6 @@ abstract class RouteSimulator implements Finalizable {
     /// routeSimulator?.setGeometry([walk]);
     /// ```
     bool setGeometry(List<LocationPolyline> polylines);
-
     /// Walking speed in meters per second. Default is 1.4. Zero pauses motion.
     ///
     /// Example:
@@ -40,10 +39,8 @@ abstract class RouteSimulator implements Finalizable {
     /// routeSimulator?.setSpeed(1.4);
     /// ```
     void setSpeed(double metersPerSecond);
-
     /// Current speed in meters per second.
     double speed();
-
     /// Starts from the beginning, or continues when already active.
     /// Returns false when geometry is missing.
     ///
@@ -53,13 +50,10 @@ abstract class RouteSimulator implements Finalizable {
     /// print('Route walk started: $started');
     /// ```
     bool start();
-
     /// Stops and rewinds to the start. Does not emit `onFinished`.
     void stop();
-
     /// True while a walk is in progress.
     bool active();
-
     /// Latest sample, or null before the first tick.
     ///
     /// Example:
@@ -68,13 +62,10 @@ abstract class RouteSimulator implements Finalizable {
     /// print('Walk advance: ${sample?.advance} m');
     /// ```
     RouteSimulatorSample? sample();
-
     void addListener(RouteSimulatorListener listener);
-
     void removeListener(RouteSimulatorListener listener);
 
     bool isValid();
-
 
 
 }

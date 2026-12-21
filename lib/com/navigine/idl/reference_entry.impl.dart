@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_ReferenceEntry_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_ReferenceEntry_free');
 
 
+
 class ReferenceEntry$Impl implements ReferenceEntry, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class ReferenceEntry$Impl implements ReferenceEntry, Finalizable {
     @internal
     factory ReferenceEntry$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_ReferenceEntry_check(ptr);
@@ -79,7 +81,6 @@ class ReferenceEntry$Impl implements ReferenceEntry, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

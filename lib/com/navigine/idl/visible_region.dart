@@ -20,4 +20,15 @@ class VisibleRegion {
     GlobalPoint bottomLeft;
     /// Bottom-right screen corner [GlobalPoint].
     GlobalPoint bottomRight;
+
+    @override
+    int get hashCode => Object.hashAll([topLeft, topRight, bottomLeft, bottomRight]);
+
+    @override
+    bool operator==(covariant VisibleRegion other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return topLeft == other.topLeft && topRight == other.topRight && bottomLeft == other.bottomLeft && bottomRight == other.bottomRight;
+    }
 }

@@ -16,8 +16,8 @@ final PositionNative Function(GlobalPointNative, double, Pointer<Void>, Pointer<
   .lookup<NativeFunction<PositionNative Function(GlobalPointNative, Double, Pointer<Void>, Pointer<Void>, Pointer<Void>, Pointer<Void>)>>('navigine_sdk_flutter_Position_init')
   .asFunction<PositionNative Function(GlobalPointNative, double, Pointer<Void>, Pointer<Void>, Pointer<Void>, Pointer<Void>)>(isLeaf: true));
 
-extension PositionImpl on Position  {
-    static Position fromNative(PositionNative native, {bool takeOwnership = true})  {
+extension PositionImpl on Position {
+    static Position fromNative(PositionNative native, {bool takeOwnership = true}) {
         return Position(
           GlobalPointImpl.fromNative(native.point, takeOwnership: takeOwnership),
           native.accuracy,
@@ -28,7 +28,7 @@ extension PositionImpl on Position  {
         );
     }
 
-    static PositionNative toNative(Position obj)  {
+    static PositionNative toNative(Position obj) {
         return _PositionNativeInit(
           GlobalPointImpl.toNative(obj.point),
           obj.accuracy,
@@ -39,7 +39,7 @@ extension PositionImpl on Position  {
         );
     }
 
-    static Position? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static Position? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -50,7 +50,7 @@ extension PositionImpl on Position  {
         return result;
     }
 
-    static Pointer<Void> toPointer(Position? val)  {
+    static Pointer<Void> toPointer(Position? val) {
         if (val == null) {
           return nullptr;
         }

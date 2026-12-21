@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_ElevationGraph_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_ElevationGraph_free');
 
 
+
 class ElevationGraph$Impl implements ElevationGraph, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class ElevationGraph$Impl implements ElevationGraph, Finalizable {
     @internal
     factory ElevationGraph$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_ElevationGraph_check(ptr);
@@ -53,7 +55,6 @@ class ElevationGraph$Impl implements ElevationGraph, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

@@ -6,7 +6,7 @@ part 'camera_callback.impl.dart';
 /// Callback specified after the camera movement is stopped
 /// Referenced from: [LocationWindow].
 abstract class CameraCallback {
-    factory CameraCallback({required void Function(bool completed) onMoveFinished})  {
+    factory CameraCallback({required void Function(bool completed) onMoveFinished}) {
         return CameraCallbackImpl(onMoveFinished: onMoveFinished);
     }
 

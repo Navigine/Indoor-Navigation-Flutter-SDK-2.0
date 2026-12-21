@@ -16,12 +16,10 @@ abstract class GeoJsonImport implements Finalizable {
 
     /// Polygons from Polygon and MultiPolygon geometries.
     List<PolygonMapObject> polygons();
-
     /// Polylines from LineString and MultiLineString geometries.
     List<PolylineMapObject> polylines();
 
     bool isValid();
-
 
 
 }

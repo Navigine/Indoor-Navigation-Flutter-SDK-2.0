@@ -21,8 +21,8 @@ final BeaconProximityEntryNative Function(int, int, NativeString, double, double
   .lookup<NativeFunction<BeaconProximityEntryNative Function(Int32, Int32, NativeString, Float, Float, Float, Pointer<Void>)>>('navigine_sdk_flutter_BeaconProximityEntry_init')
   .asFunction<BeaconProximityEntryNative Function(int, int, NativeString, double, double, double, Pointer<Void>)>(isLeaf: true));
 
-extension BeaconProximityEntryImpl on BeaconProximityEntry  {
-    static BeaconProximityEntry fromNative(BeaconProximityEntryNative native, {bool takeOwnership = true})  {
+extension BeaconProximityEntryImpl on BeaconProximityEntry {
+    static BeaconProximityEntry fromNative(BeaconProximityEntryNative native, {bool takeOwnership = true}) {
         return BeaconProximityEntry(
           native.major,
           native.minor,
@@ -34,7 +34,7 @@ extension BeaconProximityEntryImpl on BeaconProximityEntry  {
         );
     }
 
-    static BeaconProximityEntryNative toNative(BeaconProximityEntry obj)  {
+    static BeaconProximityEntryNative toNative(BeaconProximityEntry obj) {
         return _BeaconProximityEntryNativeInit(
           obj.major,
           obj.minor,
@@ -46,7 +46,7 @@ extension BeaconProximityEntryImpl on BeaconProximityEntry  {
         );
     }
 
-    static BeaconProximityEntry? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static BeaconProximityEntry? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -57,7 +57,7 @@ extension BeaconProximityEntryImpl on BeaconProximityEntry  {
         return result;
     }
 
-    static Pointer<Void> toPointer(BeaconProximityEntry? val)  {
+    static Pointer<Void> toPointer(BeaconProximityEntry? val) {
         if (val == null) {
           return nullptr;
         }

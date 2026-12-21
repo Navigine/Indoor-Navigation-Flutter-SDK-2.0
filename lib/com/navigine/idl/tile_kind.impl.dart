@@ -2,17 +2,17 @@ part of 'tile_kind.dart';
 
 // TileKind "private" section, not exported.
 
-extension TileKindImpl on TileKind  {
+extension TileKindImpl on TileKind {
     static int toInt(TileKind e) => e.index;
 
-    static TileKind fromInt(int val)  {
+    static TileKind fromInt(int val) {
         if (val < 0 || val >= TileKind.values.length) {
           throw StateError('Invalid numeric value $val for TileKind enum.');
         }
         return TileKind.values[val];
     }
 
-    static TileKind? fromPointer(Pointer<Void> ptr, {bool needFree = true})  {
+    static TileKind? fromPointer(Pointer<Void> ptr, {bool needFree = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -23,7 +23,7 @@ extension TileKindImpl on TileKind  {
         return result;
     }
 
-    static Pointer<Void> toPointer(TileKind? val)  {
+    static Pointer<Void> toPointer(TileKind? val) {
         if (val == null) {
           return nullptr;
         }

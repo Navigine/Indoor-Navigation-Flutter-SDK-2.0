@@ -7,6 +7,7 @@ final _navigine_sdk_flutter_KeyValueStorage_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_KeyValueStorage_free');
 
 
+
 class KeyValueStorage$Impl implements KeyValueStorage, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -209,7 +210,6 @@ class KeyValueStorage$Impl implements KeyValueStorage, Finalizable {
         _clearFfi(this.ptr, );
         exception.checkCallResult();
     }
-
 
 
 

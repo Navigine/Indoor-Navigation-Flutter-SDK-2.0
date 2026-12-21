@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_Beacon_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_Beacon_free');
 
 
+
 class Beacon$Impl implements Beacon, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class Beacon$Impl implements Beacon, Finalizable {
     @internal
     factory Beacon$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_Beacon_check(ptr);
@@ -157,7 +159,6 @@ class Beacon$Impl implements Beacon, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

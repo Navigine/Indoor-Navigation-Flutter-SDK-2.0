@@ -7,6 +7,7 @@ final _navigine_sdk_flutter_MeasurementManager_free = __lib.nativeLibrary.lookup
   >('navigine_sdk_flutter_MeasurementManager_free');
 
 
+
 class MeasurementManager$Impl implements MeasurementManager, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -203,7 +204,6 @@ class MeasurementManager$Impl implements MeasurementManager, Finalizable {
         _removeLocationGeneratorsFfi(this.ptr, );
         exception.checkCallResult();
     }
-
 
 
 

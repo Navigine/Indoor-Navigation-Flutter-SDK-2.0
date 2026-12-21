@@ -15,7 +15,9 @@ abstract class ReferenceEntry implements Finalizable {
     bool isValid();
 
     ReferenceEntryType get type;
+
     String get bssid;
+
     String get value;
 
 

@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_ModelMapObject_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_ModelMapObject_free');
 
 
+
 class ModelMapObject$Impl implements ModelMapObject, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class ModelMapObject$Impl implements ModelMapObject, Finalizable {
     @internal
     factory ModelMapObject$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_ModelMapObject_check(ptr);
@@ -258,7 +260,6 @@ class ModelMapObject$Impl implements ModelMapObject, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

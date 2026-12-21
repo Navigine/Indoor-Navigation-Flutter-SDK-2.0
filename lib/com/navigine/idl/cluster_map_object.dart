@@ -37,7 +37,6 @@ abstract class ClusterMapObject implements MapObject, Finalizable {
     /// print("Set cluster bitmap from ImageProvider: $bitmapSuccess");
     /// ```
     bool setBitmap(ImageProvider bitmap);
-
     /// Adds a listener for cluster state updates [ClusterMapObjectListener].
     /// [listener] Listener instance.
     ///
@@ -47,7 +46,6 @@ abstract class ClusterMapObject implements MapObject, Finalizable {
     /// print('Added cluster change listener, initial count: ${cluster.count}');
     /// ```
     void addListener(ClusterMapObjectListener listener);
-
     /// Removes a previously added listener.
     /// [listener] Listener instance to remove.
     ///
@@ -62,10 +60,13 @@ abstract class ClusterMapObject implements MapObject, Finalizable {
 
     /// Cluster center in WGS84 coordinates [GlobalPoint].
     GlobalPoint get point;
+
     /// Floor this cluster is attached to, or null for the outdoor map.
     int? get sublocationId;
+
     /// Number of icon map objects in the cluster (at least 2 while the cluster is visible).
     int get count;
+
     /// Icon map objects currently grouped into this cluster.
     List<IconMapObject> get iconMapObjects;
 

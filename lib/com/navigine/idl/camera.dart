@@ -27,4 +27,15 @@ class Camera {
     /// Camera tilt in degrees. 0 means vertical downward (map seen from above).
     /// Positive values tilt the eye toward the horizon; the renderer clamps tilt to device limits when applying.
     double tilt;
+
+    @override
+    int get hashCode => Object.hashAll([point, zoom, rotation, tilt]);
+
+    @override
+    bool operator==(covariant Camera other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return point == other.point && zoom == other.zoom && rotation == other.rotation && tilt == other.tilt;
+    }
 }

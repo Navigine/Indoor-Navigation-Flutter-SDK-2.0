@@ -2,17 +2,17 @@ part of 'animation_type.dart';
 
 // AnimationType "private" section, not exported.
 
-extension AnimationTypeImpl on AnimationType  {
+extension AnimationTypeImpl on AnimationType {
     static int toInt(AnimationType e) => e.index;
 
-    static AnimationType fromInt(int val)  {
+    static AnimationType fromInt(int val) {
         if (val < 0 || val >= AnimationType.values.length) {
           throw StateError('Invalid numeric value $val for AnimationType enum.');
         }
         return AnimationType.values[val];
     }
 
-    static AnimationType? fromPointer(Pointer<Void> ptr, {bool needFree = true})  {
+    static AnimationType? fromPointer(Pointer<Void> ptr, {bool needFree = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -23,7 +23,7 @@ extension AnimationTypeImpl on AnimationType  {
         return result;
     }
 
-    static Pointer<Void> toPointer(AnimationType? val)  {
+    static Pointer<Void> toPointer(AnimationType? val) {
         if (val == null) {
           return nullptr;
         }

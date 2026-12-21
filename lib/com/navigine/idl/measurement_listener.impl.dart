@@ -16,19 +16,18 @@ final _navigine_sdk_flutter_MeasurementListener_SetPorts = __lib.catchArgumentEr
     Pointer<Void> Function(Pointer<Void>, int, int)
   >('navigine_sdk_flutter_MeasurementListener_set_ports'));
 
+
 int _navigine_sdk_flutter_MeasurementListener_onSensorMeasurementDetectedStatic(Pointer<Void> _obj, Pointer<Void> sensors) {
-    
     final listener = MeasurementListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onSensorMeasurementDetected(
           MapSensorType_SensorMeasurementImpl.fromNativePtr(sensors),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -36,18 +35,16 @@ int _navigine_sdk_flutter_MeasurementListener_onSensorMeasurementDetectedStatic(
 }
 
 int _navigine_sdk_flutter_MeasurementListener_onSignalMeasurementDetectedStatic(Pointer<Void> _obj, Pointer<Void> signals) {
-    
     final listener = MeasurementListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onSignalMeasurementDetected(
           MapString_SignalMeasurementImpl.fromNativePtr(signals),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -64,7 +61,7 @@ final class _navigine_sdk_flutter_MeasurementListenerNativeWrapper implements Fi
     final Pointer<Void> ptr;
 }
 
-extension MeasurementListenerImpl on MeasurementListener  {
+extension MeasurementListenerImpl on MeasurementListener {
     static final _pointerToListener = <Pointer<Void>, WeakReference<MeasurementListener>>{};
     static final _listenerToPointer = weak_map.WeakMap<MeasurementListener, _navigine_sdk_flutter_MeasurementListenerNativeWrapper?>();
 

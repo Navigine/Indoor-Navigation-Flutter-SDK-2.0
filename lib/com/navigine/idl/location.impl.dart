@@ -12,6 +12,7 @@ final _navigine_sdk_flutter_Location_free = __lib.nativeLibrary.lookup<
   >('navigine_sdk_flutter_Location_free');
 
 
+
 class Location$Impl implements Location, Finalizable {
     @protected
     final Pointer<Void> ptr;
@@ -27,6 +28,7 @@ class Location$Impl implements Location, Finalizable {
     @internal
     factory Location$Impl.fromNativePtr(Pointer<Void> ptr) =>
         weak_interface_wrapper.createFromNative(ptr);
+
 
     @override
     bool isValid() => _navigine_sdk_flutter_Location_check(ptr);
@@ -179,7 +181,6 @@ class Location$Impl implements Location, Finalizable {
         exception.checkCallResult();
         return _result;
     }
-
 
 
 

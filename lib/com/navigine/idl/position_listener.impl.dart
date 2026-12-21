@@ -16,19 +16,18 @@ final _navigine_sdk_flutter_PositionListener_SetPorts = __lib.catchArgumentError
     Pointer<Void> Function(Pointer<Void>, int, int)
   >('navigine_sdk_flutter_PositionListener_set_ports'));
 
+
 int _navigine_sdk_flutter_PositionListener_onPositionUpdatedStatic(Pointer<Void> _obj, PositionNative position) {
-    
     final listener = PositionListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onPositionUpdated(
           PositionImpl.fromNative(position),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -36,18 +35,16 @@ int _navigine_sdk_flutter_PositionListener_onPositionUpdatedStatic(Pointer<Void>
 }
 
 int _navigine_sdk_flutter_PositionListener_onPositionErrorStatic(Pointer<Void> _obj, ErrorNative error) {
-    
     final listener = PositionListenerImpl._pointerToListener[_obj]?.target;
     if (listener == null) {
         throw Exception();
     }
-    try  {
+    try {
         listener.onPositionError(
           ErrorImpl.fromNative(error),
         );
-        
     }
-    catch (e, stack)  {
+    catch (e, stack) {
         exception.nativeAssert('Unhandled exception $e from native call listener\n$stack');
         rethrow;
     }
@@ -64,7 +61,7 @@ final class _navigine_sdk_flutter_PositionListenerNativeWrapper implements Final
     final Pointer<Void> ptr;
 }
 
-extension PositionListenerImpl on PositionListener  {
+extension PositionListenerImpl on PositionListener {
     static final _pointerToListener = <Pointer<Void>, WeakReference<PositionListener>>{};
     static final _listenerToPointer = weak_map.WeakMap<PositionListener, _navigine_sdk_flutter_PositionListenerNativeWrapper?>();
 

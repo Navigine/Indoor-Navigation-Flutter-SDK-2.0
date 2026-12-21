@@ -13,8 +13,8 @@ final VisibleRegionNative Function(GlobalPointNative, GlobalPointNative, GlobalP
   .lookup<NativeFunction<VisibleRegionNative Function(GlobalPointNative, GlobalPointNative, GlobalPointNative, GlobalPointNative)>>('navigine_sdk_flutter_VisibleRegion_init')
   .asFunction<VisibleRegionNative Function(GlobalPointNative, GlobalPointNative, GlobalPointNative, GlobalPointNative)>(isLeaf: true));
 
-extension VisibleRegionImpl on VisibleRegion  {
-    static VisibleRegion fromNative(VisibleRegionNative native, {bool takeOwnership = true})  {
+extension VisibleRegionImpl on VisibleRegion {
+    static VisibleRegion fromNative(VisibleRegionNative native, {bool takeOwnership = true}) {
         return VisibleRegion(
           GlobalPointImpl.fromNative(native.topLeft, takeOwnership: takeOwnership),
           GlobalPointImpl.fromNative(native.topRight, takeOwnership: takeOwnership),
@@ -23,7 +23,7 @@ extension VisibleRegionImpl on VisibleRegion  {
         );
     }
 
-    static VisibleRegionNative toNative(VisibleRegion obj)  {
+    static VisibleRegionNative toNative(VisibleRegion obj) {
         return _VisibleRegionNativeInit(
           GlobalPointImpl.toNative(obj.topLeft),
           GlobalPointImpl.toNative(obj.topRight),
@@ -32,7 +32,7 @@ extension VisibleRegionImpl on VisibleRegion  {
         );
     }
 
-    static VisibleRegion? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static VisibleRegion? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -43,7 +43,7 @@ extension VisibleRegionImpl on VisibleRegion  {
         return result;
     }
 
-    static Pointer<Void> toPointer(VisibleRegion? val)  {
+    static Pointer<Void> toPointer(VisibleRegion? val) {
         if (val == null) {
           return nullptr;
         }

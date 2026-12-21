@@ -21,8 +21,8 @@ final TitleStyleNative Function(double, int, int, double, int, int) _TitleStyleN
   .lookup<NativeFunction<TitleStyleNative Function(Float, Int32, Int32, Float, Uint32, Uint8)>>('navigine_sdk_flutter_TitleStyle_init')
   .asFunction<TitleStyleNative Function(double, int, int, double, int, int)>(isLeaf: true));
 
-extension TitleStyleImpl on TitleStyle  {
-    static TitleStyle fromNative(TitleStyleNative native, {bool takeOwnership = true})  {
+extension TitleStyleImpl on TitleStyle {
+    static TitleStyle fromNative(TitleStyleNative native, {bool takeOwnership = true}) {
         return TitleStyle(
           fontSize: native.fontSize,
           color: Color(native.color),
@@ -33,7 +33,7 @@ extension TitleStyleImpl on TitleStyle  {
         );
     }
 
-    static TitleStyleNative toNative(TitleStyle obj)  {
+    static TitleStyleNative toNative(TitleStyle obj) {
         return _TitleStyleNativeInit(
           obj.fontSize,
           obj.color.value,
@@ -44,7 +44,7 @@ extension TitleStyleImpl on TitleStyle  {
         );
     }
 
-    static TitleStyle? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static TitleStyle? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -55,7 +55,7 @@ extension TitleStyleImpl on TitleStyle  {
         return result;
     }
 
-    static Pointer<Void> toPointer(TitleStyle? val)  {
+    static Pointer<Void> toPointer(TitleStyle? val) {
         if (val == null) {
           return nullptr;
         }

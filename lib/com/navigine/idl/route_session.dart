@@ -21,7 +21,6 @@ abstract class RouteSession implements Finalizable {
     /// session.addRouteListener(_asyncRouteListener!);
     /// ```
     void addRouteListener(AsyncRouteListener listener);
-
     /// Method is used for removing previously added [AsyncRouteListener] class element.
     /// [listener] Corresponding [AsyncRouteListener] class to remove.
     ///
@@ -33,7 +32,6 @@ abstract class RouteSession implements Finalizable {
     void removeRouteListener(AsyncRouteListener listener);
 
     bool isValid();
-
 
 
 }

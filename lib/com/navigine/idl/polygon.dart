@@ -27,4 +27,15 @@ class Polygon {
     /// print("Polygon points: ${points.map((p) => "(${p.x}, ${p.y})").join(", ")}");
     /// ```
     List<Point> points;
+
+    @override
+    int get hashCode => Object.hashAll([points]);
+
+    @override
+    bool operator==(covariant Polygon other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return points == other.points;
+    }
 }

@@ -12,8 +12,8 @@ final HttpTileSourceNative Function(NativeString, Pointer<Void>, Pointer<Void>) 
   .lookup<NativeFunction<HttpTileSourceNative Function(NativeString, Pointer<Void>, Pointer<Void>)>>('navigine_sdk_flutter_HttpTileSource_init')
   .asFunction<HttpTileSourceNative Function(NativeString, Pointer<Void>, Pointer<Void>)>(isLeaf: true));
 
-extension HttpTileSourceImpl on HttpTileSource  {
-    static HttpTileSource fromNative(HttpTileSourceNative native, {bool takeOwnership = true})  {
+extension HttpTileSourceImpl on HttpTileSource {
+    static HttpTileSource fromNative(HttpTileSourceNative native, {bool takeOwnership = true}) {
         return HttpTileSource(
           toPlatformString(native.urlTemplate, takeOwnership: takeOwnership),
           MapString_StringImpl.fromOptionalPtr(native.headers),
@@ -21,7 +21,7 @@ extension HttpTileSourceImpl on HttpTileSource  {
         );
     }
 
-    static HttpTileSourceNative toNative(HttpTileSource obj)  {
+    static HttpTileSourceNative toNative(HttpTileSource obj) {
         return _HttpTileSourceNativeInit(
           toNativeString(obj.urlTemplate),
           MapString_StringImpl.getNativePtr(obj.headers),
@@ -29,7 +29,7 @@ extension HttpTileSourceImpl on HttpTileSource  {
         );
     }
 
-    static HttpTileSource? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static HttpTileSource? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -40,7 +40,7 @@ extension HttpTileSourceImpl on HttpTileSource  {
         return result;
     }
 
-    static Pointer<Void> toPointer(HttpTileSource? val)  {
+    static Pointer<Void> toPointer(HttpTileSource? val) {
         if (val == null) {
           return nullptr;
         }

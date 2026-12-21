@@ -34,4 +34,15 @@ class Point {
     /// print("Point1 Y coordinate: $y1");
     /// ```
     double y;
+
+    @override
+    int get hashCode => Object.hashAll([x, y]);
+
+    @override
+    bool operator==(covariant Point other) {
+        if (identical(this, other)) {
+            return true;
+        }
+        return x == other.x && y == other.y;
+    }
 }

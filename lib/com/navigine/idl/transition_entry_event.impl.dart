@@ -13,22 +13,22 @@ final TransitionEntryEventNative Function(int, int) _TransitionEntryEventNativeI
   .lookup<NativeFunction<TransitionEntryEventNative Function(Int64, Int64)>>('navigine_sdk_flutter_TransitionEntryEvent_init')
   .asFunction<TransitionEntryEventNative Function(int, int)>(isLeaf: true));
 
-extension TransitionEntryEventImpl on TransitionEntryEvent  {
-    static TransitionEntryEvent fromNative(TransitionEntryEventNative native, {bool takeOwnership = true})  {
+extension TransitionEntryEventImpl on TransitionEntryEvent {
+    static TransitionEntryEvent fromNative(TransitionEntryEventNative native, {bool takeOwnership = true}) {
         return TransitionEntryEvent(
           native.from,
           native.to,
         );
     }
 
-    static TransitionEntryEventNative toNative(TransitionEntryEvent obj)  {
+    static TransitionEntryEventNative toNative(TransitionEntryEvent obj) {
         return _TransitionEntryEventNativeInit(
           obj.from,
           obj.to,
         );
     }
 
-    static TransitionEntryEvent? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true})  {
+    static TransitionEntryEvent? fromPointer(Pointer<Void> ptr, {bool needFree = true, bool takeOwnership = true}) {
         if (ptr == nullptr) {
           return null;
         }
@@ -39,7 +39,7 @@ extension TransitionEntryEventImpl on TransitionEntryEvent  {
         return result;
     }
 
-    static Pointer<Void> toPointer(TransitionEntryEvent? val)  {
+    static Pointer<Void> toPointer(TransitionEntryEvent? val) {
         if (val == null) {
           return nullptr;
         }
