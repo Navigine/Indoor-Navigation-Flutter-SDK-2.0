@@ -114,6 +114,26 @@ class NavigineSdk$Impl implements NavigineSdk, Finalizable {
     }
 
     @override
+    void addDomainsListener(DomainsListener listener) {
+        final _addDomainsListenerFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
+            Void Function(Pointer<Void>, Pointer<Void>),
+            void Function(Pointer<Void>, Pointer<Void>)
+          >('navigine_sdk_flutter_NavigineSdk_addDomainsListener__Listener'));
+        _addDomainsListenerFfi(this.ptr, DomainsListenerImpl.getNativePtr(listener));
+        exception.checkCallResult();
+    }
+
+    @override
+    void removeDomainsListener(DomainsListener listener) {
+        final _removeDomainsListenerFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
+            Void Function(Pointer<Void>, Pointer<Void>),
+            void Function(Pointer<Void>, Pointer<Void>)
+          >('navigine_sdk_flutter_NavigineSdk_removeDomainsListener__Listener'));
+        _removeDomainsListenerFfi(this.ptr, DomainsListenerImpl.getNativePtr(listener));
+        exception.checkCallResult();
+    }
+
+    @override
     void reset() {
         final _resetFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
             Void Function(Pointer<Void>, ),
@@ -121,6 +141,18 @@ class NavigineSdk$Impl implements NavigineSdk, Finalizable {
           >('navigine_sdk_flutter_NavigineSdk_reset'));
         _resetFfi(this.ptr, );
         exception.checkCallResult();
+    }
+
+    @override
+    NavigineAuthManager getAuthManager() {
+        final _getAuthManagerFfi = __lib.catchArgumentError(() => __lib.nativeLibrary.lookupFunction<
+            Pointer<Void> Function(Pointer<Void>, ),
+            Pointer<Void> Function(Pointer<Void>, )
+          >('navigine_sdk_flutter_NavigineSdk_getAuthManager'));
+        final __resultHandle = _getAuthManagerFfi(this.ptr, );
+        final _result = NavigineAuthManager$Impl.fromNativePtr(__resultHandle);
+        exception.checkCallResult();
+        return _result;
     }
 
     @override

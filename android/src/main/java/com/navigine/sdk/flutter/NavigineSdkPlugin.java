@@ -1,6 +1,7 @@
 package com.navigine.sdk.flutter;
 
 import androidx.annotation.NonNull;
+import com.navigine.sdk.Navigine;
 import com.navigine.sdk.flutter.method_handler.BaseMethodHandler;
 import com.navigine.sdk.flutter.method_handler.SdkHandler;
 import com.navigine.sdk.flutter.method_handler.ViewMethodHandler;
@@ -28,6 +29,8 @@ public class NavigineSdkPlugin implements FlutterPlugin, ActivityAware {
 
     @Override
     public void onAttachedToEngine(@NonNull FlutterPlugin.FlutterPluginBinding flutterPluginBinding) {
+        Navigine.initialize(flutterPluginBinding.getApplicationContext(), "navigine", false);
+
         ViewFactory viewFactory = new ViewFactory(lifecycle);
         flutterPluginBinding.getPlatformViewRegistry().registerViewFactory(
                 "flutter_navigine_view_factory",
