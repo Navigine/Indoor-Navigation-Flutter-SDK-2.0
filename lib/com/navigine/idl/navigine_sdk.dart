@@ -5,6 +5,7 @@ import 'package:navigine_sdk/com/exception.dart' as exception;
 import 'package:navigine_sdk/com/native_types.dart';
 import 'package:navigine_sdk/com/navigine/idl/async_route_manager.dart';
 import 'package:navigine_sdk/com/navigine/idl/beacon_proximity_estimator.dart';
+import 'package:navigine_sdk/com/navigine/idl/domains_listener.dart';
 import 'package:navigine_sdk/com/navigine/idl/guidance_camera.dart';
 import 'package:navigine_sdk/com/navigine/idl/location_edit_manager.dart';
 import 'package:navigine_sdk/com/navigine/idl/location_list_manager.dart';
@@ -13,6 +14,7 @@ import 'package:navigine_sdk/com/navigine/idl/location_window.dart';
 import 'package:navigine_sdk/com/navigine/idl/measurement_manager.dart';
 import 'package:navigine_sdk/com/navigine/idl/mqtt_session.dart';
 import 'package:navigine_sdk/com/navigine/idl/navigation_manager.dart';
+import 'package:navigine_sdk/com/navigine/idl/navigine_auth_manager.dart';
 import 'package:navigine_sdk/com/navigine/idl/notification_manager.dart';
 import 'package:navigine_sdk/com/navigine/idl/resource_manager.dart';
 import 'package:navigine_sdk/com/navigine/idl/route_layer.dart';
@@ -89,16 +91,23 @@ abstract class NavigineSdk implements Finalizable {
     /// _sdk?.setUserHash('XXXX-XXXX-XXXX-XXXX');
     /// ```
     void setUserHash(String userHash);
-    /// Method is used to set server url
-    /// [server] custom server url in format: `http[s]://example.com`
+    /// Sets the bootstrap origin. The SDK loads `{server}/mobile/domains` and applies auth, mobile, client and tracking URLs from the response.
+    /// [server] custom origin in format: `http[s]://example.com`
     ///
     /// Example:
     /// ```dart
-    /// // Set server URL (optional)
+    /// // Set bootstrap origin; SDK loads /mobile/domains
     /// _sdk?.setServer('https://custom.navigine.com');
     /// ```
     void setServer(String server);
-    /// Resets SDK to the initial connection state: default production server URL, empty user hash, and a new session propagated to managers (same effect on session-aware managers as changing server or user hash). Call from the UI thread.
+    /// Adds [DomainsListener].
+    /// **Note:** Do not forget to remove listener if it is no longer needed!
+    /// **Note:** Call from the UI thread.
+    void addDomainsListener(DomainsListener listener);
+    /// Removes previously added [DomainsListener].
+    /// **Note:** Call from the UI thread.
+    void removeDomainsListener(DomainsListener listener);
+    /// Resets SDK to the initial connection state: default bootstrap origin, empty resolved service URLs until `/mobile/domains` or cache is applied, empty user hash, and a new session propagated to managers. Call from the UI thread.
     ///
     /// Example:
     /// ```dart
@@ -106,6 +115,19 @@ abstract class NavigineSdk implements Finalizable {
     /// print("SDK reset to initial state");
     /// ```
     void reset();
+    /// After a successful login the SDK applies the user hash. Keep a strong reference to the manager.
+    /// [NavigineAuthManager] instance for password, OAuth, and refresh-token login.
+    /// Returns [NavigineAuthManager] instance
+    ///
+    /// Example:
+    /// ```dart
+    /// // Get NavigineAuthManager for password, OAuth, and refresh-token login
+    /// _authManager = _sdk?.getAuthManager();
+    /// if (_authManager != null) {
+    ///  print('NavigineAuthManager successfully initialized');
+    /// }
+    /// ```
+    NavigineAuthManager getAuthManager();
     /// [LocationManager] instance, which could be used for working with the [Location].
     /// Returns [LocationManager] instance
     ///
